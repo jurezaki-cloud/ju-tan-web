@@ -2,6 +2,8 @@
 Datum: 28. 11. 2026 (Europe/Ljubljana). **NO-GO za potrditev popolne produkcijske pripravljenosti.**
 Stran že deluje v produkciji; to ni trditev, da je izključena. V tej nalogi ni bilo mergea, deploya, spreminjanja infrastrukture ali plačljive naročnine.
 
+Dokazni Git commit: `751e989227fb88846d412b7a695ab25604e5f286`. Kandidat: [draft PR #96](https://github.com/jurezaki-cloud/ju-tan-web/pull/96). Naslednji dokumentacijski commit doda samo ta sklic.
+
 ## Identiteta
 - Izhodišče in preverjeni produkcijski Git SHA: `ea601805814587580039ebd17d33ed7a713a8dbb`.
 - Nova veja: `fix/final-p0-production-readiness`, neposredno iz aktualnega main, ne iz stare veje.
