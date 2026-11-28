@@ -1,0 +1,670 @@
+{
+  "checkedAt": "2026-11-29T00:45:00+01:00",
+  "startingHead": "94eb839e34c50e846b3c8d7a9500078693b219f0",
+  "team": {
+    "id": "team_5X7MNLnGgm7FIEv1JLKVdpKe",
+    "slug": "ju-tan-studio",
+    "plan": "pro",
+    "authenticatedRole": "OWNER",
+    "confirmed": true
+  },
+  "projects": [
+    {
+      "id": "prj_x1kQsWKu7jQAh3fouKiXue0hsJJN",
+      "name": "ju-tan-web",
+      "ssoProtection": "all_except_custom_domains",
+      "env": [
+        {
+          "key": "CONTACT_DATABASE_URL",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795821130847,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_HEARTBEAT_URL",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795813901880,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_EMAIL_TO",
+          "type": "encrypted",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795813468751,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DURABLE_INBOX",
+          "type": "encrypted",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795813377400,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_MONITOR_SECRET",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795813274927,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_WORKER_SECRET",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795813183062,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_ENCRYPTION_KEY",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812975216,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_BLOB_TOKEN",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812898338,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_BLOB_WEBHOOK_PUBLIC_KEY",
+          "type": "plain",
+          "target": [
+            "production",
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812413399,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_BLOB_STORE_ID",
+          "type": "plain",
+          "target": [
+            "production",
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812413361,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_DATABASE",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_HOST",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_PGHOST_UNPOOLED",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_PGUSER",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_URL_NO_SSL",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_NEON_PROJECT_ID",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_PRISMA_URL",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_DATABASE_URL_UNPOOLED",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_DATABASE_URL",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_PGPASSWORD",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_PGHOST",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_URL",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_PGDATABASE",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_USER",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_URL_NON_POOLING",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_POSTGRES_PASSWORD",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795812166584,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CRON_SECRET",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1790159937612,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "DATABASE_URL",
+          "type": "sensitive",
+          "target": [
+            "preview",
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1789938771634,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "BLOB_READ_WRITE_TOKEN",
+          "type": "encrypted",
+          "target": [
+            "production",
+            "preview",
+            "development"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1789925374758,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "RESEND_API_KEY",
+          "type": "sensitive",
+          "target": [
+            "production",
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1789327569012,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "EMAIL_FROM",
+          "type": "sensitive",
+          "target": [
+            "production",
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1789327569012,
+          "customEnvironmentIds": []
+        }
+      ]
+    },
+    {
+      "id": "prj_tcWXcm9JnJSdMuNLe14spPH9JlqA",
+      "name": "ju-tan-web-p0-test",
+      "ssoProtection": "all",
+      "env": [
+        {
+          "key": "CONTACT_MONITOR_SECRET",
+          "type": "sensitive",
+          "target": [
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795807829333,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DURABLE_INBOX",
+          "type": "encrypted",
+          "target": [
+            "preview",
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795780101122,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_WORKER_SECRET",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795808315269,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_WORKER_SECRET",
+          "type": "sensitive",
+          "target": [
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795808852439,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_ENCRYPTION_KEY",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795779850849,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_ENCRYPTION_KEY",
+          "type": "sensitive",
+          "target": [
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795779850849,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_BLOB_TOKEN",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795779487716,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_INBOX_BLOB_TOKEN",
+          "type": "sensitive",
+          "target": [
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795779487716,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "EMAIL_FROM",
+          "type": "encrypted",
+          "target": [
+            "preview",
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795779081671,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_EMAIL_TO",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795778947995,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_EMAIL_TO",
+          "type": "sensitive",
+          "target": [
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795778947995,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "RESEND_API_KEY",
+          "type": "sensitive",
+          "target": [
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795778826529,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "RESEND_API_KEY",
+          "type": "sensitive",
+          "target": [
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795778826529,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "CONTACT_DATABASE_URL",
+          "type": "sensitive",
+          "target": [
+            "production",
+            "preview"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795800880396,
+          "customEnvironmentIds": []
+        },
+        {
+          "key": "DATABASE_URL",
+          "type": "sensitive",
+          "target": [
+            "preview",
+            "production"
+          ],
+          "gitBranch": null,
+          "updatedAt": 1795777391674,
+          "customEnvironmentIds": []
+        }
+      ]
+    }
+  ],
+  "production": {
+    "deploymentId": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+    "sha": "ea601805814587580039ebd17d33ed7a713a8dbb",
+    "state": "READY",
+    "currentAlias": "ju-tan.com"
+  },
+  "rollback": {
+    "deploymentId": "dpl_7d3WZaxbUeX3BSFB59JRqx9SmqZp",
+    "sha": "4ff42b6432954624c01cb707f8c0f4eec0784fe0",
+    "state": "READY",
+    "isRollbackCandidate": true,
+    "rolePermitsRollback": true,
+    "executed": false,
+    "historicEnvEqualityVerified": false
+  },
+  "cron": {
+    "queryId": "787402743",
+    "startTime": "2026-11-28T21:30:00Z",
+    "endTime": "2026-11-28T23:30:00Z",
+    "counts": {
+      "204": 24,
+      "401": 1
+    },
+    "everyFiveMinuteBucketHad204": true
+  },
+  "runtimeErrors": {
+    "routes": [
+      "/api/cron/contact-worker",
+      "/api/contact/drain",
+      "/api/contact/health"
+    ],
+    "lookback": "24h",
+    "result": "No runtime errors found; this is not a successful DB audit."
+  },
+  "runtimeSecretRead": {
+    "key": "CONTACT_DATABASE_URL",
+    "type": "sensitive",
+    "decrypted": false,
+    "valueAvailable": false
+  },
+  "runtimeSqlExecuted": false,
+  "billing": {
+    "scope": "team-wide, not contact-only; not an invoice or month forecast",
+    "windows": [
+      {
+        "recordCount": 921,
+        "periodStart": "2026-11-21T08:00:00.000Z",
+        "periodEnd": "2026-11-22T08:00:00.000Z",
+        "currency": "USD",
+        "totalBilledCost": 0.041471097595,
+        "totalEffectiveCost": 0.708153964262,
+        "totalsByCurrency": [
+          {
+            "currency": "USD",
+            "billedCost": 0.041471097595,
+            "effectiveCost": 0.708153964262,
+            "recordCount": 921
+          }
+        ]
+      },
+      {
+        "recordCount": 921,
+        "periodStart": "2026-11-22T08:00:00.000Z",
+        "periodEnd": "2026-11-23T08:00:00.000Z",
+        "currency": "USD",
+        "totalBilledCost": 0.042003274571,
+        "totalEffectiveCost": 0.708669941238,
+        "totalsByCurrency": [
+          {
+            "currency": "USD",
+            "billedCost": 0.042003274571,
+            "effectiveCost": 0.708669941238,
+            "recordCount": 921
+          }
+        ]
+      },
+      {
+        "recordCount": 926,
+        "periodStart": "2026-11-23T08:00:00.000Z",
+        "periodEnd": "2026-11-24T08:00:00.000Z",
+        "currency": "USD",
+        "totalBilledCost": 0.042138407653,
+        "totalEffectiveCost": 0.70880507432,
+        "totalsByCurrency": [
+          {
+            "currency": "USD",
+            "billedCost": 0.042138407653,
+            "effectiveCost": 0.70880507432,
+            "recordCount": 926
+          }
+        ]
+      },
+      {
+        "recordCount": 932,
+        "periodStart": "2026-11-24T08:00:00.000Z",
+        "periodEnd": "2026-11-25T08:00:00.000Z",
+        "currency": "USD",
+        "totalBilledCost": 0.042245521244,
+        "totalEffectiveCost": 0.708912187911,
+        "totalsByCurrency": [
+          {
+            "currency": "USD",
+            "billedCost": 0.042245521244,
+            "effectiveCost": 0.708912187911,
+            "recordCount": 932
+          }
+        ]
+      },
+      {
+        "recordCount": 926,
+        "periodStart": "2026-11-25T08:00:00.000Z",
+        "periodEnd": "2026-11-26T08:00:00.000Z",
+        "currency": "USD",
+        "totalBilledCost": 0.040686386042,
+        "totalEffectiveCost": 0.707353052708,
+        "totalsByCurrency": [
+          {
+            "currency": "USD",
+            "billedCost": 0.040686386042,
+            "effectiveCost": 0.707353052708,
+            "recordCount": 926
+          }
+        ]
+      },
+      {
+        "recordCount": 940,
+        "periodStart": "2026-11-26T08:00:00.000Z",
+        "periodEnd": "2026-11-27T08:00:00.000Z",
+        "currency": "USD",
+        "totalBilledCost": 0.197251932524,
+        "totalEffectiveCost": 0.863918599191,
+        "totalsByCurrency": [
+          {
+            "currency": "USD",
+            "billedCost": 0.197251932524,
+            "effectiveCost": 0.863918599191,
+            "recordCount": 940
+          }
+        ]
+      },
+      {
+        "recordCount": 913,
+        "periodStart": "2026-11-27T08:00:00.000Z",
+        "periodEnd": "2026-11-28T08:00:00.000Z",
+        "currency": "USD",
+        "totalBilledCost": 0.842651723132,
+        "totalEffectiveCost": 1.509318389798,
+        "totalsByCurrency": [
+          {
+            "currency": "USD",
+            "billedCost": 0.842651723132,
+            "effectiveCost": 1.509318389798,
+            "recordCount": 913
+          }
+        ]
+      }
+    ],
+    "totalBilledCost": 1.248448342761,
+    "totalEffectiveCost": 5.915131209427999
+  },
+  "limits": {
+    "newDeployments": 0,
+    "configurationMutations": 0,
+    "rollbacks": 0,
+    "newSubscriptions": 0
+  },
+  "limitations": [
+    "Environment metadata is not secret-value isolation or historical deployment equality.",
+    "Shared RESEND_API_KEY scopes and generic DATABASE_URL/BLOB scopes remain; excluded Office resources unchanged.",
+    "Team security separation policy, spend threshold and current Healthchecks account configuration not exposed by inspected API responses.",
+    "Billing windows are the returned timestamps, not a full billing month; early month missing, initial large queries exceeded response limits."
+  ]
+}
