@@ -1,4 +1,8 @@
-# ACTIVE TASK — PR96 retention continuation, 29 November 2026
+# Vercel nadaljevanje PR96 — 29. 11. 2026
+
+**VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Najnovejši dokazi in točni lastnikovi koraki so v [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Potrjeni Pro/OWNER, produkcijski cron in READY rollback kandidat; popolna izolacija, Neon runtime audit in zgodovinska rollback env združljivost ostajajo odprti. Preview zapora in preverjanje berljivosti Neon projekcije sta pripravljena, ne deployed. [CI46203290113](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46203290113) na `3c3050843faec4a55e47779241a115693ba8ef48`:41 sintetičnih testov, typecheck in lint SUCCESS. Brez mergea, deploya, produkcijskih nastavitev ali novih naročnin. Spodnji zapisi so zgodovina.
+
+# PREVIOUS TASK — PR96 retention continuation, 29 November 2026
 
 Same branch `fix/final-p0-production-readiness`, same draft PR96. Executable closure/hold/reopen and 12-calendar-month retention, private Blob CAS redaction, safe Neon service cleanup, tombstone replay suppression and aggregate recovery are implemented. Actual rollback source passes synthetic no-resend compatibility; old rollback cannot rebuild an empty projection from tombstones. See the current section of [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md) and [operator runbook](docs/contact-retention-runbook.md).
 
