@@ -1,3 +1,24 @@
+# ACTIVE TASK — FINAL P0 production readiness, 28 November 2026
+
+Branch: fix/final-p0-production-readiness. Base and live runtime: ea601805814587580039ebd17d33ed7a713a8dbb.
+Decision: **NO-GO** for complete readiness sign-off. See [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md) for current evidence and precise owner steps. Older entries below are historical and superseded where they conflict.
+
+- [x] Current READY production deployment dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox verified.
+- [x] Existing dedicated production Neon and private Blob found; no duplicate resources created.
+- [x] 13 scheduled cron HTTP204 responses at five-minute intervals; Office cron preserved.
+- [x] Existing Healthchecks DOWN/UP and missing-heartbeat emails verified; no repeated alerts sent.
+- [x] Contact runtime unchanged since PR93; reuse previous inbox/CI evidence.
+- [x] Two new safe production negative checks PASS (415/400), no valid submissions/conversions.
+- [x] Compatible GA4-inclusive rollback candidate identified; read-only SQL and owner procedure prepared.
+- [ ] Prove deployed contact database target, restricted role/schema and production projection.
+- [ ] Complete secret isolation, including shared Preview/Production Resend scope without affecting Office.
+- [ ] Confirm GA4 Enhanced Measurement and Healthchecks grace/account plan settings.
+- [ ] Implement enforceable PII retention matching policy; no blind Blob deletion.
+- [ ] Verify rollback permissions/configuration; owner approval before merge/deploy.
+
+No runtime, Office, radio/VPS, Ads campaign, design or PR94 changes. No new subscriptions.
+
+---
 # ACTIVE TASK — SEO growth, 28 November 2026
 
 Branch: feature/seo-growth-20261128. Base main: 069e5c976370158b2f4d8fba38bab93df29a558a.
