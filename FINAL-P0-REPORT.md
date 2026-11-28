@@ -33,9 +33,9 @@ Nadaljevanje istega [draft PR #96](https://github.com/jurezaki-cloud/ju-tan-web/
 ## Nova preverjanja
 
 - Zadnji lokalni retencija/adapterji/operations sklop **25/25 PASS**: datumi/leap day, nedostavljeni zapisi, reopen/hold, dry-run, napačen target/digest/max, expiry, duplicate/stale/CAS race, PII redakcija, receipt sprememba, SQL failure, interrupted batch, projection replay in dejanski rollback vir.
-- Inbox **7/7 PASS** ob prvi spremembi tipov; njegova runtime koda nato ni bila spremenjena. Novi test primerjalnika skrivnosti je ločen.
+- Inbox **7/7 PASS** ob prvi spremembi tipov; njegova runtime koda nato ni bila spremenjena. Primerjalnik skrivnosti **1/1 PASS**. Skupaj33 ciljanih sintetičnih testov.
 - TypeScript in ciljani ESLint PASS. Vmesni neuspeh je razkril staro sintetično kategorijo zunaj allowlista; fixture zdaj uporablja dejansko dovoljeno kategorijo. Vmesna tipska napaka testnega env objekta je popravljena.
-- Dodan omejen CI `pr96-retention.yml`, brez produkcijskih skrivnosti/pošte/deploya. Končni CI dokaz je v PR. Nespremenjeni Ads/GA4/browser/SEO/Lighthouse/audit in produkcijski negativni/alarm testi niso ponovljeni.
+- Omejeni [CI46201885554](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46201885554) je **SUCCESS** na `9a05dc837e0571fa8f65bd2b6476a32886701e1c`:33 sintetičnih testov, typecheck in ciljani ESLint. Preverjeno drevo `67bd5330c3d9473f8ee1b7009fac63d40f4b743a`. Brez produkcijskih skrivnosti/pošte/deploya. Naslednja sprememba doda samo ta dokumentacijski dokaz, zato CI ni ponovno sprožen. Nespremenjeni Ads/GA4/browser/SEO/Lighthouse/audit in produkcijski negativni/alarm testi niso ponovljeni.
 
 ## Preostali lastnikovi koraki in odločitev
 
