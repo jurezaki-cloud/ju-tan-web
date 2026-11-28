@@ -16,7 +16,7 @@ function fixture() {
   };
   return { store, entries };
 }
-const payload = { name: "Test Example", email: "test@example.com", message: "Synthetic only", company: "", phone: "", service: "Spletna stran", consent: true, consentAt: "2026-11-27T10:00:00.000Z", website: "" } as ContactPayload;
+const payload = { name: "Test Example", email: "test@example.com", message: "Synthetic only", company: "", phone: "", service: "Spletne strani / UI-UX", consent: true, consentAt: "2026-11-27T10:00:00.000Z", website: "" } as ContactPayload;
 const now = Date.parse("2026-11-27T10:00:00Z");
 
 test("Neon projection failure never blocks delivery and replay repairs without another send", async () => {

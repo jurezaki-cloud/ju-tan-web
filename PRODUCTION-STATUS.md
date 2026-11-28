@@ -1,4 +1,14 @@
-# ACTIVE TASK — FINAL P0 production readiness, 28 November 2026
+# ACTIVE TASK — PR96 retention continuation, 29 November 2026
+
+Same branch `fix/final-p0-production-readiness`, same draft PR96. Executable closure/hold/reopen and 12-calendar-month retention, private Blob CAS redaction, safe Neon service cleanup, tombstone replay suppression and aggregate recovery are implemented. Actual rollback source passes synthetic no-resend compatibility; old rollback cannot rebuild an empty projection from tombstones. See the current section of [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md) and [operator runbook](docs/contact-retention-runbook.md).
+
+Local targeted retention/adapter/operations tests 25/25 PASS; inbox 7/7 PASS; typecheck/lint PASS. Runtime DB credentials remain unavailable (`sensitive`, `decrypted:false`), actual key inequality and shared Preview/Production Resend are unresolved, Healthchecks account settings/plan and GA4 owner settings remain blocked. Retention activation requires owner/cadence, maintenance role and external-copy handling. No production records were changed. No new remote branch/PR, merge, deployment, rollback, paid subscription or Office/VPS/Ads campaign changes.
+
+**NO-GO for complete production readiness.** Earlier entries below are historical, including claims that the candidate runtime is unchanged or retention is unimplemented.
+
+---
+
+# Historical FINAL P0 production readiness, 28 November 2026
 
 Branch: fix/final-p0-production-readiness. Base and live runtime: ea601805814587580039ebd17d33ed7a713a8dbb.
 Decision: **NO-GO** for complete readiness sign-off. See [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md) for current evidence and precise owner steps. Older entries below are historical and superseded where they conflict.

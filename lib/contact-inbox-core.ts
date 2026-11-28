@@ -2,7 +2,9 @@ import { createHash } from "node:crypto";
 import type { ContactPayload } from "./validation/contact";
 
 export type Intent = { kind: "intent"; key: string; body: string; receivedAt: string; configHash: string };
-export type Entry = Intent | { kind: "cancelled"; key: string };
+export type RetainedProjection = { version: 1; receivedAt: string; service: string; receipt: string; erasedAt: string };
+export type ProjectionSource = Pick<Intent, "key" | "receivedAt"> & ({ body: string; service?: never } | { service: string; body?: never });
+export type Entry = Intent | { kind: "cancelled"; key: string; retention?: RetainedProjection };
 export interface InboxStore {
   read<T>(path: string): Promise<T | null>;
   create<T>(path: string, value: T): Promise<T>;

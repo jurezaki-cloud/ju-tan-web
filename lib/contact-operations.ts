@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { drainInbox, inboxId, type Entry, type Intent, type InboxStore } from "./contact-inbox-core";
+import { drainInbox, inboxId, type Entry, type Intent, type InboxStore, type ProjectionSource } from "./contact-inbox-core";
 
 export function contactDay(timestamp: string | number) {
   const date = new Date(timestamp);
@@ -71,7 +71,7 @@ export async function workerHealth(store: InboxStore, now = Date.now()) {
   const heartbeatStale = latestHealthy < 0 || now - latestHealthy >= 600000;
   return { ...queue, stalled, heartbeatStale, latestFailed, projectionPending, reconciliation, healthy: !stalled && !heartbeatStale && !latestFailed && !queue.queueStale && queue.counterLag === 0, latestHealthy: latestHealthy < 0 ? null : new Date(latestHealthy).toISOString() };
 }
-export async function runContactWorker(store: InboxStore, configHash: string, deliver: (intent: Intent) => Promise<string>, clock = Date.now, project?: (intent: Intent, receipt: string) => Promise<void>) {
+export async function runContactWorker(store: InboxStore, configHash: string, deliver: (intent: Intent) => Promise<string>, clock = Date.now, project?: (intent: ProjectionSource, receipt: string) => Promise<void>) {
   const startedAt = clock();
   const base = `runs/${utcDay(startedAt)}/${String(startedAt).padStart(13, "0")}-${randomUUID()}`;
   await store.create<Run>(`${base}-start.json`, { startedAt });
@@ -80,6 +80,17 @@ export async function runContactWorker(store: InboxStore, configHash: string, de
     let confirmed = 0, projectionPending = 0;
     for (const path of await store.paths()) {
       const intent = await store.read<Entry>(path);
+      if (intent?.kind === "cancelled" && intent.retention) {
+        const retained = intent.retention;
+        try {
+          if (retained.version !== 1 || !retained.receipt.trim()) throw new Error("invalid-retention");
+          const id = inboxId(intent.key), day = contactDay(retained.receivedAt);
+          await store.create(`daily/${day}/${id}.json`, { id, day, confirmed: true });
+          if (project) await project({ key: intent.key, receivedAt: retained.receivedAt, service: retained.service }, retained.receipt);
+          confirmed++;
+        } catch { projectionPending++; }
+        continue;
+      }
       if (intent?.kind === "intent" && await recordConfirmed(store, intent)) {
         confirmed++;
         if (project) {

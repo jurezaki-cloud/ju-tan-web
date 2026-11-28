@@ -1,4 +1,56 @@
-# FINAL P0 — JU-TAN Studio
+# FINAL P0 — nadaljevanje PR96, 29. 11. 2026
+
+**NO-GO za popolno produkcijsko pripravljenost. Programska retencija je implementirana in sintetično preverjena; produkcijska aktivacija ni izvedena.** Ta posodobitev nadomešča spodnje zgodovinske statuse, kjer se razlikujejo. Prejšnje poročilo je ohranjeno zaradi dokazil, ne kot aktualni opis kode.
+
+Nadaljevanje istega [draft PR #96](https://github.com/jurezaki-cloud/ju-tan-web/pull/96), veja `fix/final-p0-production-readiness`, začetni HEAD `f047e71f6e734612acb8bf67e2108e2611b6df18`. Ni nove oddaljene veje ali PR, mergea, deploya, produkcijskega brisanja/rollbacka, novih naročnin ali posegov v Office, VPS in Ads kampanje. Lokalna kopija iste veje ohranja prvotni worktree nedotaknjen.
+
+## Izvedene programske naloge
+
+- Izvršljiva retencija: `lib/contact-retention.ts`, zasebni AES-GCM Blob adapter, omejeni Neon maintenance adapter in `scripts/contact-retention.ts`. Ukazi locate/inspect/review-state/state/plan/apply; brez javnega endpointa ali novega crona.
+- Zaključek komunikacije evidentira pooblaščeni operator po dejanski zadnji komunikaciji. Preverjeni receipt, datum po sprejemu/dostavi in ne v prihodnosti, ETag CAS, operator in čas spremembe, read-back; reopen in holds contract/legal/claim. Oddaja, dostava ali neaktivnost sami ne pomenijo zaključka.
+- Rok: **12 koledarskih mesecev po zaključku**, s pravilnim prestopnim dnevom, skladno z obstoječo `lib/data/privacy.ts`. Brez samodejnega backfilla starih zapisov.
+- Dry-run ne piše. Apply zahteva credential-bound target, digest pregledanega manifesta, max1–100, največ10min star načrt, preverjen receipt, rok/hold in nespremenjene ETags. Preflight celotne serije, CAS za vsak zapis in preverjanje rezultata. `CONTACT_RETENTION_WRITE_TARGET` je privzeto odsoten; zapisi so onemogočeni.
+- Osebni body se na isti Blob poti atomarno nadomesti z `kind: cancelled` tombstonom, brez delete/recreate vrzeli. Odstranjeni so ime, email, telefon, podjetje, sporočilo, consentAt, body, configHash in closure metadata. Ohranijo se opaque ključ, receipt, čas sprejema, dovoljena kategorija in čas redakcije.
+- To so **psevdonimni anti-replay/aggregate zapisi, ne popolna anonimizacija**. Receipti, attempts in daily evidence preprečujejo ponovno dostavo. Lastnik mora utemeljiti preostalo hrambo in urediti povezljive kopije pri ponudnikih.
+- Prejšnja projekcija je dopuščala prosti tekst storitve. Nova projekcija uporablja le znane kategorije. Apply najprej s posebej omejeno maintenance vlogo popravi točno ta Neon zapis, nato redigira Blob. Runtime vlogi ne dodaja UPDATE; brez avtomatskih GRANT/migracij. SQL failure prepreči Blob redakcijo.
+- Novi worker obnovi daily/Neon agregate iz tombstonov brez pošiljanja. Test dejanske kode rollback SHA potrjuje, da stari worker preskoči tombstone in zavrne replay tudi brez receipta. **Stari worker ne obnovi prazne Neon projekcije iz tombstonov**; ob obnovi baze je potreben novi worker/forward fix.
+- [Izvedljivi retencijski runbook](docs/contact-retention-runbook.md), [natančni GA4 koraki](docs/ga4-owner-settings.md), read-only runtime CLI in primerjalnik skrivnosti so pripravljeni. To ni zgolj dodatni načrt.
+
+## Novi dokazi in omejitve dostopa
+
+| Sklop | Rezultat 29.11.2026 |
+|---|---|
+| Retencija in adapterji | Implementirano; sintetični testi PASS, brez produkcijske izvedbe. |
+| Runtime Neon | Vercel CONTACT_DATABASE_URL je sensitive/Production-only; neposredno branje vrne `decrypted:false` brez vrednosti. V lokalnem okolju ni kontaktnih poverilnic. Gostovani SQL ni izveden. |
+| Izolacija skrivnosti | Obsegi obeh projektov preverjeni. Produkcijski worker/monitor/encryption/Blob/heartbeat so sensitive in Production-only; store ID/webhook public key sta tudi Preview. Testni projekt ima ločene zapise, njegov DB URL pa Preview/Production znotraj testnega projekta. Različnost vrednosti ni dokazana. |
+| Resend | Produkcijski RESEND_API_KEY še vedno deli Preview/Production; ni spremembe obsega, vrednosti ali porabnikov. |
+| Rollback | `dpl_7d3WZaxbUeX3BSFB59JRqx9SmqZp` ponovno READY/production, ju-tan-web, SHA `4ff42b6432954624c01cb707f8c0f4eec0784fe0`. Zgodovinske env vrednosti/izvršljive rollback pravice niso dokazane. |
+| Healthchecks | Vgrajeni brskalnik ni prijavljen; zunanja minimizirana brskalnika nista bila dostopna prek UI orodja. Prejšnji email dokaz period5min velja, aktualni period/grace/paket konkretnega računa pa niso potrjeni. Cilj300s/300s; javni cenik ni dokaz naročnine. Alarmov nismo ponavljali. |
+| GA4 | Account nastavitev ni preverjena/spremenjena. Natančni lastnikovi koraki s tokovnim ID, Off nastavitvami in preverjanjem shranitve so pripravljeni. |
+
+`scripts/contact-runtime-readonly.ts` zahteva neodvisno potrjen pričakovani Neon host/database in uporablja isti runtime TLS pool. SQL ostaja BEGIN READ ONLY/ROLLBACK; dodani UPDATE, inherited memberships, ownership in daily view. Ni INSERT ali migracije. `scripts/contact-secret-isolation.mjs` primerja owner-provided zasebna izvoza v pomnilniku in izpiše samo booleane. Vrednosti niso bile pridobljene, izpisane, kopirane med okolji ali rotirane; metapodatki niso dokaz izolacije vrednosti ali zgodovinskih deployment env.
+
+## Nova preverjanja
+
+- Zadnji lokalni retencija/adapterji/operations sklop **25/25 PASS**: datumi/leap day, nedostavljeni zapisi, reopen/hold, dry-run, napačen target/digest/max, expiry, duplicate/stale/CAS race, PII redakcija, receipt sprememba, SQL failure, interrupted batch, projection replay in dejanski rollback vir.
+- Inbox **7/7 PASS** ob prvi spremembi tipov; njegova runtime koda nato ni bila spremenjena. Novi test primerjalnika skrivnosti je ločen.
+- TypeScript in ciljani ESLint PASS. Vmesni neuspeh je razkril staro sintetično kategorijo zunaj allowlista; fixture zdaj uporablja dejansko dovoljeno kategorijo. Vmesna tipska napaka testnega env objekta je popravljena.
+- Dodan omejen CI `pr96-retention.yml`, brez produkcijskih skrivnosti/pošte/deploya. Končni CI dokaz je v PR. Nespremenjeni Ads/GA4/browser/SEO/Lighthouse/audit in produkcijski negativni/alarm testi niso ponovljeni.
+
+## Preostali lastnikovi koraki in odločitev
+
+1. Z dejanskim runtime uporabnikom izvedi read-only CLI na potrjenem ju-tan-contact-prod / wandering-meadow-52429930. Lastniški SQL Editor ni dokaz runtime pravic. Potrdi SELECT/INSERT ter odsotnost UPDATE/DELETE/TRUNCATE/CREATE/ownership/admin memberships; shrani samo sanitiziran rezultat. Protected health primerjaj z resničnimi agregati, brez nove sintetične produkcijske oddaje.
+2. Zasebno potrdi različnost testnih/produkcijskih ključev s primerjalnikom in provider/store identiteto posebej. Pred popravilom skupnega Resenda preveri vse porabnike; produkcija in Office ostaneta nespremenjena. Novi metapodatki niso dokaz env že obstoječih deploymentov.
+3. Healthchecks: Schedule period5min/grace5min, aktivni email jurezaki@gmail.com in dejanski brezplačni paket preveri v računu, brez nadgradnje. Nikoli ne deli ping URL/API ključa in ne ponavljaj že dokazano dostavljenih alarmov.
+4. GA4: sledi [točnim korakom](docs/ga4-owner-settings.md): G-8Y5Z1S1GMG, Enhanced measurement Off, history/form Off, shranitev in ponovni pregled. Brez spreminjanja Ads kampanj/ciljev ali lažnega kontakta.
+5. Retencija: potrdi odgovorno osebo, ritem pregledov, omejeno maintenance vlogo in obravnavo mail/Resend/backup kopij. Uporabi [runbook](docs/contact-retention-runbook.md), najprej dry-run; prvi produkcijski apply zahteva izrecno odobren manifest. Ni nove razporejene rutine ali produkcijskega brisanja.
+6. Rollback: potrdi isti DB/private Blob/encryption key/receipte in **ohranjeno Neon projekcijo**. Po retenciji ne obnovi stare PII kopije čez tombstone. Stari worker je varen pred resend, ne za obnovo prazne projekcije. Cilj vrne tudi SEO pred PR94; lastnik mora to sprejeti. Brez dejanskega rollbacka, SQL rollbacka, DROP/TRUNCATE ali menjave ključev.
+
+**NO-GO:** runtime DB/pravice/projekcija, popolna izolacija skrivnosti, Healthchecks nastavitve/paket, GA4 account nastavitev, operativna aktivacija retencije ter rollback env/pravice ostajajo odprti. Programska retencija in preverjena združljivost sta zaključeni. Brez mergea in deploya do končne odobritve. Nove naročnine:0.
+
+---
+
+# Zgodovinsko poročilo — 28. 11. 2026 (spodnji opisi kode/statusi so nadomeščeni zgoraj)
 Datum: 28. 11. 2026 (Europe/Ljubljana). **NO-GO za potrditev popolne produkcijske pripravljenosti.**
 Stran že deluje v produkciji; to ni trditev, da je izključena. V tej nalogi ni bilo mergea, deploya, spreminjanja infrastrukture ali plačljive naročnine.
 
