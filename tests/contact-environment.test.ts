@@ -1,11 +1,18 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { contactEnvironmentAllowed } from "../lib/contact-environment";
+import { contactEnvironmentAllowed, contactInboxPrefix } from "../lib/contact-environment";
 import { POST as intake } from "../app/api/contact/route";
 import { POST as drain } from "../app/api/contact/drain/route";
 import { GET as health } from "../app/api/contact/health/route";
 import { POST as status } from "../app/api/contact/status/route";
 import { assertContactProjectionReadable } from "../lib/contact-projection-health";
+
+test("Preview cannot reuse historical or production inbox paths", () => {
+  assert.equal(contactInboxPrefix({ VERCEL_ENV: "production" }), "contact-inbox-v1/");
+  assert.equal(contactInboxPrefix({}), "contact-inbox-v1/");
+  assert.equal(contactInboxPrefix({ VERCEL_ENV: "preview" }), "contact-inbox-preview-pr96-v1/");
+  assert.notEqual(contactInboxPrefix({ VERCEL_ENV: "preview" }), contactInboxPrefix({ VERCEL_ENV: "production" }));
+});
 
 test("Preview defaults closed even when production mail credentials are present", () => {
   assert.equal(contactEnvironmentAllowed({ VERCEL_ENV: "preview", RESEND_API_KEY: "synthetic-shared-key" }), false);
@@ -96,3 +103,4 @@ test("authorized health and drain fail closed before inbox activity when Neon is
     else shared.__juTanContactPool = previousPool as never;
   }
 });
+

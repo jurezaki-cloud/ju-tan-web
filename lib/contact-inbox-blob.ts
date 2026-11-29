@@ -2,6 +2,7 @@ import "server-only";
 import { createCipheriv, createDecipheriv, randomBytes, createHash } from "node:crypto";
 import { get, put, list } from "@vercel/blob";
 import type { InboxStore } from "./contact-inbox-core";
+import { contactInboxPrefix } from "./contact-environment";
 
 export function inboxConfigHash() {
   const sender = process.env.VERCEL_ENV === "preview"
@@ -16,7 +17,7 @@ export function privateInbox(): InboxStore {
   if (!token || !encoded || !/^[a-f0-9]{64}$/i.test(encoded)) throw new Error("contact-inbox-unconfigured");
   if (token === process.env.BLOB_READ_WRITE_TOKEN) throw new Error("contact-inbox-must-use-independent-store");
   const key = Buffer.from(encoded, "hex");
-  const prefix = "contact-inbox-v1/";
+  const prefix = contactInboxPrefix();
   const read = async <T>(path: string): Promise<T | null> => {
     const response = await get(prefix + path, { access: "private", token, useCache: false });
     if (!response) return null;
@@ -58,3 +59,4 @@ export function privateInbox(): InboxStore {
     },
   };
 }
+
