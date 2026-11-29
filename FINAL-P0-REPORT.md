@@ -1,6 +1,6 @@
 # P0 nadaljevanje — preverjene nastavitve in dnevni dry-run, 29. 11. 2026
 
-**VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Dodatno sta zaprti računovodski nastavitvi GA4 Enhanced measurement in Healthchecks period/grace/paket. Dnevni retencijski dry-run je implementiran po lastnikovi izbiri, ni pa aktiviran v produkciji. Resend zaključek spodaj ostaja veljaven.
+**VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Dodatno sta zaprti nastavitvi v računih GA4 Enhanced measurement in Healthchecks period/grace/paket. Dnevni retencijski dry-run je implementiran po lastnikovi izbiri, ni pa aktiviran v produkciji. Resend zaključek spodaj ostaja veljaven.
 
 ## Nove preverjene ugotovitve
 
@@ -17,7 +17,7 @@ Lastnik je zavrnil vsakodnevni ročni pregled in izbral **»Samodejni dnevni dry
 
 Poročilo vključuje tudi število skeniranih, nezaključenih in zadržanih primerov ter opozorilo ob meji 100 kandidatov. Ni samodejnega sklepanja o zaključku komunikacije. Odobritev konkretnega svežega seznama in obravnava povezanih kopij ostajata lastnikovi nalogi. Pred apply se načrt ponovno izdela; desetminutni rok, digest, target, ETag, max-count in anti-replay varovalke ostajajo. [Operativni postopek](docs/contact-retention-runbook.md).
 
-**Lokalno preverjeno: 16/16 relevantnih sintetičnih testov PASS, TypeScript PASS, ciljani ESLint PASS.** Testi pokrivajo avtorizacijo pred dostopom, blokiran Preview, brez mutacij osebnih podatkov, šifriranje/poškodbo poročila, odprte/held primere ter obstoječo redakcijo in dejansko rollback kodo. CI za spremenjeno kodo sledi. Nespremenjeni Ads/GA4/SEO testi niso ponovljeni.
+**Lokalno preverjeno: 16/16 relevantnih sintetičnih testov PASS, TypeScript PASS, ciljani ESLint PASS.** Testi pokrivajo avtorizacijo pred dostopom, blokiran Preview, brez mutacij osebnih podatkov, šifriranje/poškodbo poročila, odprte/held primere ter obstoječo redakcijo in dejansko rollback kodo. [CI 46246228984](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46246228984) je **SUCCESS** na `0d21ddec3e18237442f21a1fda7c72e353944187`: sintetični sklopi, TypeScript in vsi ciljani lint koraki PASS. Prvi zagon je razkril staro pričakovanje samo dveh cron urnikov; test je posodobljen za odobreni tretji urnik, Office in worker urnika pa ostajata nespremenjena. Naslednji commit dodaja samo dokazila; CI nespremenjene kode ne ponavljamo. Nespremenjeni Ads/GA4/SEO testi niso ponovljeni.
 
 ## Natančen preostanek do GO
 

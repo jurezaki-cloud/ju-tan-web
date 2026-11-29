@@ -66,7 +66,12 @@
     "passed": 16,
     "typecheck": "PASS",
     "targetedLint": "PASS",
-    "ci": "pending"
+    "ci": {
+      "runId": 46246228984,
+      "commit": "0d21ddec3e18237442f21a1fda7c72e353944187",
+      "conclusion": "success",
+      "url": "https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46246228984"
+    }
   },
   "productionChanged": false,
   "deploymentCreated": false

@@ -2,7 +2,7 @@
 
 29. 11. 2026: GA4 Enhanced measurement je že Off; Healthchecks dejansko period/grace 300/300 s, Hobbyist 0 USD, email Ready, worker Up. Read-only Neon contact_app potrdi eno projekcijo brez podvojitev ter berljiv daily pogled; celoten pregled pravic je bil zavrnjen in lastnik izrecno prepoveduje ponovni poskus.
 
-Po izbiri lastnika je implementiran avtomatski dnevni dry-run z zasebnim šifriranim seznamom in ročno odobritvijo batcha. Lokalno 16 relevantnih testov/typecheck/lint PASS; v produkciji ni aktiviran. **VERCEL NO-GO / GLOBAL PRODUCTION NO-GO**: manjkajo dokaz runtime pravic/povezave, popolna primerjava izolacije in hosted E2E ter zgodovinska rollback env združljivost. Podrobnosti: [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Brez novega deploymenta ali mergea.
+Po izbiri lastnika je implementiran avtomatski dnevni dry-run z zasebnim šifriranim seznamom in ročno odobritvijo batcha. [CI 46246228984](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46246228984) na `0d21ddec` SUCCESS, vključno z novim dry-runom, typecheck in lint; v produkciji ni aktiviran. **VERCEL NO-GO / GLOBAL PRODUCTION NO-GO**: manjkajo dokaz runtime pravic/povezave, popolna primerjava izolacije in hosted E2E ter zgodovinska rollback env združljivost. Podrobnosti: [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Brez novega deploymenta ali mergea.
 
 # Resend: ključi, obsegi, provider dostava in zgodovinsko čiščenje PASS — 29. 11. 2026
 
