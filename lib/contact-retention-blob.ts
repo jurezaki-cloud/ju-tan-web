@@ -5,7 +5,7 @@ import type { Entry } from "./contact-inbox-core";
 import type { RetentionStore, RetentionState } from "./contact-retention";
 
 const prefix = "contact-inbox-v1/";
-/** Administrative client only. Never imported by a route or scheduled worker. */
+/** Writes require an explicit target; scheduled reports use only the reader. */
 export function retentionBlob(env: Record<string, string | undefined> = process.env, sdk = { get, put, list }, sanitizeProjection: RetentionStore["sanitizeProjection"] = async () => { throw new Error("projection-maintenance-unconfigured"); }) {
   const token = env.CONTACT_INBOX_BLOB_TOKEN;
   const encoded = env.CONTACT_INBOX_ENCRYPTION_KEY;

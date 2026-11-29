@@ -1,6 +1,10 @@
 # GA4 — exact owner steps (29 November 2026)
 
-Account access was not available for a verified change. Owner action remains required. No Google Ads campaign, goal or conversion setting is to be changed.
+Verified 29 November 2026 in the signed-in Analytics UI: JU-TAN Studio / ju-tan.com, property `566113293`, stream `16432084979`, URL `https://ju-tan.com`, measurement ID `G-8Y5Z1S1GMG`. The Enhanced measurement switch has `aria-checked=false` (Off). No change was needed or made. With the main switch Off, the UI does not expose the advanced sub-option controls; their stored values were not separately inspected. This closes the account-side Enhanced measurement gate; it does not claim a new live browser-network test. Existing code/consent tests are unchanged. Google Ads was not opened or modified.
+
+Verified settings URL: https://analytics.google.com/analytics/web/#/a417636012p566113293/admin/streams/table/16432084979?restoreUserState=true
+
+The following steps remain the maintenance procedure if these settings are later changed.
 
 1. Sign in to [Google Analytics](https://analytics.google.com/) with Editor or Administrator access. Select the JU-TAN property, then **Admin → Data collection and modification → Data streams → Web**. Verify stream URL `https://ju-tan.com` and measurement ID **G-8Y5Z1S1GMG**. Stop on a mismatch.
 2. Open **Enhanced measurement** settings and record the current state without visitor data. Set the main Enhanced measurement switch **Off**. If it is already Off, leave it Off and record verification. This is the intended minimal configuration for this site's manually emitted pageviews.

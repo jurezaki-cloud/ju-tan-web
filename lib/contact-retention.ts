@@ -50,7 +50,8 @@ export type RetentionPlan = {
 };
 const hash = (v: unknown) => createHash("sha256").update(JSON.stringify(v)).digest("hex");
 export const planDigest = (plan: unknown) => hash(plan);
-async function candidate(store: RetentionStore, path: string, now: number) {
+export type RetentionReader = Pick<RetentionStore, "read" | "receipt" | "paths">;
+async function candidate(store: RetentionReader, path: string, now: number) {
   validatePath(path);
   const row = await store.read(path);
   if (!row || row.value.kind !== "intent") return null;
@@ -63,7 +64,7 @@ async function candidate(store: RetentionStore, path: string, now: number) {
   if (!receipt?.receipt?.trim() || iso(state.closedAt) < iso(entry.receivedAt) || iso(state.closedAt) < iso(receipt.confirmedAt) || iso(dueAt) > now) return null;
   return { path, etag: row.etag, dueAt, receiptHash: hash(receipt) };
 }
-export async function planRetention(store: RetentionStore, target: string, now = Date.now()): Promise<RetentionPlan> {
+export async function planRetention(store: RetentionReader, target: string, now = Date.now()): Promise<RetentionPlan> {
   if (!/^[a-zA-Z0-9_-]{1,100}$/.test(target)) throw new Error("invalid-target");
   const candidates: RetentionPlan["candidates"] = [];
   for (const path of (await store.paths()).sort()) {

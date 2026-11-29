@@ -2,6 +2,20 @@
 
 Prepared 29 November 2026. Implementation is executable but **not activated in production**. No production deletion is authorized by this document. Owner approval of release and of the first production redaction batch is outstanding.
 
+## Approved operating model — 29 November 2026
+
+The owner selected **automatic daily dry-run; owner approves the list**. This replaces the earlier proposal for a manual daily review. The repository now schedules `/api/cron/contact-retention` at **03:30 UTC daily** (04:30 Ljubljana in winter, 05:30 in summer), using the existing CRON_SECRET. The scheduled handler refuses unauthenticated and Preview requests before touching storage. It has no apply/closure/SQL maintenance operation and explicitly removes the administrative write target from its environment.
+
+Each successful run writes one AES-256-GCM encrypted review snapshot at `contact-retention-reports-v1/latest.json` in the existing dedicated private contact Blob store, separately from inquiry and receipt objects. This is the only write made by the dry-run. It does not modify personal inquiry data or send email. Read-back verifies storage; failure returns 503. The response/log contains only time, candidate count, scanned count, missing-closure count, hold count and batch-limit flag. A zero candidate count is **not** evidence that every communication has been closed or that retention obligations are satisfied. A full batch of 100 is explicitly marked as potentially incomplete; the counts describe the scanned portion only. Review the cron's status/logs in Vercel; the existing contact-delivery heartbeat does not monitor this separate daily job.
+
+Retrieve the latest private review list with:
+
+`node --conditions=react-server --import tsx scripts/contact-retention.ts report NEW_PRIVATE_REPORT_JSON`
+
+Check `plan.createdAt` (an old report may remain after a failed run) and the cap flag. The snapshot is **not an approved batch** and is not directly accepted by `apply`. Once the owner is ready to approve a concrete batch, regenerate `plan` and use the existing ten-minute digest/target/ETag approval flow below. No automated erasure is introduced. The owner still records the actual communication-end date when closing a case, approves each production batch and accounts for associated mail/provider/backup copies. Unclosed entries require triage; do not derive closure from delivery or inactivity.
+
+This schedule is prepared on PR96 only. It becomes active only after an explicitly approved production release. No production schedule, secret, data or deployment has been changed. Expected incremental work after activation is about 30 scans and report writes per month; existing Vercel usage limits apply, with no new subscription.
+
 ## Policy and responsibility
 
 Source: `lib/data/privacy.ts`, retention section: at most 12 months **after communication ends**, except contract, legal obligation or claims. Submission, provider delivery and inactivity are not closure. The responsible owner must identify the final communication in the mailbox/CRM, record its actual timestamp and use a pseudonymous operator code (e.g. `owner-1`). A hold requires a documented reason in the restricted business record and periodic owner review; do not put free-text customer details in command files. No automatic closure/backfill is performed. Old records without closure are excluded and require owner triage, not an invented date.
@@ -12,7 +26,7 @@ The owner must also handle the corresponding messages in sent/inbox/trash, Resen
 
 ## Storage and compatibility
 
-The administrative CLI is not an HTTP endpoint or cron. No additional publicly reachable key is introduced. Existing private Blob token and AES-256-GCM key are used locally in a trusted operator session. No generic Blob or Office database fallback exists.
+The mutating administrative CLI is not an HTTP endpoint or cron. The separate daily endpoint can only prepare a review report, authenticated by the existing CRON_SECRET. Existing private Blob token and AES-256-GCM key are used; no generic Blob or Office database fallback exists.
 
 Closure state is written inside the encrypted intent with operator and update time, using the Blob ETag as an atomic `ifMatch` condition; each write is read back. Apply first sanitizes the specific Neon projection's service category (legacy input allowed free text), then replaces the intent with an encrypted `kind: cancelled` tombstone **at the same path**. There is no delete/recreate gap. Only the opaque retry key, provider receipt, received timestamp, fixed service category and erasure timestamp survive. Name, email, phone, company, message, consent timestamp, original body, routing hash and closure metadata are removed.
 
@@ -77,7 +91,7 @@ Use Node 24 and dependencies from the lockfile. Run from the repository root. In
 
    Count must be 1–100 and at least the candidate count. Target, digest, age, duplicate paths, receipt identity, due date, closure/hold state and ETags are checked. All candidates are revalidated before the first write, and each Blob write uses CAS. The Neon service update is bounded by exact `intent_id`, with parameterized SQL and read-back. Missing maintenance credentials fail before personal Blob removal. Unset the write target afterward.
 4. Save the plan/digest, count, timestamp, operator and success/failure outcome in the restricted operational record; no raw message or credentials. The tombstone itself stores the erasure timestamp. If a batch is interrupted, it may be partially complete: inspect and generate a fresh plan. Completed tombstones are excluded; never blindly replay or roll back the PII.
-5. After an approved future run, verify aggregate health/projection counters. Do not send a synthetic production inquiry. A daily owner review is proposed to keep the maximum retention meaningful, but **no new schedule was created**; responsible person/cadence must be approved before declaring retention operational.
+5. After an approved future run, verify aggregate health/projection counters. Do not send a synthetic production inquiry. Use the approved daily dry-run plus owner batch approval model above. No live schedule has been activated; closure recording and handling of associated mail/provider/backup copies remain required.
 
 ## Other blocked checks, executable without mutation
 

@@ -10,6 +10,10 @@
     {
       "path": "/api/cron/contact-worker",
       "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/cron/contact-retention",
+      "schedule": "30 3 * * *"
     }
   ]
 }

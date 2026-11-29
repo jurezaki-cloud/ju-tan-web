@@ -1,11 +1,20 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { retentionBlob } from "../lib/contact-retention-blob";
+import { retentionReportBlob } from "../lib/contact-retention-report-blob";
 import { sanitizeRetentionProjection } from "../lib/contact-retention-db";
 import { applyRetention, planRetention, planDigest, setRetentionState, type RetentionPlan, type RetentionState } from "../lib/contact-retention";
 
 async function main() {
   const [command = "plan", file, confirm, max] = process.argv.slice(2);
-  if (!["plan", "inspect", "locate", "state", "review-state", "apply"].includes(command)) throw new Error("invalid-command");
+  if (!["report", "plan", "inspect", "locate", "state", "review-state", "apply"].includes(command)) throw new Error("invalid-command");
+  if (command === "report") {
+    if (!file) throw new Error("report-output-file-required");
+    const report = await retentionReportBlob().read();
+    if (!report) throw new Error("report-not-found");
+    await writeFile(file, JSON.stringify(report, null, 2) + "\n", { flag: "wx", mode: 0o600 });
+    console.log(JSON.stringify({ dryRun: true, checkedAt: report.plan.createdAt, candidates: report.plan.candidates.length, approvalRequired: true }));
+    return;
+  }
   const { store, target } = retentionBlob(process.env, undefined, (id, service) => sanitizeRetentionProjection(id, service));
   if (command === "locate") {
     const lookup = JSON.parse(await readFile(file, "utf8")) as { receipt: string };

@@ -1,3 +1,9 @@
+# P0 — GA4 in Healthchecks potrjena; dnevni dry-run pripravljen
+
+29. 11. 2026: GA4 Enhanced measurement je že Off; Healthchecks dejansko period/grace 300/300 s, Hobbyist 0 USD, email Ready, worker Up. Read-only Neon contact_app potrdi eno projekcijo brez podvojitev ter berljiv daily pogled; celoten pregled pravic je bil zavrnjen in lastnik izrecno prepoveduje ponovni poskus.
+
+Po izbiri lastnika je implementiran avtomatski dnevni dry-run z zasebnim šifriranim seznamom in ročno odobritvijo batcha. Lokalno 16 relevantnih testov/typecheck/lint PASS; v produkciji ni aktiviran. **VERCEL NO-GO / GLOBAL PRODUCTION NO-GO**: manjkajo dokaz runtime pravic/povezave, popolna primerjava izolacije in hosted E2E ter zgodovinska rollback env združljivost. Podrobnosti: [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Brez novega deploymenta ali mergea.
+
 # Resend: ključi, obsegi, provider dostava in zgodovinsko čiščenje PASS — 29. 11. 2026
 
 Po ločeni lastnikovi odobritvi je odstranjenih še pet nepotrebnih starih testnih Preview objav. Skupaj **235 odstranjenih; 0 Preview v obeh pregledanih projektih**. Vseh pet naslovov in branch alias vrača HTTP404. Ohranjenih vseh 54 Production zapisov in 48 rollback kandidatov glavnega projekta; produkcijski domeni nespremenjeni. Testni projekt ohranja en CANCELED Production zapis, ključe in shrambe. [Izvedbeni dokaz](docs/evidence/resend-test-preview-cleanup-executed-2026-11-29.json).

@@ -1,3 +1,35 @@
+# P0 nadaljevanje — preverjene nastavitve in dnevni dry-run, 29. 11. 2026
+
+**VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Dodatno sta zaprti računovodski nastavitvi GA4 Enhanced measurement in Healthchecks period/grace/paket. Dnevni retencijski dry-run je implementiran po lastnikovi izbiri, ni pa aktiviran v produkciji. Resend zaključek spodaj ostaja veljaven.
+
+## Nove preverjene ugotovitve
+
+- **GA4 account nastavitev PASS:** prijavljeni UI za JU-TAN Studio / ju-tan.com, property `566113293`, stream `16432084979`, meritev `G-8Y5Z1S1GMG`: Enhanced measurement switch `aria-checked=false`. Nastavitev je že Off; nič ni spremenjeno. Podstikala ob izključenem glavnem stikalu niso izpostavljena, zato njihovih shranjenih vrednosti ne trdimo. Brez novega browser-network testa ali posega v Ads. [Posodobljen postopek](docs/ga4-owner-settings.md).
+- **Healthchecks PASS:** prijavljeni račun potrdi JU-TAN Contact Worker Up, zadnji ping pred 15 sekundami, period **300 s**, grace **300 s**. E-poštna integracija za lastnikov Gmail je Ready to deliver, povezana z obema obstoječima checkoma; dostava alarmov je bila že prej dokazana in ni ponovljena. Dejanski račun je **Hobbyist, 0 USD/mesec**, do 20 jobs in 100 log entries/job. Brez spremembe paketa/nastavitev. Stari namerni Alarm TEST je Down; to ni stanje produkcijskega workerja.
+- **Neon delno preverjen:** obstoječi namenski produkcijski projekt `wandering-meadow-52429930`, main `br-wandering-darkness-bho6cffz`, `neondb`. Z Neon povezavo kot **contact_app**: confirmed_total **1**, duplicate_intents **0**, daily stolpci day/service/confirmed berljivi; vloga ni lastnik obeh relacij in nima podedovanih članstev. Osebnih vrstic nismo brali, podatkov nismo spreminjali. To dokazuje ta read-only dostop, ne pa identitete neberljivega Vercel CONTACT_DATABASE_URL.
+- **Pregled efektivnih pravic ostaja neizveden:** poizvedba je dobila »user rejected MCP tool call«. Na vprašanje je lastnik odgovoril **»Ne izvajaj ponovno«**. Poizvedbe nismo ponovili niti je nadomestili z drugim načinom pregleda istih pravic. SELECT/INSERT ter odsotnosti UPDATE/DELETE/TRUNCATE/CREATE/admin pravic zato ne označujemo PASS. Za zaprtje je potrebno neodvisno lastnikovo dokazilo ali nova izrecna sprememba te odločitve.
+- **Izolacija virov:** testni Neon je `tiny-hat-76278030` / `br-ancient-hall-bgm997ud`, store `store_6OlYSRD53mGHC4YM`; testni Blob `store_cTKLZRnXhJF4c2P0` je private in povezan samo s testnim projektom. Ti identiteti sta različni od produkcijskih. Testni projekt ima Vercel SSO za vse objave. Različnost provider virov ne dokazuje dejanskih ročno vnesenih sensitive vrednosti CONTACT_*.
+- Testni projekt še nima `CONTACT_PREVIEW_RESEND_API_KEY`, `CONTACT_PREVIEW_EMAIL_FROM` in isolation opt-in; glavni projekt ima že potrjeni v2 Preview ključ. Obstoječih sensitive testnih vrednosti ni mogoče izvoziti za dokazljivo primerjavo/varen prenos. **Nobenega slepega kopiranja ali rotacije ni bilo.** Odobrena prihodnja izolirana Preview objava še ni izvedena, ker izolacija vseh njenih runtime povezav ni potrjena. Varovalke ostajajo zaprte.
+
+## Izvedena programska sprememba retencije
+
+Lastnik je zavrnil vsakodnevni ročni pregled in izbral **»Samodejni dnevni dry-run; jaz odobrim seznam«**. Dodani so zaščiten production-only cron `/api/cron/contact-retention`, urnik **03:30 UTC dnevno**, šifrirano zasebno poročilo in CLI `report` za njegov prevzem. Daily handler ne more spreminjati closure, osebnih intentov, receiptov ali SQL projekcije; ne pošilja pošte in ne izvaja apply. Edini zapis je ločen šifriran review snapshot v isti namenski zasebni shrambi, s preverjenim ponovnim branjem.
+
+Poročilo vključuje tudi število skeniranih, nezaključenih in zadržanih primerov ter opozorilo ob meji 100 kandidatov. Ni samodejnega sklepanja o zaključku komunikacije. Odobritev konkretnega svežega seznama in obravnava povezanih kopij ostajata lastnikovi nalogi. Pred apply se načrt ponovno izdela; desetminutni rok, digest, target, ETag, max-count in anti-replay varovalke ostajajo. [Operativni postopek](docs/contact-retention-runbook.md).
+
+**Lokalno preverjeno: 16/16 relevantnih sintetičnih testov PASS, TypeScript PASS, ciljani ESLint PASS.** Testi pokrivajo avtorizacijo pred dostopom, blokiran Preview, brez mutacij osebnih podatkov, šifriranje/poškodbo poročila, odprte/held primere ter obstoječo redakcijo in dejansko rollback kodo. CI za spremenjeno kodo sledi. Nespremenjeni Ads/GA4/SEO testi niso ponovljeni.
+
+## Natančen preostanek do GO
+
+1. Lastnikovo neodvisno dokazilo o efektivnih produkcijskih runtime pravicah in dejansko uporabljeni povezavi (ponavljanje zavrnjenega pregleda ni dovoljeno).
+2. Zasebno dokazljiva primerjava preostalih runtime skrivnosti/ciljev ter pravilna Preview konfiguracija; nato že odobren izolirani hosted E2E brez produkcijske oddaje.
+3. Zgodovinska rollback env združljivost: isti kontaktni DB/private Blob/encryption/receipts in ohranjena projekcija; kode in rollback pravic ne zamenjuj z dokazom zgodovinskih skrivnosti.
+4. Aktivacija nove retencijske rutine šele po posebej odobrenem produkcijskem releaseu; konkreten apply ostaja ločeno odobren. Evidentiranje dejanskega zaključka in obravnava mail/provider/backup kopij sta še potrebna.
+
+[Sanitizirana dokazila](docs/evidence/p0-account-runtime-review-2026-11-29.json). Ista veja in PR96. Brez mergea, novega deploymenta, produkcijskega brisanja, rollbacka, rotacije, novih naročnin ali posegov v Office/VPS/Ads/PR94.
+
+---
+
 # Resend — izolacija ključev in zgodovinsko čiščenje zaključena, 29. 11. 2026
 
 **PASS za namenski ključ, ločene obsege, provider dostavo in odstranitev vseh starih Preview snapshotov v obeh pregledanih projektih. Hosted E2E trenutne kode ni izveden.** Ta zaključek nadomešča starejše navedbe o petih testnih objavah, ki čakajo odobritev.
