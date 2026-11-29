@@ -1,4 +1,19 @@
-# RESEND — izvedeno ločevanje obsegov, preostala dostopna ovira, 29. 11. 2026
+# RESEND — namenski ključ shranjen, dejanska testna dostava PASS, 29. 11. 2026
+
+**Namenski Preview ključ, Vercel konfiguracija in provider dostava: PASS. Popolna izolacija starih Preview objav še ni potrjena.** Ta razdelek nadomešča spodnjo oviro glede prijave in manjkajočega novega ključa. Isti PR96; programska koda ostaja na preverjenem `a83720b9618090178cba84a2fe5218d5113d7838` (46 testov/typecheck/lint PASS), brez novega deploymenta.
+
+- Po izrecni potrditvi lastnika je ustvarjen **ju-tan-pr96-preview-v2**, ID `e4b5bdbc-bf37-492d-a5be-97b07445ce2a`: **Sending access**, samo domena **ju-tan.com**. To je samostojna poverilnica za testno pošiljanje; ni ločen Resend račun ali ločena domena/kvota. Produkcijski ključi niso rotirani ali spremenjeni.
+- Ključ je dejansko shranjen v projektu **ju-tan-web**, `CONTACT_PREVIEW_RESEND_API_KEY`, **sensitive/Secret, samo Preview**. Pošiljatelj `CONTACT_PREVIEW_EMAIL_FROM` = `JU-TAN Preview <preview@ju-tan.com>`, samo Preview. Ponovni API list potrdi oba zapisa ter ohranjena Production-only `RESEND_API_KEY`/`EMAIL_FROM`. Ni zapisov novih vrednosti v Production ali Development. Testni projekt ni spremenjen.
+- Enkratna vrednost je bila prenesena v pomnilniku/šifriranem ovoju, brez izpisa v pogovor, repozitorij ali Notion. Začasni prenosni zasebni ključ in pomnilniške reference so odstranjeni. Vercel je trajna hramba nove skrivnosti.
+- Z isto novo poverilnico je poslan **en** sintetični test na lastnikov predal, subject `[TEST PR96] Preverjanje izolirane Preview poste`, from `JU-TAN Preview <preview@ju-tan.com>`. API **200**, email ID `01a224ba-ce65-71c5-8f6c-475cae3bfe7c`; [Resend potrjuje Delivered](https://resend.com/emails/01a224ba-ce65-71c5-8f6c-475cae3bfe7c), 29.11.2026 01:35 Europe/Ljubljana. Ključ kaže1 uporabo in isti [request log](https://resend.com/logs/a98846df-8b37-4372-8dea-6ccc51b3a3ac). Delivered pomeni sprejem pri prejemnikovem poštnem strežniku, ne dokaz branja ali razvrstitve v Inbox.
+- Test je neposreden provider test. Ni klica kontaktnega obrazca, novega povpraševanja v Blob/Neon, Ads konverzije, produkcijske vrste ali Office. Prvi omrežni poskusi so obstali pred potrjenim API odzivom; uporabljen je enak idempotency key. UI pokaže eno uporabo in en poslani test.
+- [Sanitizirano dokazilo](docs/evidence/resend-preview-delivery-2026-11-29.json). Koda ni spremenjena, zato uspešnega CI ne ponavljamo.
+
+**Preostalo:** stari READY Preview snapshoti še lahko vsebujejo zgodovinsko produkcijsko konfiguracijo; niso izbrisani, obnovljeni ali ponovno objavljeni. Novi Preview-only zapisi veljajo za prihodnjo odobreno objavo. Celoten Preview obrazec ni end-to-end preverjen in `CONTACT_PREVIEW_ISOLATION_CONFIRMED` ni aktiviran, ker preostali podatkovni viri še niso potrjeno izolirani. Prvi, pred tem ustvarjeni `ju-tan-pr96-preview` (ID `0eb16228-2d9a-4ef3-bb62-b5b77b81fd27`) kaže No activity; ni uporabljen ali preklican. Njegov preklic in obravnava starih snapshotov zahtevata ločeno odobreno dejanje. **VERCEL/GLOBAL PRODUCTION ostajata NO-GO**, vendar prijava, novi Resend credential, shranitev in dejanska provider dostava niso več blokade. Brez mergea, deploya, novih naročnin ali Office sprememb.
+
+---
+
+# Predhodno poročilo — ločevanje obsegov in dostopna ovira, 29. 11. 2026
 
 **Izolacija Resenda še ni v celoti zaključena.** Na istem PR96 je opravljen konkreten popravek Vercel konfiguracije in kode; novo pošiljanje v Preview ter stare Preview objave ostajajo blokada. Ta razdelek nadomešča stare trditve o aktualnem skupnem Resend obsegu. Začetni HEAD `45ecb7d9075a19873ddb174f07e042e872020983`.
 

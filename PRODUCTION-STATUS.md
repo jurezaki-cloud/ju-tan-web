@@ -1,4 +1,8 @@
-# Resend nadaljevanje PR96 — 29. 11. 2026
+# Resend credential in dostava PASS — 29. 11. 2026
+
+Namenski `ju-tan-pr96-preview-v2` (Sending access, ju-tan.com) je varno shranjen kot Preview-only Secret v ju-tan-web. Ločen Preview sender je nastavljen. En sintetični test potrjen **Delivered**, email `01a224ba-ce65-71c5-8f6c-475cae3bfe7c`. Produkcijski ključ/Office nespremenjena; brez deploya. Stari Preview snapshoti in celoten hosted obrazec še niso zaključeni; VERCEL/GLOBAL NO-GO ostajata. [Aktualni dokazi](FINAL-P0-REPORT.md). Spodnje trditve o manjkajočem novem ključu so zgodovina.
+
+# Predhodno Resend nadaljevanje PR96 — 29. 11. 2026
 
 Na lastnikovo zahtevo sta Vercel RESEND_API_KEY/EMAIL_FROM zdaj Production-only, z ohranjenima vrednostma; Office/SMTP nespremenjen. Preview koda zahteva ločeni CONTACT_PREVIEW_RESEND_API_KEY/CONTACT_PREVIEW_EMAIL_FROM brez production fallbacka. [CI46205714650](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46205714650) na `a83720b9618090178cba84a2fe5218d5113d7838`:46 testov/typecheck/lint SUCCESS. **RESEND BLOCKED za popolno operativno izolacijo**: manjka dostop do neodvisnega testnega ključa (Resend prijava) in obravnava starih Preview snapshotov. Brez novega deploymenta, rotacije ali pošte. Natančna izvedba in ovire: [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Spodnje trditve o skupnem aktualnem Resend obsegu so zgodovina.
 
