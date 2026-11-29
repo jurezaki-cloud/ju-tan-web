@@ -1,0 +1,78 @@
+{
+  "checkedAt": "2026-11-29",
+  "accounts": {
+    "date": "2026-11-29",
+    "ga4": {
+      "property": "566113293",
+      "stream": "16432084979",
+      "measurement": "G-8Y5Z1S1GMG",
+      "enhancedMeasurement": false,
+      "changed": false,
+      "url": "https://analytics.google.com/analytics/web/#/a417636012p566113293/admin/streams/table/16432084979?restoreUserState=true"
+    },
+    "healthchecks": {
+      "periodSeconds": 300,
+      "graceSeconds": 300,
+      "workerState": "up",
+      "lastPingAgeSeconds": 15,
+      "emailReady": true,
+      "emailAssignedChecks": "2 of 2",
+      "plan": "Hobbyist",
+      "monthlyUsd": 0,
+      "jobLimit": 20,
+      "logEntriesPerJob": 100,
+      "changed": false
+    }
+  },
+  "neon": {
+    "project": "wandering-meadow-52429930",
+    "branch": "br-wandering-darkness-bho6cffz",
+    "database": "neondb",
+    "roleUsedForReads": "contact_app",
+    "confirmedTotal": 1,
+    "duplicateIntents": 0,
+    "dailyProjectionColumnsReadable": true,
+    "ownsConfirmedOrDaily": false,
+    "inheritedMemberships": [],
+    "privilegeAudit": "Rejected tool call; owner explicitly instructed not to retry. Not PASS.",
+    "deployedConnectionIdentity": "Not proven from inaccessible Vercel sensitive CONTACT_DATABASE_URL; connector role is not proof of deployed credential"
+  },
+  "isolation": {
+    "testNeonProject": "tiny-hat-76278030",
+    "testNeonBranch": "br-ancient-hall-bgm997ud",
+    "testNeonStore": "store_6OlYSRD53mGHC4YM",
+    "testBlobStore": "store_cTKLZRnXhJF4c2P0",
+    "testBlobAccess": "private",
+    "testProject": "prj_tcWXcm9JnJSdMuNLe14spPH9JlqA",
+    "testProjectProtection": "Vercel SSO all deployments",
+    "distinctProviderResources": true,
+    "distinctRuntimeCredentialValues": "Not proven. Sensitive values not retrieved; no rotation.",
+    "testPreviewMissingConfig": [
+      "CONTACT_PREVIEW_RESEND_API_KEY",
+      "CONTACT_PREVIEW_EMAIL_FROM",
+      "CONTACT_PREVIEW_ISOLATION_CONFIRMED"
+    ],
+    "hostedEndToEnd": "Not run; do not activate opt-in until isolation is verified"
+  },
+  "retention": {
+    "ownerDecision": "Automatic daily dry-run; owner approves list",
+    "implementedScheduleUtc": "30 3 * * *",
+    "live": false,
+    "reportOnly": true,
+    "productionErasure": false
+  },
+  "validation": {
+    "syntheticTests": 16,
+    "passed": 16,
+    "typecheck": "PASS",
+    "targetedLint": "PASS",
+    "ci": {
+      "runId": 46246228984,
+      "commit": "0d21ddec3e18237442f21a1fda7c72e353944187",
+      "conclusion": "success",
+      "url": "https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46246228984"
+    }
+  },
+  "productionChanged": false,
+  "deploymentCreated": false
+}

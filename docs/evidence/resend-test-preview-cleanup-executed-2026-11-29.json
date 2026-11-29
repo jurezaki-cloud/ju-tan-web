@@ -1,0 +1,413 @@
+{
+  "verifiedAtUtc": "2026-11-29T08:43:33Z",
+  "pr": 96,
+  "authorization": {
+    "userText": "ostrani ce ne rabimo",
+    "manifestCommit": "903dd29695cc9e18ac3ecb2378f2ce5593b9d5e0",
+    "manifestPath": "docs/resend-test-preview-cleanup-approval.md"
+  },
+  "necessityReview": {
+    "rollbackCandidates": false,
+    "customDomains": false,
+    "ciDependencyFound": false,
+    "repositoryReferences": "Only cleanup approval document; workflows use local synthetic fixtures",
+    "commits": "Old PR93 test snapshots, not current PR96 code"
+  },
+  "operation": {
+    "method": "Vercel dashboard Delete Deployment",
+    "recovery": "Recently Deleted Deployments in project Security settings; 1 day shown for each deletion",
+    "purge": false
+  },
+  "removed": [
+    {
+      "id": "dpl_EruCGXiT3KHfevarddKnWMvzSCET",
+      "url": "ju-tan-web-p0-test-75erv2jqb-ju-tan-studio.vercel.app",
+      "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+      "wasRollbackCandidate": false
+    },
+    {
+      "id": "dpl_3NtzHqE6nQD9P3JQvnGS48hdTpqv",
+      "url": "ju-tan-web-p0-test-n1wnyo7zk-ju-tan-studio.vercel.app",
+      "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+      "wasRollbackCandidate": false
+    },
+    {
+      "id": "dpl_7BAovkMkaXPcdEDHgLhK465dcyap",
+      "url": "ju-tan-web-p0-test-3rn9hkf3d-ju-tan-studio.vercel.app",
+      "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+      "wasRollbackCandidate": false
+    },
+    {
+      "id": "dpl_1qMaZYSzW7L8CLH2nmJ8rC4abms5",
+      "url": "ju-tan-web-p0-test-7duf9jdu5-ju-tan-studio.vercel.app",
+      "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+      "wasRollbackCandidate": false
+    },
+    {
+      "id": "dpl_73r5dk2gGPJRjcvtoHuMGtxauHe5",
+      "url": "ju-tan-web-p0-test-5slwxutqp-ju-tan-studio.vercel.app",
+      "sha": "b686b3100af8513d305e2060d560d3508fbffdc0",
+      "wasRollbackCandidate": false
+    }
+  ],
+  "httpChecks": [
+    {
+      "url": "https://ju-tan-web-p0-test-75erv2jqb-ju-tan-studio.vercel.app",
+      "status": 404,
+      "removedMarker": true
+    },
+    {
+      "url": "https://ju-tan-web-p0-test-n1wnyo7zk-ju-tan-studio.vercel.app",
+      "status": 404,
+      "removedMarker": true
+    },
+    {
+      "url": "https://ju-tan-web-p0-test-3rn9hkf3d-ju-tan-studio.vercel.app",
+      "status": 404,
+      "removedMarker": true
+    },
+    {
+      "url": "https://ju-tan-web-p0-test-7duf9jdu5-ju-tan-studio.vercel.app",
+      "status": 404,
+      "removedMarker": true
+    },
+    {
+      "url": "https://ju-tan-web-p0-test-5slwxutqp-ju-tan-studio.vercel.app",
+      "status": 404,
+      "removedMarker": true
+    },
+    {
+      "url": "https://ju-tan-web-p0-test-git-fix-pr93-readiness-3e3d68-ju-tan-studio.vercel.app",
+      "status": 404,
+      "removedMarker": true
+    }
+  ],
+  "remainingTest": [
+    {
+      "id": "dpl_7A1EVCpxTnrmWQMeECoTNDrHvHkh",
+      "state": "CANCELED",
+      "target": "production"
+    }
+  ],
+  "preservedMain": [
+    {
+      "id": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_7d3WZaxbUeX3BSFB59JRqx9SmqZp",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_HdSMZV7ATeq2fhmkXy5HgHMQy9FE",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_HAo39o9GNzLVTeEdkBuh2kcgWRcF",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_CiL7LsayuyvnDwAzkK86RBkAu3xp",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_7BKU14SF8byAkoyoeVoG2h77gDXE",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_CJM1pu6CpkqX2VSvBre9iVFjBej3",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_BGYBKZu2Yo2emNAffhv2PtyAFo3X",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_CaUixXoJwvsuMTmbXRTG3F9K8XM3",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_8y1rNcxvsEC7axgphyZ8L5H5fzMb",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_GuMKNpxURTCczxGPo4zmMKgxMJe7",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_DDmTb94m3TNqscS6V661URrQUSKP",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_9aDW2tn9iNr4QU6ndQHonEpRtA8Y",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_4J3npA4FxiCF4Ec4pxSo3fxHMvFE",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_EmVkaCbbAB6MqLgUB4xAHu2ZNecb",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_4ujLGYWFhVgifDaurJwk5DeksK1P",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_AEWX3Phv1H5YD3f6oUe9qF7xiXrc",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_CySte1RkQuKQftYUoVzYQpqF5RWo",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_DdY6zxSRnorP7hFXJEuKmU3HhLCu",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_EJtePWLq3ofsi7qPZgKQMqPRvAT8",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_E67zevPiudek4sm4c8nqX7m8DnUP",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_C4gbtTMsYKENny8YYATdt7tR9cXC",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_EfLtdq8thHCthPf1sn4jPJQVqwLv",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_CMc92JERDdjSdeaoyEjvNHyH4xkr",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_74Xbi9B8njdgm1u3CLo1F6Qm4VVE",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_HFzFQCBuLr1mzyi9LPJSGyiqJF2G",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_7EmxoPePmgWtqnGhyPDmCPJNaF17",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_Fb5TC8RFe8eJ4RVxfUsMTihkWN44",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_5Qijne4Sy361H1fddmfgdNupdgsy",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_G1VKsfaj7ppct4d2BqKPjcZaxKk9",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_4gTMoncCPFhHiimYoymEfkPBHxDG",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_HA3Dq2zhhmvJsPRPsMDJViLbtcAb",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_9Nud42zBELfwJDQtd4HGu6hSCpni",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_CkMRhEXHShGh4Uk5yTVmku2Ycdqn",
+      "target": "production",
+      "isRollbackCandidate": false
+    },
+    {
+      "id": "dpl_2zRNi1rkHgu7SuGChFboBXin9yFk",
+      "target": "production",
+      "isRollbackCandidate": false
+    },
+    {
+      "id": "dpl_EKvx1iFiGZ9QjMawmTzspr2FudnQ",
+      "target": "production",
+      "isRollbackCandidate": false
+    },
+    {
+      "id": "dpl_AuTU3rDu1DtAKe6dMERSASDYhg3b",
+      "target": "production",
+      "isRollbackCandidate": false
+    },
+    {
+      "id": "dpl_D6WoBstvVa1WjhnjshRKJ1x68obE",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_9mzEjYTJY71HS2wFGTPJ8stKLyKN",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_FtfKTLhAmMfYt9ftL9wY5FKSKSFE",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_3arvPzn6dZxxXbEYsJwWqe4yPe3M",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_ARZZDvqyPtCH5K7pipBSrX5pEro4",
+      "target": "production",
+      "isRollbackCandidate": false
+    },
+    {
+      "id": "dpl_DZ5sDPe9BpBB1KVAgAB9yFrVt5gP",
+      "target": "production",
+      "isRollbackCandidate": false
+    },
+    {
+      "id": "dpl_9MX66qUKzsA29ZQQeoswAqAyr7wL",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_HYeec8VVFSdh3TP74PTvWbRKHua1",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_Ceu7w3MXFSNkVzSB2AxSVSnKHdA3",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_9EaiJJeBqueKkzxHAksdE8jCtcX3",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_CfWDaw53qvMeAmDqd3VnWTJS9WyZ",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_5rss9vs1QMsy2S2RxE1mWswc4TTm",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_D5jGvSUr9rnpGwHfQ2BZXWKo8kiM",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_FMgu88dTTY2iVHpAewEzR2czVN2s",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_HjzdktkTpwFbKMsepppEf3bfHJPX",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_76yC93MihezR12UTeLoMcjNtFaG6",
+      "target": "production",
+      "isRollbackCandidate": true
+    },
+    {
+      "id": "dpl_9zym8KKnmn3AcmBJHmaC7RY4TWud",
+      "target": "production",
+      "isRollbackCandidate": true
+    }
+  ],
+  "productionDeployment": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+  "productionAliases": [
+    {
+      "alias": "ju-tan.com",
+      "redirect": null
+    },
+    {
+      "alias": "ju-tan-web-ju-tan-studio.vercel.app",
+      "redirect": null
+    },
+    {
+      "alias": "www.ju-tan.com",
+      "redirect": "ju-tan.com"
+    },
+    {
+      "alias": "ju-tan-web.vercel.app",
+      "redirect": null
+    },
+    {
+      "alias": "ju-tan-web-git-main-ju-tan-studio.vercel.app",
+      "redirect": null
+    }
+  ],
+  "summary": {
+    "removedThisApproval": 5,
+    "removedAcrossBothApprovals": 235,
+    "remainingPreviewBothProjects": 0,
+    "mainProductionRecords": 54,
+    "mainRollbackCandidates": 48,
+    "allMainIdsPreserved": true
+  },
+  "limitations": [
+    "Hosted Preview E2E not performed; no new deployment authorized",
+    "Do not restore historical previews without reviewing their isolation",
+    "No claim about unavailable historical secret values"
+  ],
+  "unchanged": [
+    "Application code",
+    "v2 test key",
+    "Production keys and configuration",
+    "Test project environment settings and stores",
+    "Office/VPS/Ads/PR94"
+  ],
+  "decisions": {
+    "resendCredentialConfigProviderAndHistoricalCleanup": "PASS",
+    "hostedE2E": "NOT RUN",
+    "vercel": "NO-GO",
+    "globalProduction": "NO-GO"
+  }
+}

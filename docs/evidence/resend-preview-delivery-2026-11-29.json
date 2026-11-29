@@ -1,0 +1,76 @@
+{
+  "checkedDate": "2026-11-29",
+  "projectId": "prj_x1kQsWKu7jQAh3fouKiXue0hsJJN",
+  "key": {
+    "name": "ju-tan-pr96-preview-v2",
+    "id": "e4b5bdbc-bf37-492d-a5be-97b07445ce2a",
+    "permission": "Sending access",
+    "domain": "ju-tan.com",
+    "usesObserved": 1
+  },
+  "environmentMetadata": [
+    {
+      "id": "2k1I9NQ6MQjbTXf6",
+      "key": "CONTACT_PREVIEW_RESEND_API_KEY",
+      "target": [
+        "preview"
+      ],
+      "type": "sensitive",
+      "updatedAt": 1795912404343
+    },
+    {
+      "id": "RVBA5K3GfQdI8GUF",
+      "key": "CONTACT_PREVIEW_EMAIL_FROM",
+      "target": [
+        "preview"
+      ],
+      "type": "encrypted",
+      "updatedAt": 1795912059946
+    },
+    {
+      "id": "1lEX7hunR4JmMs9J",
+      "key": "RESEND_API_KEY",
+      "target": [
+        "production"
+      ],
+      "type": "sensitive",
+      "updatedAt": 1795911222476
+    },
+    {
+      "id": "oX7hQ3Y0R492a1Mg",
+      "key": "EMAIL_FROM",
+      "target": [
+        "production"
+      ],
+      "type": "sensitive",
+      "updatedAt": 1795911245572
+    }
+  ],
+  "delivery": {
+    "id": "01a224ba-ce65-71c5-8f6c-475cae3bfe7c",
+    "logId": "a98846df-8b37-4372-8dea-6ccc51b3a3ac",
+    "apiStatus": 200,
+    "providerEvent": "Delivered",
+    "displayTime": "Nov 29, 1:35 AM Europe/Ljubljana",
+    "sender": "JU-TAN Preview <preview@ju-tan.com>",
+    "recipient": "owner mailbox",
+    "subject": "[TEST PR96] Preverjanje izolirane Preview poste",
+    "method": "Direct provider API using the same newly created key submitted to Vercel; no contact form or hosted deployment invoked."
+  },
+  "secretsInRepository": false,
+  "productionKeyRotated": false,
+  "deploymentsCreated": 0,
+  "officeChanges": false,
+  "subscriptionsCreated": 0,
+  "unusedEarlierKey": {
+    "id": "0eb16228-2d9a-4ef3-bb62-b5b77b81fd27",
+    "name": "ju-tan-pr96-preview",
+    "activity": "No activity",
+    "revoked": false
+  },
+  "remaining": [
+    "Old Preview deployment snapshots retain previous configuration and have not been deleted or rebuilt.",
+    "No hosted end-to-end Preview form test; deployment and full environment-isolation opt-in remain unapproved.",
+    "Earlier unused test key remains for separately approved revocation."
+  ]
+}

@@ -1,0 +1,50 @@
+name: PR96 synthetic retention checks
+on:
+  push:
+    branches: [fix/final-p0-production-readiness]
+    paths:
+      - 'lib/contact-*.ts'
+      - 'lib/mail.ts'
+      - 'tests/contact-mail-isolation.test.ts'
+      - 'app/api/contact/**'
+      - 'app/api/cron/contact-retention/**'
+      - 'vercel.json'
+      - 'tests/contact-environment.test.ts'
+      - 'scripts/contact-retention.ts'
+      - 'scripts/contact-runtime-readonly.ts'
+      - 'scripts/contact-preview-preflight.mjs'
+      - 'tests/contact-preview-preflight.test.mjs'
+      - 'scripts/contact-secret-isolation.mjs'
+      - 'tests/contact-secret-isolation.test.mjs'
+      - 'tests/contact-retention*.test.ts'
+      - 'tests/contact-operations.test.ts'
+      - '.github/workflows/pr96-retention.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retention:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node --require ./tests/server-only.cjs --import tsx --test tests/contact-retention.test.ts tests/contact-retention-adapters.test.ts tests/contact-operations.test.ts tests/contact-inbox.test.ts
+      - run: node --require ./tests/server-only.cjs --import tsx --test tests/contact-retention-report.test.ts
+      - run: node --test tests/contact-secret-isolation.test.mjs
+      - run: node --test tests/contact-preview-preflight.test.mjs
+      - run: node --require ./tests/server-only.cjs --import tsx --test tests/contact-environment.test.ts scripts/contact-cron.test.ts
+      - run: node --require ./tests/server-only.cjs --import tsx --test tests/contact-mail-isolation.test.ts
+      - run: npm run typecheck
+      - run: npx eslint lib/contact-retention-report*.ts app/api/cron/contact-retention/route.ts tests/contact-retention-report.test.ts
+      - run: npx eslint lib/contact-retention*.ts lib/contact-inbox-core.ts lib/contact-operations.ts lib/contact-projection.ts scripts/contact-retention.ts scripts/contact-runtime-readonly.ts tests/contact-retention*.test.ts tests/contact-operations.test.ts
+      - run: npx eslint lib/contact-environment.ts lib/contact-projection-health.ts app/api/contact/route.ts app/api/contact/drain/route.ts app/api/contact/health/route.ts app/api/contact/status/route.ts tests/contact-environment.test.ts
+      - run: npx eslint lib/mail.ts lib/contact-inbox-blob.ts tests/contact-mail-isolation.test.ts
+

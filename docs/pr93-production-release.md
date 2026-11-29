@@ -1,3 +1,5 @@
+> Superseded operational inventory (28 November 2026): see [FINAL-P0-REPORT.md](../FINAL-P0-REPORT.md). Dedicated production stores and external alarms now exist. Current live SHA is ea601805814587580039ebd17d33ed7a713a8dbb; use the compatible GA4-inclusive rollback documented there. The historical setup instructions and old rollback IDs below are not the current release state.
+
 # PR93 production release gate — 27 November 2026
 
 Status: NO-GO until the operational gates below are evidenced. This document does not authorize merge or deployment.

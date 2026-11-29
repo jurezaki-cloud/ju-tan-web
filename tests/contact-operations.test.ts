@@ -16,7 +16,7 @@ function fixture() {
   };
   return { store, entries };
 }
-const payload = { name: "Test Example", email: "test@example.com", message: "Synthetic only", company: "", phone: "", service: "Spletna stran", consent: true, consentAt: "2026-11-27T10:00:00.000Z", website: "" } as ContactPayload;
+const payload = { name: "Test Example", email: "test@example.com", message: "Synthetic only", company: "", phone: "", service: "Spletne strani / UI-UX", consent: true, consentAt: "2026-11-27T10:00:00.000Z", website: "" } as ContactPayload;
 const now = Date.parse("2026-11-27T10:00:00Z");
 
 test("Neon projection failure never blocks delivery and replay repairs without another send", async () => {
@@ -132,6 +132,7 @@ test("release config disables Git deployment and preserves the Office backup sch
   assert.deepEqual(config.crons, [
     { path: "/api/cron/license-backup", schedule: "15 2 * * *" },
     { path: "/api/cron/contact-worker", schedule: "*/5 * * * *" },
+    { path: "/api/cron/contact-retention", schedule: "30 3 * * *" },
   ]);
   assert.equal(config.schedules, undefined);
 });
@@ -144,4 +145,3 @@ test("counter failures make worker unhealthy rather than silently reporting succ
   await assert.rejects(runContactWorker(store, "cfg", async () => "bad", () => now + 1000));
   assert.equal((await workerHealth(store, now + 2000)).healthy, false);
 });
-

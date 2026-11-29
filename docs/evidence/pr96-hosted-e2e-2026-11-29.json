@@ -1,0 +1,268 @@
+{
+  "date": "2026-11-29",
+  "candidate": "544a700d6795788de0f2fff0b54333f37ecc2c2a",
+  "pr": 96,
+  "test": {
+    "project": "prj_tcWXcm9JnJSdMuNLe14spPH9JlqA",
+    "neonProject": "tiny-hat-76278030",
+    "neonBranch": "br-ancient-hall-bgm997ud",
+    "neonHost": "ep-dawn-smoke-bgr5k8o8.c-9.eu-central-1.aws.neon.tech",
+    "role": "contact_app",
+    "blob": "store_cTKLZRnXhJF4c2P0",
+    "namespace": "contact-inbox-preview-pr96-v1/",
+    "preflight": [
+      {
+        "created": 1795945118171,
+        "date": 1795945118171,
+        "type": "stdout",
+        "text": "PR96_PREVIEW_PREFLIGHT {\"checks\":{\"environment\":true,\"databaseTarget\":true,\"databaseRole\":true,\"databaseTls\":true,\"blobTarget\":true,\"encryptionKey\":true,\"recipient\":true,\"sender\":true,\"mailKey\":true,\"databaseConnected\":true,\"blobConnected\":true},\"passed\":true}",
+        "info": {
+          "type": "build",
+          "name": "bld_3rib5zrrt",
+          "entrypoint": "."
+        }
+      }
+    ],
+    "environmentMetadata": [
+      {
+        "id": "LgMcQ4dFb653Nigy",
+        "key": "CONTACT_PREVIEW_ISOLATION_CONFIRMED",
+        "type": "plain",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "pabMPPmVSxN5z4Ef",
+        "key": "CONTACT_WORKER_SECRET",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "rBUDy2bql2vKIpNL",
+        "key": "CONTACT_MONITOR_SECRET",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "KsLOcJxdICrzIBUk",
+        "key": "CONTACT_INBOX_ENCRYPTION_KEY",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "TxrjiSynKAMWChuA",
+        "key": "CONTACT_DATABASE_URL",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "ruJZE7Kbm8Z8fjmy",
+        "key": "CONTACT_PREVIEW_RESEND_API_KEY",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "ZYXEvE0KMYAZDz9P",
+        "key": "CONTACT_PREVIEW_EMAIL_FROM",
+        "type": "encrypted",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "g10oGH1IYIZbLNev",
+        "key": "CONTACT_MONITOR_SECRET",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "fix/pr93-readiness-security-test"
+      },
+      {
+        "id": "zGsAzET2cZOq09AY",
+        "key": "CONTACT_DURABLE_INBOX",
+        "type": "encrypted",
+        "target": [
+          "preview",
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "RwLg9YTLpq4GPjnY",
+        "key": "CONTACT_WORKER_SECRET",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "xwf7YBsfHWCGQexq",
+        "key": "CONTACT_WORKER_SECRET",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "fix/pr93-readiness-security-test"
+      },
+      {
+        "id": "UNARauPVNbN5LCIp",
+        "key": "CONTACT_INBOX_ENCRYPTION_KEY",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "6tcdqP6cK2JGDVQd",
+        "key": "CONTACT_INBOX_ENCRYPTION_KEY",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": "fix/pr93-readiness-security-test"
+      },
+      {
+        "id": "9eJy2VaIZ2HHI3zn",
+        "key": "CONTACT_INBOX_BLOB_TOKEN",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "4tUomKRYibHGrFKn",
+        "key": "CONTACT_INBOX_BLOB_TOKEN",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "FnikfbX4WLFsRiHG",
+        "key": "CONTACT_EMAIL_TO",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "hQsRn8e4ZlDA9uA5",
+        "key": "CONTACT_EMAIL_TO",
+        "type": "sensitive",
+        "target": [
+          "preview"
+        ],
+        "gitBranch": null
+      },
+      {
+        "id": "nisVWui1y0JmnPYi",
+        "key": "CONTACT_DATABASE_URL",
+        "type": "sensitive",
+        "target": [
+          "production"
+        ],
+        "gitBranch": null
+      }
+    ],
+    "deployment": "dpl_A28xKxBEAwJ431wyz5qTCNJB6Lag",
+    "url": "https://ju-tan-web-p0-test-d91yif1ft-ju-tan-studio.vercel.app",
+    "runtimeResult": "{\"access\":200}\n{\"unauthorizedHealth\":401}\n{\"unauthorizedWorker\":401}\n{\"workerStatus\":200,\"result\":{\"delivered\":0,\"pending\":0,\"reconciliation\":0,\"cancelled\":0,\"oldestPendingMs\":0,\"counterLag\":0,\"queueStale\":false,\"confirmed\":1,\"projectionPending\":0,\"healthy\":true}}\n{\"healthStatus\":200,\"result\":{\"pending\":0,\"oldestPendingMs\":0,\"counterLag\":0,\"queueStale\":false,\"stalled\":false,\"heartbeatStale\":false,\"latestFailed\":false,\"projectionPending\":0,\"reconciliation\":0,\"healthy\":true,\"latestHealthy\":\"2026-11-29T09:49:09.373Z\",\"day\":\"2026-11-29\",\"confirmedToday\":1,\"timeZone\":\"Europe/Ljubljana\"}}\n",
+    "unauthenticatedStatus": 302
+  },
+  "mail": {
+    "keyName": "ju-tan-pr96-e2e",
+    "keyId": "6bdfc142-ddd2-41f5-8147-1f59d897f0d4",
+    "uses": 1,
+    "status": "delivered",
+    "localTime": "2026-11-29 10:43 Europe/Ljubljana",
+    "emailId": "01a226af-cd28-706a-8e66-7f719abc0b67",
+    "logId": "b3d18586-e32a-4611-88b0-0ee3d5ec3855",
+    "matchingNeonRows": 1
+  },
+  "production": {
+    "project": "wandering-meadow-52429930",
+    "role": "contact_app",
+    "privileges": [
+      {
+        "database_name": "neondb",
+        "runtime_role": "contact_app",
+        "rolsuper": false,
+        "rolcreatedb": false,
+        "rolcreaterole": false,
+        "rolbypassrls": false,
+        "rolreplication": false,
+        "can_create_in_public": false,
+        "can_create_schema": false,
+        "can_select": true,
+        "can_insert": true,
+        "can_update": false,
+        "can_delete": false,
+        "can_truncate": false,
+        "can_read_daily": true
+      }
+    ],
+    "observedConnection": [
+      {
+        "runtime_role": "contact_app",
+        "database_name": "neondb",
+        "application_name": "ju-tan-contact",
+        "backend_start": "2026-11-29T08:55:37.426Z",
+        "query_start": "2026-11-29T09:50:37.467Z",
+        "state_change": "2026-11-29T09:50:37.467Z"
+      }
+    ],
+    "confirmedTotal": 1,
+    "duplicates": 0,
+    "liveDeploymentPreserved": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+    "sha": "ea601805814587580039ebd17d33ed7a713a8dbb",
+    "tlsEvidence": "Source enforces rejectUnauthorized:true. Backend pg_stat_ssl was false behind provider; not represented as an end-to-end TLS handshake measurement."
+  },
+  "rollback": {
+    "baseline": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+    "sha": "ea601805814587580039ebd17d33ed7a713a8dbb",
+    "actualCodeSyntheticTest": "PASS: tombstone skipped and duplicate rejected even without receipt",
+    "executed": false,
+    "condition": "Preserve current production DB, Blob, encryption, receipts and existing projection. No database restore; old worker cannot rebuild tombstones into empty SQL."
+  },
+  "ci": {
+    "id": 46248662891,
+    "sha": "544a700d6795788de0f2fff0b54333f37ecc2c2a",
+    "conclusion": "success"
+  },
+  "incident": {
+    "scope": "Only test worker/monitor and temporary share link appeared in a local command syntax-error output.",
+    "remediation": "Both test credentials replaced, exposed share revoked, affected deployment soft-deleted with 1-day recovery and verified 404. Encryption key and Resend keys not exposed or rotated. Final temporary share also revoked.",
+    "deletedDeployment": "dpl_5LKMWay7PVnnHQ9fjNcnkJLbUS9u",
+    "deletedUrlStatus": 404,
+    "doNotRestore": true
+  },
+  "noProductionDeployment": true,
+  "noMerge": true,
+  "noProductionDataDeletion": true,
+  "noNewSubscriptions": true
+}
+

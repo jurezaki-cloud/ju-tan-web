@@ -1,0 +1,17 @@
+# GA4 — exact owner steps (29 November 2026)
+
+Verified 29 November 2026 in the signed-in Analytics UI: JU-TAN Studio / ju-tan.com, property `566113293`, stream `16432084979`, URL `https://ju-tan.com`, measurement ID `G-8Y5Z1S1GMG`. The Enhanced measurement switch has `aria-checked=false` (Off). No change was needed or made. With the main switch Off, the UI does not expose the advanced sub-option controls; their stored values were not separately inspected. This closes the account-side Enhanced measurement gate; it does not claim a new live browser-network test. Existing code/consent tests are unchanged. Google Ads was not opened or modified.
+
+Verified settings URL: https://analytics.google.com/analytics/web/#/a417636012p566113293/admin/streams/table/16432084979?restoreUserState=true
+
+The following steps remain the maintenance procedure if these settings are later changed.
+
+1. Sign in to [Google Analytics](https://analytics.google.com/) with Editor or Administrator access. Select the JU-TAN property, then **Admin → Data collection and modification → Data streams → Web**. Verify stream URL `https://ju-tan.com` and measurement ID **G-8Y5Z1S1GMG**. Stop on a mismatch.
+2. Open **Enhanced measurement** settings and record the current state without visitor data. Set the main Enhanced measurement switch **Off**. If it is already Off, leave it Off and record verification. This is the intended minimal configuration for this site's manually emitted pageviews.
+3. If the interface still exposes per-option configuration, verify **Page views → Show advanced settings → Page changes based on browser history events** is Off and **Form interactions** is Off. No automatic `form_start`/`form_submit`, search-term, outbound URL or download measurements are required for this implementation. Save the settings if the interface requests it, reopen the stream and verify the persisted state. Page-load `page_view` is suppressed in code by `send_page_view:false`; history measurement is an additional account-side setting, not covered by that parameter alone.
+4. Save a settings-only screenshot or note with date, property/stream ID, actor and the verified Off states in the existing restricted project record. Do not include visitors, emails, keys or browser session data. Return only that verification to close the account gate.
+5. After approval for a manual owner verification, open a clean session, decline Analytics, and confirm in browser Network that no GA4 collection request to `G-8Y5Z1S1GMG` occurs. Then explicitly allow Analytics, navigate between two public pages without submitting any form, and verify one `page_view` per route change, sanitized `page_location` without query/fragment, and no form events. Ads consent remains independent. Do not create a fake lead or conversion. Account settings cannot be proven by the prior mocked GA4 tests.
+
+The existing implementation is `lib/google-ads.ts`: Analytics opt-in, `send_page_view:false`, manual route pageviews, empty referrer, pathname-only location/title, Google signals and personalization disabled. It is unchanged by PR96.
+
+Sources checked 29 November 2026: [Google manual pageviews](https://developers.google.com/analytics/devguides/collection/ga4/views), [Enhanced measurement settings and events](https://support.google.com/analytics/answer/9216061). This is an account configuration checklist, not permission to modify Ads or publish the site.

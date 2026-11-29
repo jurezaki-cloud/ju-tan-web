@@ -20,7 +20,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Required for contact mail: `RESEND_API_KEY` and `EMAIL_FROM` (or `FROM_EMAIL`). See `.env.example`.
+Production/local contact mail uses `RESEND_API_KEY` and `EMAIL_FROM` (or legacy `FROM_EMAIL`). These production Vercel records must remain Production-only. Preview requires its own `CONTACT_PREVIEW_RESEND_API_KEY` and `CONTACT_PREVIEW_EMAIL_FROM` (Preview-only, independent sending key); it never falls back to production names. Preview intake additionally requires the existing durable inbox configuration and owner-confirmed `CONTACT_PREVIEW_ISOLATION_CONFIRMED=1`; keep that flag absent until all targets, keys and recipient are isolated. See `.env.example`. Existing deployments retain their old environment until an explicitly approved deployment/rebuild; changing scopes does not remove already embedded credentials.
 
 ```bash
 npm run lint

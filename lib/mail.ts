@@ -1,11 +1,14 @@
 export function getMailConfig(): { apiKey: string; from: string } | null {
-  const apiKey = process.env.RESEND_API_KEY?.trim();
-  const from =
+  // Preview must never fall back to production/shared credentials or sender.
+  const preview = process.env.VERCEL_ENV === "preview";
+  const apiKey = (preview ? process.env.CONTACT_PREVIEW_RESEND_API_KEY : process.env.RESEND_API_KEY)?.trim();
+  const from = preview ? process.env.CONTACT_PREVIEW_EMAIL_FROM?.trim() :
     process.env.EMAIL_FROM?.trim() || process.env.FROM_EMAIL?.trim();
 
   if (!apiKey || !from) {
     return null;
   }
+  if (preview && apiKey === process.env.RESEND_API_KEY?.trim()) return null;
 
   return { apiKey, from };
 }

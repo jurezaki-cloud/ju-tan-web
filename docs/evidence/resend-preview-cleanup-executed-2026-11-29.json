@@ -1,0 +1,2924 @@
+{
+  "checkedUtc": "2026-11-29 08:32:25 UTC",
+  "scope": "PR96 Resend only; same branch; no deployments/merge/production rotation",
+  "approvedManifestCommit": "9aec51504f880ace8303f383e247c21596df69ff",
+  "authorization": "Owner GREMO followed by NADALJUJ and completion instruction, after exact 230-ID manifest and 2FA",
+  "method": "Vercel dashboard Delete Deployment with Recently Deleted recovery; no permanent purge",
+  "recovery": "Dashboard advertised remaining recovery windows 1, 8 and 9 days during execution. Do not restore an old Preview before isolation review.",
+  "mainProject": {
+    "id": "prj_x1kQsWKu7jQAh3fouKiXue0hsJJN",
+    "before": 284,
+    "after": 54,
+    "removed": 230,
+    "remainingPreview": 0,
+    "productionPreserved": 54,
+    "rollbackCandidatesPreserved": 48,
+    "liveDeployment": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+    "removedIds": [
+      "dpl_4fdhdZu9zQ86iyJUZX6wkvkxgSDH",
+      "dpl_EBCGqo4ZBSi2qBxnxes43hDYPfy2",
+      "dpl_GiYZ9WGqZRHDs6bXku1JJCBswWZi",
+      "dpl_6L3yraET7QdG4S5tm1qVtdNxYFXX",
+      "dpl_FzjS6hGGE949chtKbh7S1PSthoms",
+      "dpl_DJWkym7a7puwaYWtirSBRCH3JvQY",
+      "dpl_FvwZ5yyVFRCzJxnNK92pWmsWez6b",
+      "dpl_3GnZbiMJBe5oUCFrfnxGVwqtAV9w",
+      "dpl_617py1PrAg94ntxCtebXJ9gbP8DA",
+      "dpl_73cBMpHTJx5gS5m98Hdq9oJnYosF",
+      "dpl_9WTA5Dfi4FHGRSXuExa5NN8KMNWe",
+      "dpl_8AkLZ198A1n4pF6aZUstx9ZBMmjF",
+      "dpl_9ptnpj9uCvA6zD39EQ493UaY7bYa",
+      "dpl_YCBNfPivVpfTgSnBo7piK4pRWqfZ",
+      "dpl_3tg1ZXAYDJEzzwmMTzXWh6Zn4Z8E",
+      "dpl_FRRkE72vRegVWmBfq5T1Ls9ryWba",
+      "dpl_43gTfCw6CK838gcNGutr5dq7qBKp",
+      "dpl_FPNWPvAcJnYWenDbMmYiVRbQmDKa",
+      "dpl_28hwavpubQdStZmpsDPmZSXKXkPa",
+      "dpl_9yqnvH6r2LbrFepzqqWuLmeCvcTk",
+      "dpl_H23t4RDyz8v3G1UnKvbdvuxs2jJV",
+      "dpl_8NJKwVJFQquJJ9DZngUYNRwXY8a7",
+      "dpl_5dNd7eEBUKqkJ2jMR6ZK93PvM8KC",
+      "dpl_9c59T85gYHoCBkXMZBctcUuJGD9Y",
+      "dpl_CVzqqwQ4nZnPEx87sgyu9vUijqKN",
+      "dpl_4wcBXZGMhwqKryerkrVSspUPonr2",
+      "dpl_5DgovTbFqJbaJw4Re7ZLcNn8cVSk",
+      "dpl_43YcsWUEdX6vdjN8s91DB2NH8u52",
+      "dpl_HDkwK5hNjJxBJesP3iFApvBwgdE4",
+      "dpl_6rXTTcVtdSUaAvDLtXo2Dsg9uAwf",
+      "dpl_5YZ8NY723CLat64MMsxUvZsYNAcv",
+      "dpl_8BqGWjvAikx9u7DkQyHaTr322Twu",
+      "dpl_E1yCXAcUgENr1ai1G12FkH1p13hb",
+      "dpl_4ZEkRbz3UGzpVVP3ffk25StPKFe5",
+      "dpl_4MX5ETLNfJPbeEHaQjPRxsYo4vsJ",
+      "dpl_EY1RPQGV5kxHjXjQvLkxrh67t27q",
+      "dpl_58fNysytjipVGCM3dXGDfmBzn8ud",
+      "dpl_5wVJbZPyc5sCgSSeYsrb3AZ1J6hC",
+      "dpl_Bs8d2zi8EkNTxQtdM7khL6ut13cN",
+      "dpl_BgrM31g7tL4NoSPTBu4ibNY3UkMz",
+      "dpl_FbhVhu1zYRMeYK8Wrg1qaJ9XTWbD",
+      "dpl_AJy4sHVFLNUmK1hc5CxJtVKMDmaH",
+      "dpl_2BNVh3peWdx4GpDtSvmGGrPe22US",
+      "dpl_BREBNudc4faXbJYj4Yk4nSPzqFRr",
+      "dpl_7DGAXmv3d2f9PPXXnj9zS8pbgqgB",
+      "dpl_CA3fzKFSrvoXGzj21dgCnRRcDnmg",
+      "dpl_Xm1dMG8mX3eXKoEf26qa5id9LUsS",
+      "dpl_BfUNc9DPqd4ZCcyLqpcjRMuD5zLN",
+      "dpl_HJtn3vefHMXxkW3LaEUQMVSenS6e",
+      "dpl_7wK13Jv9dT3eBjf6B3uiGEN7mcYB",
+      "dpl_2gxm3LGPPDKjqdSUUUnbMYEagHGr",
+      "dpl_APTGktaQm8qtkCwS5WeyV34RrgYy",
+      "dpl_DtNFkpKAFAnjp5FojCvRALBPRqBQ",
+      "dpl_FhkRGh37MBfgviQf1Cc11jKwGGvE",
+      "dpl_buch1joyqxrihxk9YCgvpsRDY7ub",
+      "dpl_477d7PPW4aLjp3Eoz9KeT4qTWDhP",
+      "dpl_HAjChRxogqogzhd866sKf7HAreZU",
+      "dpl_4bKN7fKRQjrKB6MHL5HDaFnHDb96",
+      "dpl_9cJBKC4fTbCaSAsKJUbjij9eTaEh",
+      "dpl_EPjjV2CKzrvx5n4u4czro41u1xbG",
+      "dpl_AuAp72YKuQgh4w3UR9reF7EGjvXh",
+      "dpl_63dXd5rWZ7sJMmmRD18oZj1wsYKP",
+      "dpl_BUVb1Wvp76EchDY3AXeaJAEv7bAF",
+      "dpl_5UDKSRzeogc7Q6rwrHWkpxkdhubs",
+      "dpl_2pckRbGb7deYDHQk66cPbctvcfBy",
+      "dpl_J5XWzBjQno6sHAky4fbNWtRRQMAt",
+      "dpl_8ss1UmTRiAdVb4u55qK2gmJWaBxJ",
+      "dpl_Dv3QmPcGSjjeHEVYkomxsRS4o1Ji",
+      "dpl_9au9mHud66hL2EVjQSwPSk77gnEq",
+      "dpl_9Fsvffk5zaF5b6rDKpB8RG1pgUqj",
+      "dpl_EfxX8cUUL1tcXP7kVJ8U2vJtcpZf",
+      "dpl_C74XVq76fwABJNvoCGeYKx2u9FNT",
+      "dpl_BqEWY1BB7YrxC4hgBKbYBz9WAFCP",
+      "dpl_G8V5XMdjXV1LzUDFKoT1og5527CH",
+      "dpl_7vXCyzHS44cFvEkbcmcVgTHx9p6n",
+      "dpl_EASkWgq2m8UVUrLLgtRkJ9ALkZYZ",
+      "dpl_94jzLRjcix2ZKizxdCDpQwv4kPja",
+      "dpl_6NEuYquc77wN6dacHX7WbT2rxuDX",
+      "dpl_3qHrYbdTSwrXg6UZB6vh1c7Xuy8S",
+      "dpl_DDJo7uTDtn15UsmSroK8toSfHaDL",
+      "dpl_42ou5ErBocnrLq8D94Mvcj1QRqR3",
+      "dpl_B1iD7rjGyrkFTXxA4RyvRkusQU5e",
+      "dpl_HPqbrRzq85sLwVrWPadSW1A5Qeao",
+      "dpl_Morz1cRsdMRsFspys1u4rDvj2Ynv",
+      "dpl_GkezCB2coAD2wdQXpceV1Y3kYi7i",
+      "dpl_Eevc2dACE75HUYtcK1GrphWoXxBY",
+      "dpl_FommEoEYKSJibTtAbuQxvMNxXMMH",
+      "dpl_De9oJKTk6Rb7xDx7WyUTBwnEhkRh",
+      "dpl_AnShFeBRwCr9jreinNoWnicC9Se8",
+      "dpl_Fck9NwePmSX6qSsg5B7MQNT1bV74",
+      "dpl_4QyCqdJBvMmEYPqxSRqTbbaFLJeu",
+      "dpl_678YZjiZMn5omKg8ZzRc6c3QJAkn",
+      "dpl_DGH6D5jwQkdcbYaAmMSa56paJbfb",
+      "dpl_7avx9NcL362Psqykh5MDdJUW1VDU",
+      "dpl_aH9XmJbnNC3rHidJveLp8qcreZBj",
+      "dpl_CikGySuYXbEeSaJFRdkpEAeYsKuC",
+      "dpl_8sxqPpDw41jbRoHmPFs5RFDxnJZK",
+      "dpl_BTUYqgUqW6p4cCjWFn9Ng14wTCqE",
+      "dpl_B3pkVBoQH96GdT8wQgBgzeaseYLs",
+      "dpl_327bj59pdmx7ZkbUoxpwbWmYGBgb",
+      "dpl_AfudFU5TtGchpqtPcBnesxYX735R",
+      "dpl_GQP18R9tQSgyRuMrdRFED433NbAk",
+      "dpl_9pRS39tdziQkC4HS1vW8czJhRCLR",
+      "dpl_DgV5S951zErNwXyLNDf6u1PcbGEy",
+      "dpl_DdJDwE4gbTw83f8LLsqZ26Bv4GXk",
+      "dpl_ABuRrH4rU2W9dhTGUBCtYTEgfNYd",
+      "dpl_BiJNrKX9dLsnB5QUiuNRbrqWFNfL",
+      "dpl_FamkPdVLQ7BXPCzaS3RBM4kooqeP",
+      "dpl_JBUENTk3Qc2veChbuwsNxSfKcN8v",
+      "dpl_Hai7q69F3sZ944qbyxmW5eNu3AJm",
+      "dpl_FmV23tgmsQGGmHwpafDDDK7Mz9gp",
+      "dpl_GHn2DLzkp6mnQRfWjwn3UdKkTdSP",
+      "dpl_HHUayAyAAhi4sZyZrqhcWVCk4Lzj",
+      "dpl_AN49QxXpJJVfr2j8Mjn4frrr66Rs",
+      "dpl_6rdVfaJoosBBJ2hQmTfKj3659YTk",
+      "dpl_E1YY3XGs1vz3sZzoss7KPfQvmiKy",
+      "dpl_7uKaTvQbp4XSzreGj6MmTMA2WS1o",
+      "dpl_HeMQnuLk6TuSC9uNwbgcfupc3AqY",
+      "dpl_H5pW12rzthPLkkYjwQzn8qyiaaoq",
+      "dpl_2Yyv52hvdfgqRj3FQgiGoDrY36iQ",
+      "dpl_NqhzRU62uV43TZw2PsHD21AGspVT",
+      "dpl_3pEnd1X7UP3gEh2oeh94UjPpCmRJ",
+      "dpl_BsjMrEf3z1JoPirjjFMoKZWkpK23",
+      "dpl_F3AvUMXn4LozbRPEHz4gEN4NEkV6",
+      "dpl_HrqXzG9Dxdj4vhHNFvYDKri6VBK4",
+      "dpl_AkeoS5bLnoue5yfWtdpNsCwAe9QU",
+      "dpl_E2y7UdXZpndAjCPNQPAVku8fBKHi",
+      "dpl_3zQ31KLcRU3Z1NhQKBpgho4fDsEd",
+      "dpl_9krmj3gp8nCDjBDQTx4mwN9NSMij",
+      "dpl_CWuJxSxCPmxZHnnRwx3jPbjQV5ZH",
+      "dpl_9Hu3VMGNxBNFoAiGKWAzLy2fmoLo",
+      "dpl_3hsKSV6GwzD6owo1HDCHBQM6om6Q",
+      "dpl_AGF6bEtMxPfi6DaNhazei1AzhhYm",
+      "dpl_7Rr5kDA8ZxWwKgNXY2xr4rXKfBfc",
+      "dpl_G24JE4QQ28UoRbghbDeP588gm2oZ",
+      "dpl_CQRHGy28zjoMUXgt8VdHyc4BKNr2",
+      "dpl_7dSaPX7Z4tWqTBLFw6wXS4uTX9H1",
+      "dpl_E3mXNefRZEsCbQjNYxQxKsBDSuji",
+      "dpl_DiTkDAQ5nKjqC4eTvbA8TfHTL6Lu",
+      "dpl_GsJbZaBuuNCrpd8DEBhvU81wrobh",
+      "dpl_D4JLyFdjG7uCsYFNb8MGUbPuEu5d",
+      "dpl_CHqgr8tWWTKdnEwkD4cmFSVYTsfv",
+      "dpl_9tYS99BT89E2uMhRJiCaezhK9gDr",
+      "dpl_5LzTeeiZGHAfrxrZ7YFXqvxk1sNS",
+      "dpl_AcDj5i8N3RoUQa2q8eCRmpmZwvHf",
+      "dpl_CGaQyTi5t4Ucai3Mj6gHpXpxNrsJ",
+      "dpl_BAbXjSBg8DrQhySANKiwDGitga3q",
+      "dpl_7xPRt4sMuhUyx5uP8YCJuLg6MW9c",
+      "dpl_HdP6b8krAYqbasxi8pdWJNhduDiK",
+      "dpl_A6eWN6zeAHgDnUuehnzWwUmNEr7r",
+      "dpl_AbqxWugDccWnG3tMJHt96fuaLGLt",
+      "dpl_6abxsM4rffPgAWfYBwwKjHHeBFuf",
+      "dpl_6DrW7rS2Dfj8QcZpaCDaVLf9mxLV",
+      "dpl_9pATu5pW8ATRixjEpTkXFzaMLvcq",
+      "dpl_EEHtrmRRudarJoayDcBpFjd1CQTY",
+      "dpl_6wTd4cMLtCZmzdpcZMt1RUBm1Fw1",
+      "dpl_2QjuYWss5NCmzWPftQw16RT6QaSh",
+      "dpl_7ZYpc6nmaWjFHVunPXJBKGPUqMdt",
+      "dpl_B4TK74ZyuhKEAGQHypJk2Ky431sh",
+      "dpl_HuXnCdfkYdZSdzRHTzZzYdnxyQmq",
+      "dpl_8CMs64oGwi5oEDXe1Fao9iLueyaw",
+      "dpl_EQK2cSqnFbcWNnJeZCQgeboP5hQ3",
+      "dpl_GSM5Pj71qeSWPX7KYepZkL2YaXG2",
+      "dpl_5k7czgTQthcqjhvRE7UFXZgCkMah",
+      "dpl_4c9ppvyxFBztQPBTUbufpFD5PmJB",
+      "dpl_DgrjEopabDsJ6MQWjDWxbT81y7Mu",
+      "dpl_A7DGcnoP8KZXz4L5La1vkMkYd9sf",
+      "dpl_5b7Neyn5Wxc8PXQgH2kHprHrpJ7g",
+      "dpl_9qr75xurRvkdf1jMXqfa3pmWx7rS",
+      "dpl_74b1x3nReYXnRLzMYaAfK6NTZwQd",
+      "dpl_2NsYdwJRSVz4wH4ApyXmufSrhKNM",
+      "dpl_D1YDDBKd1yhUN21fPNjGDViWFMbt",
+      "dpl_72uX6B9sGDL9z3yjJAbnZnVxADh9",
+      "dpl_FvvW3KwCoNp74TjoY1QgEMRt7wKF",
+      "dpl_F2giX6yC8TzQPC2rptQZXrNMjoJw",
+      "dpl_9PX5cm24hoAYyaGzSVKjuD3omp9t",
+      "dpl_5azc662o4VMKAtzNjGqCf6wmZirD",
+      "dpl_7DLZEdxTgAEeBksfjGP1tvN364xb",
+      "dpl_5tEGGqTCxWDFVxauSqaNGFfn3Hrb",
+      "dpl_5aYfBcrPNBPhLLQ3gdEkE3aAiY3R",
+      "dpl_GJavKjWBnUSEHhgwY3f6roxGRao5",
+      "dpl_2rMnARd1yDnSZipY729HwzSa93PZ",
+      "dpl_ERJQBi8dmGTJ9quVTjRrzwSFQLog",
+      "dpl_9j94HVhkQ5PDkvH9rTaRvzhNYHmK",
+      "dpl_3SGTwD8dgqQCgRKju5C9nRkEs54a",
+      "dpl_8JsMVvCkopD8hasbXxtD5dAaNL9o",
+      "dpl_BW3NCM8aeSECLmGukidrqCRrZPHM",
+      "dpl_3GVfjMV62jeg2sjEaWh9tSuHgLAf",
+      "dpl_8c4nXYqQSmgYb5ALGPYJqNhP7Lks",
+      "dpl_FSZVc3BXqvweH56Q7gpycnvzzn86",
+      "dpl_5ewsS9ZNkqLDtPWtzxGUVnPGhU6B",
+      "dpl_6aQa7mkrhqovqRxnSMtxLkmPwPub",
+      "dpl_EDgxH5mvK2aidmCcrtA1bJJd9A5P",
+      "dpl_9vqqk5PoRLL7teCcpMz6yGRoBYTk",
+      "dpl_6hRttVH2kXf15ceQQF1BW8NeyHJu",
+      "dpl_FXE1rtVsD4VHnatNJ1jyy8NauJXg",
+      "dpl_8Vd5HMUEgiT5RNTBgFio9cK5kSQ5",
+      "dpl_AS3zsU6ua5pXB8567ggyaVbbFRWm",
+      "dpl_BQE9iLpZUS4DpjQqgG36nCwuPSfq",
+      "dpl_GRkqrvg47LWNM1FkHhQ66JgWwsJQ",
+      "dpl_EC5TeK6UAMNxxaCnFBrLTXbJbVzM",
+      "dpl_CGgyPXbXqcXPLyWyr82LY44M44nW",
+      "dpl_EkrtAqvoyMWNGivmdMJLRd483CBk",
+      "dpl_Cj3xcPgQwCpWneedeHYpmBRPPQyt",
+      "dpl_DhNqihengzJs4u7SKRC6dNDjKRnP",
+      "dpl_8Bkv4upE3rtZyHD3MzapBHNtvmxT",
+      "dpl_JEENy69Kcd9Kx6gcSN6hrzGDou4b",
+      "dpl_2TF3EQT8GskrFfdRGfTUZv4rW2dS",
+      "dpl_XvLv4qY3t5Ep5gHyL3icKvd8AVbN",
+      "dpl_4nW7cioNWHZ1zaY2szbQAFy3hRbk",
+      "dpl_H4tFwxUaTunzaQvZDp8chD5hxMwC",
+      "dpl_3daxvWSw5AjWSxdaFyrGZKAPkfdB",
+      "dpl_4h3LzrURJLNajskoLPv12krx84fu",
+      "dpl_Akdq4vWdk7D72S1XpTS28GhiUooV",
+      "dpl_Gs2G3ZrSfHSFPZnxc6Uuavw5Bbfg",
+      "dpl_D7bDBD7MK51DXSstr6hpS51fNnzu",
+      "dpl_F8y8Chkpmne15eAn5zmMb9iPkpNW",
+      "dpl_9mWXS7B9pr63e6KffwZCQvSkJskd",
+      "dpl_E7CBzGkXgB9NgMfZLEYRzEbdiPr4",
+      "dpl_5abBsKjhdvpK6cQcsfMFwgenjBf3",
+      "dpl_87eGwPKCK6TUnxp3eYNVpBtvtAL5",
+      "dpl_3RwGxJX5McmcQjJN3dvqGaEtPxxY",
+      "dpl_CyCL2VZZccFD4nZ4UMNj4GmDXKeb",
+      "dpl_AFZS2bfusxjLFjH57idMQTtHVvDX",
+      "dpl_Aqd4WCMD4aMbKxXJAjtvGB9zVXpu",
+      "dpl_7qRqvSdizg3sdQVNyseWdeYzW5CQ",
+      "dpl_6TWgUF9RnSokM41akXqwjhwBuzzp",
+      "dpl_Ft861DJNQDQRJWu9M36o92k3VE9x",
+      "dpl_5j6zbvnzo4q2Q8zLLrxNM85nN56B",
+      "dpl_6dGQUHrNrNuzPqL8eRX8Pg7TM8Zb"
+    ],
+    "preservedIds": [
+      "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+      "dpl_7d3WZaxbUeX3BSFB59JRqx9SmqZp",
+      "dpl_HdSMZV7ATeq2fhmkXy5HgHMQy9FE",
+      "dpl_HAo39o9GNzLVTeEdkBuh2kcgWRcF",
+      "dpl_CiL7LsayuyvnDwAzkK86RBkAu3xp",
+      "dpl_7BKU14SF8byAkoyoeVoG2h77gDXE",
+      "dpl_CJM1pu6CpkqX2VSvBre9iVFjBej3",
+      "dpl_BGYBKZu2Yo2emNAffhv2PtyAFo3X",
+      "dpl_CaUixXoJwvsuMTmbXRTG3F9K8XM3",
+      "dpl_8y1rNcxvsEC7axgphyZ8L5H5fzMb",
+      "dpl_GuMKNpxURTCczxGPo4zmMKgxMJe7",
+      "dpl_DDmTb94m3TNqscS6V661URrQUSKP",
+      "dpl_9aDW2tn9iNr4QU6ndQHonEpRtA8Y",
+      "dpl_4J3npA4FxiCF4Ec4pxSo3fxHMvFE",
+      "dpl_EmVkaCbbAB6MqLgUB4xAHu2ZNecb",
+      "dpl_4ujLGYWFhVgifDaurJwk5DeksK1P",
+      "dpl_AEWX3Phv1H5YD3f6oUe9qF7xiXrc",
+      "dpl_CySte1RkQuKQftYUoVzYQpqF5RWo",
+      "dpl_DdY6zxSRnorP7hFXJEuKmU3HhLCu",
+      "dpl_EJtePWLq3ofsi7qPZgKQMqPRvAT8",
+      "dpl_E67zevPiudek4sm4c8nqX7m8DnUP",
+      "dpl_C4gbtTMsYKENny8YYATdt7tR9cXC",
+      "dpl_EfLtdq8thHCthPf1sn4jPJQVqwLv",
+      "dpl_CMc92JERDdjSdeaoyEjvNHyH4xkr",
+      "dpl_74Xbi9B8njdgm1u3CLo1F6Qm4VVE",
+      "dpl_HFzFQCBuLr1mzyi9LPJSGyiqJF2G",
+      "dpl_7EmxoPePmgWtqnGhyPDmCPJNaF17",
+      "dpl_Fb5TC8RFe8eJ4RVxfUsMTihkWN44",
+      "dpl_5Qijne4Sy361H1fddmfgdNupdgsy",
+      "dpl_G1VKsfaj7ppct4d2BqKPjcZaxKk9",
+      "dpl_4gTMoncCPFhHiimYoymEfkPBHxDG",
+      "dpl_HA3Dq2zhhmvJsPRPsMDJViLbtcAb",
+      "dpl_9Nud42zBELfwJDQtd4HGu6hSCpni",
+      "dpl_CkMRhEXHShGh4Uk5yTVmku2Ycdqn",
+      "dpl_2zRNi1rkHgu7SuGChFboBXin9yFk",
+      "dpl_EKvx1iFiGZ9QjMawmTzspr2FudnQ",
+      "dpl_AuTU3rDu1DtAKe6dMERSASDYhg3b",
+      "dpl_D6WoBstvVa1WjhnjshRKJ1x68obE",
+      "dpl_9mzEjYTJY71HS2wFGTPJ8stKLyKN",
+      "dpl_FtfKTLhAmMfYt9ftL9wY5FKSKSFE",
+      "dpl_3arvPzn6dZxxXbEYsJwWqe4yPe3M",
+      "dpl_ARZZDvqyPtCH5K7pipBSrX5pEro4",
+      "dpl_DZ5sDPe9BpBB1KVAgAB9yFrVt5gP",
+      "dpl_9MX66qUKzsA29ZQQeoswAqAyr7wL",
+      "dpl_HYeec8VVFSdh3TP74PTvWbRKHua1",
+      "dpl_Ceu7w3MXFSNkVzSB2AxSVSnKHdA3",
+      "dpl_9EaiJJeBqueKkzxHAksdE8jCtcX3",
+      "dpl_CfWDaw53qvMeAmDqd3VnWTJS9WyZ",
+      "dpl_5rss9vs1QMsy2S2RxE1mWswc4TTm",
+      "dpl_D5jGvSUr9rnpGwHfQ2BZXWKo8kiM",
+      "dpl_FMgu88dTTY2iVHpAewEzR2czVN2s",
+      "dpl_HjzdktkTpwFbKMsepppEf3bfHJPX",
+      "dpl_76yC93MihezR12UTeLoMcjNtFaG6",
+      "dpl_9zym8KKnmn3AcmBJHmaC7RY4TWud"
+    ]
+  },
+  "testProject": {
+    "id": "prj_tcWXcm9JnJSdMuNLe14spPH9JlqA",
+    "unchangedDeploymentIds": [
+      "dpl_EruCGXiT3KHfevarddKnWMvzSCET",
+      "dpl_3NtzHqE6nQD9P3JQvnGS48hdTpqv",
+      "dpl_7BAovkMkaXPcdEDHgLhK465dcyap",
+      "dpl_1qMaZYSzW7L8CLH2nmJ8rC4abms5",
+      "dpl_73r5dk2gGPJRjcvtoHuMGtxauHe5",
+      "dpl_7A1EVCpxTnrmWQMeECoTNDrHvHkh"
+    ],
+    "readyPreview": [
+      {
+        "id": "dpl_EruCGXiT3KHfevarddKnWMvzSCET",
+        "url": "https://ju-tan-web-p0-test-75erv2jqb-ju-tan-studio.vercel.app",
+        "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+        "createdUtc": "2026-11-27T19:48:20.211Z"
+      },
+      {
+        "id": "dpl_3NtzHqE6nQD9P3JQvnGS48hdTpqv",
+        "url": "https://ju-tan-web-p0-test-n1wnyo7zk-ju-tan-studio.vercel.app",
+        "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+        "createdUtc": "2026-11-27T19:39:41.005Z"
+      },
+      {
+        "id": "dpl_7BAovkMkaXPcdEDHgLhK465dcyap",
+        "url": "https://ju-tan-web-p0-test-3rn9hkf3d-ju-tan-studio.vercel.app",
+        "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+        "createdUtc": "2026-11-27T19:34:25.590Z"
+      },
+      {
+        "id": "dpl_1qMaZYSzW7L8CLH2nmJ8rC4abms5",
+        "url": "https://ju-tan-web-p0-test-7duf9jdu5-ju-tan-studio.vercel.app",
+        "sha": "09b527f7e7065d7c380b3212726aaa7f6ac0699c",
+        "createdUtc": "2026-11-27T19:20:51.947Z"
+      },
+      {
+        "id": "dpl_73r5dk2gGPJRjcvtoHuMGtxauHe5",
+        "url": "https://ju-tan-web-p0-test-5slwxutqp-ju-tan-studio.vercel.app",
+        "sha": "b686b3100af8513d305e2060d560d3508fbffdc0",
+        "createdUtc": "2026-11-27T17:42:45.878Z"
+      }
+    ],
+    "status": "BLOCKED: immutable historical key values unavailable; five preserved READY snapshots were excluded from original deletion approval."
+  },
+  "currentMainMailEnv": [
+    {
+      "id": "2k1I9NQ6MQjbTXf6",
+      "key": "CONTACT_PREVIEW_RESEND_API_KEY",
+      "type": "sensitive",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": null,
+      "createdAt": 1795912404343,
+      "updatedAt": 1795912404343
+    },
+    {
+      "id": "RVBA5K3GfQdI8GUF",
+      "key": "CONTACT_PREVIEW_EMAIL_FROM",
+      "type": "encrypted",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": null,
+      "createdAt": 1795912059946,
+      "updatedAt": 1795912059946
+    },
+    {
+      "id": "1lEX7hunR4JmMs9J",
+      "key": "RESEND_API_KEY",
+      "type": "sensitive",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "createdAt": 1789327569012,
+      "updatedAt": 1795911222476
+    },
+    {
+      "id": "oX7hQ3Y0R492a1Mg",
+      "key": "EMAIL_FROM",
+      "type": "sensitive",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "createdAt": 1789327569012,
+      "updatedAt": 1795911245572
+    }
+  ],
+  "currentTestMailEnv": [
+    {
+      "id": "DouFbFGs1no8OyTB",
+      "key": "EMAIL_FROM",
+      "type": "encrypted",
+      "target": [
+        "preview",
+        "production"
+      ],
+      "gitBranch": null,
+      "createdAt": 1795779081671,
+      "updatedAt": 1795779081671
+    },
+    {
+      "id": "6kneOkHnlPMYzjFv",
+      "key": "RESEND_API_KEY",
+      "type": "sensitive",
+      "target": [
+        "production"
+      ],
+      "gitBranch": null,
+      "createdAt": 1795778826529,
+      "updatedAt": 1795778826529
+    },
+    {
+      "id": "YuzjsqECoLDAQJwz",
+      "key": "RESEND_API_KEY",
+      "type": "sensitive",
+      "target": [
+        "preview"
+      ],
+      "gitBranch": null,
+      "createdAt": 1795778826529,
+      "updatedAt": 1795778826529
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "ju-tan-web-a9fdf9-routes-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_EJtePWLq3ofsi7qPZgKQMqPRvAT8"
+    },
+    {
+      "alias": "ju-tan-web-git-audit-seo-security-20261024-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_2c1whJhVJ9BuPHotREqTVkzFEGno"
+    },
+    {
+      "alias": "ju-tan-web-git-analytics-aggregate-confirm-2f9c0d-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_2syuk2SY3imTP1H3qMf1zm9zCuoV"
+    },
+    {
+      "alias": "ju-tan-web-git-fix-consent-gated-visit-tra-8b0291-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_J1Pv3ggCws7cmcfdLmQZZAxcZzvX"
+    },
+    {
+      "alias": "ju-tan-web-git-analytics-privacy-safe-inqu-95b9fa-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_4sEVdWfijAUo9CgtUtsQUTi8ciPR"
+    },
+    {
+      "alias": "ju-tan-web-git-conversion-prefill-inquiry-239f1e-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_AZYb9oqo3UQExd1iVpDGVDvZSLFu"
+    },
+    {
+      "alias": "ju-tan-web-git-conversion-contact-brief-gu-b485b8-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_CSnKf3cCnpLw933mpQYVwtcmvAvd"
+    },
+    {
+      "alias": "ju-tan-web-git-feat-magic-surprise-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_AQuvKn2x9cLZYZZxubBRbWqbhUK8"
+    },
+    {
+      "alias": "ju-tan-web-git-conversion-case-study-early-9ec864-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_9UCGpr4jZFCafQFiwC51UBrZxFnE"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-web-service-real-case-s-87fd8e-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_E82qBysgqKwRXGQLkAnSFKAM1CGp"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-project-specific-social-22910c-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_2L6oBMSHNh79mQxf9pj4NrBppywW"
+    },
+    {
+      "alias": "ju-tan-web-git-perf-hero-h1-immediate-paint-2026-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_4mw1kRwto7iWGei3ygh81hx43Yx3"
+    },
+    {
+      "alias": "ju-tan-web-git-perf-hero-pointer-frame-thr-801e7d-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_2w3pNo4Z5WQseCCdbrTjkoqZdAfM"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-web-copy-polish-oct-2026-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_7xmE9pkz2soHdFRpBicBTHjYP8qM"
+    },
+    {
+      "alias": "ju-tan-web-git-perf-reference-images-mobil-885eba-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_BFATKNtA2XfuQj828qmsVjJkL2oW"
+    },
+    {
+      "alias": "ju-tan-web-git-perf-mobile-navigation-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_94pXnnzCRAM3h43TbbBif1UkdbfE"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-local-services-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_3DSFS2JnBSd4RyqELQM1scrDVMz4"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-references-conversion-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_DuF4xY2uyqmMMhfujASv1KNoPtSF"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-organic-visibility-oct-2026-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_9v2NDGTmEJYnYpVypm4dE2oJu5AD"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-office-workflow-50-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_h5DVKfVHgj36GPQmswgs4xZGVqWP"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-software-implementation-49-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_ivvUrdKQTQoqx46AWBSGtr1WRyYm"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-web-project-brief-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_9QXLHj4YG7x8tbz5MfuLeQnExH1w"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-graphic-design-pricing-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_GTtccQQYAz7cnM4WffDbtgGNk9zN"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-software-use-cases-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_TWnQqgLU3a4TQ6qtY5jVYZgmFcay"
+    },
+    {
+      "alias": "ju-tan-web-git-perf-hero-background-server-d31856-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_6nkHMYY1FHaKdiNpTeYhBrAy2DT9"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-references-service-navi-c754ba-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_G5kWXbbLXEgQybnNcybnteZsQzMN"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-web-design-case-studies-822337-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_4c2sdD5Qo4oDWBa6g2fu4RBSmpP5"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-targeted-improvements-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_4wXyQc1nfybNrzfFRtDB59KXykuE"
+    },
+    {
+      "alias": "ju-tan-web-git-fix-contact-review-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_E9vptw9whR8DirEqPUn2Lqjk1Ay9"
+    },
+    {
+      "alias": "ju-tan-web-git-content-reference-upgrade-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_HCu3gVvueSsFE6vF9nuhSvqPSPkv"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-ten-target-queries-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_AUhpFX3AMJoPGyNbysZHazyZBYh7"
+    },
+    {
+      "alias": "ju-tan-web-git-content-logo-and-project-studies-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_G3yJ2MXCBa8EshkaH7bdvQV7Gv1a"
+    },
+    {
+      "alias": "ju-tan-web-git-fix-google-seo-audit-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_6TEcVYNWRaV9TJZFEt6rj6pvf9ZQ"
+    },
+    {
+      "alias": "ju-tan-web-git-release-office-108-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_HTGa9D15dQnHmfFVEgVhkuGHWfjD"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-google-html-verification-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_4svKko98BZj4MvhWJJuQC1KzZswc"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-google-url-prefix-verification-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_8ongihinEGKQePkCTamNSFyVZW4A"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-content-depth-faq-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_GUwW2SPgThkFUz5eawJD3MKXtTtT"
+    },
+    {
+      "alias": "ju-tan-web-git-seo-organic-visibility-2026-10-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_9rifVBWqmDgiJTTeuWefmcyXXcoy"
+    },
+    {
+      "alias": "ju-tan-web-git-release-office-101-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_6wSNB3UAtzdZdG47oi87VmddHhVE"
+    },
+    {
+      "alias": "ju-tan-web-git-fix-desktop-license-activat-4edb44-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_7QHsL5wo2EKkbCCxSoLRJQDGZPKo"
+    },
+    {
+      "alias": "ju-tan-web-git-fix-private-office-installe-e36918-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_7dVhzQdposE7ydVZ6ENRyo2DaBPM"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-company-lookup-vies-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_CuNAGqXfnkkvwp4QtkpoGaSMXsNm"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-company-lookup-api-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_Ccw1JNjyJcX6Cqw7yU6XxLCPyXyZ"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-admin-dashboard-status-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_FanAc6j5BDQSo1teRzy4zEWYAjJJ"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-download-analytics-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_simAHsr28D9DK5UCA9vCTtXo3KVe"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-visitor-analytics-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_H5FdUbyVMSNTHtF4SgFYJCyvmFmM"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-license-alerts-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_Ds9rRvKwQHHRUaf82UycATuhVYSK"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-license-backups-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_Fo3WNSkEWPfubbKwuaXozH42ZwDz"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-license-details-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_VFL4p6Ds8S7g3xJb9UnJ1xCdDMnk"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-license-management-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_H2YTm8VrvJQxAPVZWFY8TM1eLeRy"
+    },
+    {
+      "alias": "ju-tan-web-git-feature-license-admin-dashboard-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_to3RUPH5phTwnaydx6GJbosnzW4m"
+    },
+    {
+      "alias": "www.ju-tan.com",
+      "deploymentId": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox"
+    },
+    {
+      "alias": "ju-tan.com",
+      "deploymentId": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox"
+    },
+    {
+      "alias": "ju-tan-web-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox"
+    },
+    {
+      "alias": "ju-tan-web.vercel.app",
+      "deploymentId": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox"
+    },
+    {
+      "alias": "ju-tan-web-git-main-ju-tan-studio.vercel.app",
+      "deploymentId": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox"
+    }
+  ],
+  "httpChecks": [
+    {
+      "id": "dpl_4fdhdZu9zQ86iyJUZX6wkvkxgSDH",
+      "url": "https://ju-tan-fxl0lun69-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:04.7795267Z"
+    },
+    {
+      "id": "dpl_EBCGqo4ZBSi2qBxnxes43hDYPfy2",
+      "url": "https://ju-tan-riqz3ru9e-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:05.0231029Z"
+    },
+    {
+      "id": "dpl_GiYZ9WGqZRHDs6bXku1JJCBswWZi",
+      "url": "https://ju-tan-1d3z4dhi5-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:05.4492070Z"
+    },
+    {
+      "id": "dpl_6L3yraET7QdG4S5tm1qVtdNxYFXX",
+      "url": "https://ju-tan-2d4wy981k-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:05.6945392Z"
+    },
+    {
+      "id": "dpl_FzjS6hGGE949chtKbh7S1PSthoms",
+      "url": "https://ju-tan-2i9meey4s-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:05.9252991Z"
+    },
+    {
+      "id": "dpl_DJWkym7a7puwaYWtirSBRCH3JvQY",
+      "url": "https://ju-tan-ibf0pdbtz-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:06.1423694Z"
+    },
+    {
+      "id": "dpl_FvwZ5yyVFRCzJxnNK92pWmsWez6b",
+      "url": "https://ju-tan-cgl7r6y5z-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:06.3745423Z"
+    },
+    {
+      "id": "dpl_3GnZbiMJBe5oUCFrfnxGVwqtAV9w",
+      "url": "https://ju-tan-8feodm78e-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:06.6089936Z"
+    },
+    {
+      "id": "dpl_617py1PrAg94ntxCtebXJ9gbP8DA",
+      "url": "https://ju-tan-cmlqw9841-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:06.8281008Z"
+    },
+    {
+      "id": "dpl_73cBMpHTJx5gS5m98Hdq9oJnYosF",
+      "url": "https://ju-tan-codebd8fk-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:07.1203791Z"
+    },
+    {
+      "id": "dpl_9WTA5Dfi4FHGRSXuExa5NN8KMNWe",
+      "url": "https://ju-tan-98lk4x0qs-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:07.4362835Z"
+    },
+    {
+      "id": "dpl_8AkLZ198A1n4pF6aZUstx9ZBMmjF",
+      "url": "https://ju-tan-770qa6wr8-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:07.6548082Z"
+    },
+    {
+      "id": "dpl_9ptnpj9uCvA6zD39EQ493UaY7bYa",
+      "url": "https://ju-tan-51jteifwp-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:07.8813126Z"
+    },
+    {
+      "id": "dpl_YCBNfPivVpfTgSnBo7piK4pRWqfZ",
+      "url": "https://ju-tan-mkzbmnrwx-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:08.1021109Z"
+    },
+    {
+      "id": "dpl_3tg1ZXAYDJEzzwmMTzXWh6Zn4Z8E",
+      "url": "https://ju-tan-mcpt09lz2-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:08.3305250Z"
+    },
+    {
+      "id": "dpl_FRRkE72vRegVWmBfq5T1Ls9ryWba",
+      "url": "https://ju-tan-qaadzza99-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:08.5496708Z"
+    },
+    {
+      "id": "dpl_43gTfCw6CK838gcNGutr5dq7qBKp",
+      "url": "https://ju-tan-ot5txy5yi-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:08.7851084Z"
+    },
+    {
+      "id": "dpl_FPNWPvAcJnYWenDbMmYiVRbQmDKa",
+      "url": "https://ju-tan-p4a4idzkj-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:09.0697200Z"
+    },
+    {
+      "id": "dpl_28hwavpubQdStZmpsDPmZSXKXkPa",
+      "url": "https://ju-tan-r9m66887p-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:09.2938030Z"
+    },
+    {
+      "id": "dpl_9yqnvH6r2LbrFepzqqWuLmeCvcTk",
+      "url": "https://ju-tan-3bd8xb5s5-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:09.5290174Z"
+    },
+    {
+      "id": "dpl_H23t4RDyz8v3G1UnKvbdvuxs2jJV",
+      "url": "https://ju-tan-cnfscs2nm-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:09.8242690Z"
+    },
+    {
+      "id": "dpl_8NJKwVJFQquJJ9DZngUYNRwXY8a7",
+      "url": "https://ju-tan-ijrqs3r9t-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:10.0422995Z"
+    },
+    {
+      "id": "dpl_5dNd7eEBUKqkJ2jMR6ZK93PvM8KC",
+      "url": "https://ju-tan-qfkgsiyst-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:10.2944181Z"
+    },
+    {
+      "id": "dpl_9c59T85gYHoCBkXMZBctcUuJGD9Y",
+      "url": "https://ju-tan-40o7c153q-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:10.5337054Z"
+    },
+    {
+      "id": "dpl_CVzqqwQ4nZnPEx87sgyu9vUijqKN",
+      "url": "https://ju-tan-2egidlizv-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:10.7648667Z"
+    },
+    {
+      "id": "dpl_4wcBXZGMhwqKryerkrVSspUPonr2",
+      "url": "https://ju-tan-6hazzswwf-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:10.9796648Z"
+    },
+    {
+      "id": "dpl_5DgovTbFqJbaJw4Re7ZLcNn8cVSk",
+      "url": "https://ju-tan-91fpgadth-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:11.2430476Z"
+    },
+    {
+      "id": "dpl_43YcsWUEdX6vdjN8s91DB2NH8u52",
+      "url": "https://ju-tan-nfvplgzd9-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:11.4762814Z"
+    },
+    {
+      "id": "dpl_HDkwK5hNjJxBJesP3iFApvBwgdE4",
+      "url": "https://ju-tan-coj42r19a-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:11.9271901Z"
+    },
+    {
+      "id": "dpl_6rXTTcVtdSUaAvDLtXo2Dsg9uAwf",
+      "url": "https://ju-tan-jf2tmbugr-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:12.2083680Z"
+    },
+    {
+      "id": "dpl_5YZ8NY723CLat64MMsxUvZsYNAcv",
+      "url": "https://ju-tan-67z38cy4e-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:12.4798128Z"
+    },
+    {
+      "id": "dpl_8BqGWjvAikx9u7DkQyHaTr322Twu",
+      "url": "https://ju-tan-3bgv48229-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:12.7069480Z"
+    },
+    {
+      "id": "dpl_E1yCXAcUgENr1ai1G12FkH1p13hb",
+      "url": "https://ju-tan-7z54y0zcn-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:12.9261166Z"
+    },
+    {
+      "id": "dpl_4ZEkRbz3UGzpVVP3ffk25StPKFe5",
+      "url": "https://ju-tan-ln9ia4ewo-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:13.1465333Z"
+    },
+    {
+      "id": "dpl_4MX5ETLNfJPbeEHaQjPRxsYo4vsJ",
+      "url": "https://ju-tan-q54io7t9q-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:13.3800651Z"
+    },
+    {
+      "id": "dpl_EY1RPQGV5kxHjXjQvLkxrh67t27q",
+      "url": "https://ju-tan-cu6ybdkag-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:13.6393958Z"
+    },
+    {
+      "id": "dpl_58fNysytjipVGCM3dXGDfmBzn8ud",
+      "url": "https://ju-tan-930lrqmhm-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:13.8764339Z"
+    },
+    {
+      "id": "dpl_5wVJbZPyc5sCgSSeYsrb3AZ1J6hC",
+      "url": "https://ju-tan-dmba46ae1-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:14.1037888Z"
+    },
+    {
+      "id": "dpl_Bs8d2zi8EkNTxQtdM7khL6ut13cN",
+      "url": "https://ju-tan-50jevzsfy-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:14.3440731Z"
+    },
+    {
+      "id": "dpl_BgrM31g7tL4NoSPTBu4ibNY3UkMz",
+      "url": "https://ju-tan-fzucqzowb-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:14.5933180Z"
+    },
+    {
+      "id": "dpl_FbhVhu1zYRMeYK8Wrg1qaJ9XTWbD",
+      "url": "https://ju-tan-r8eadi9vo-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:14.8213633Z"
+    },
+    {
+      "id": "dpl_AJy4sHVFLNUmK1hc5CxJtVKMDmaH",
+      "url": "https://ju-tan-yr17dpzb1-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:15.0436071Z"
+    },
+    {
+      "id": "dpl_2BNVh3peWdx4GpDtSvmGGrPe22US",
+      "url": "https://ju-tan-5wwear0g4-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:15.2797239Z"
+    },
+    {
+      "id": "dpl_BREBNudc4faXbJYj4Yk4nSPzqFRr",
+      "url": "https://ju-tan-4kwq5i1qf-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:15.4859281Z"
+    },
+    {
+      "id": "dpl_7DGAXmv3d2f9PPXXnj9zS8pbgqgB",
+      "url": "https://ju-tan-6kyprttfv-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:15.7176527Z"
+    },
+    {
+      "id": "dpl_CA3fzKFSrvoXGzj21dgCnRRcDnmg",
+      "url": "https://ju-tan-ox03ljtdu-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:15.9424371Z"
+    },
+    {
+      "id": "dpl_Xm1dMG8mX3eXKoEf26qa5id9LUsS",
+      "url": "https://ju-tan-dwn39ara8-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:16.1849997Z"
+    },
+    {
+      "id": "dpl_BfUNc9DPqd4ZCcyLqpcjRMuD5zLN",
+      "url": "https://ju-tan-m7kzd5wcq-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:16.4402933Z"
+    },
+    {
+      "id": "dpl_HJtn3vefHMXxkW3LaEUQMVSenS6e",
+      "url": "https://ju-tan-hmsnc7ooi-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:16.6652329Z"
+    },
+    {
+      "id": "dpl_7wK13Jv9dT3eBjf6B3uiGEN7mcYB",
+      "url": "https://ju-tan-6ufnv9rht-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:16.9722862Z"
+    },
+    {
+      "id": "dpl_2gxm3LGPPDKjqdSUUUnbMYEagHGr",
+      "url": "https://ju-tan-nncccutsn-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:17.2952287Z"
+    },
+    {
+      "id": "dpl_APTGktaQm8qtkCwS5WeyV34RrgYy",
+      "url": "https://ju-tan-japptik3h-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:17.5782885Z"
+    },
+    {
+      "id": "dpl_DtNFkpKAFAnjp5FojCvRALBPRqBQ",
+      "url": "https://ju-tan-dqvxqr3sb-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:17.8093581Z"
+    },
+    {
+      "id": "dpl_FhkRGh37MBfgviQf1Cc11jKwGGvE",
+      "url": "https://ju-tan-32hi8r2vf-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:18.0281608Z"
+    },
+    {
+      "id": "dpl_buch1joyqxrihxk9YCgvpsRDY7ub",
+      "url": "https://ju-tan-9jg8d6jd1-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:18.3026162Z"
+    },
+    {
+      "id": "dpl_477d7PPW4aLjp3Eoz9KeT4qTWDhP",
+      "url": "https://ju-tan-edl54e85k-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:18.5464556Z"
+    },
+    {
+      "id": "dpl_HAjChRxogqogzhd866sKf7HAreZU",
+      "url": "https://ju-tan-hn5twy53x-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:18.7894227Z"
+    },
+    {
+      "id": "dpl_4bKN7fKRQjrKB6MHL5HDaFnHDb96",
+      "url": "https://ju-tan-corauiam5-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:19.0064096Z"
+    },
+    {
+      "id": "dpl_9cJBKC4fTbCaSAsKJUbjij9eTaEh",
+      "url": "https://ju-tan-1dhnb2o2y-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:19.2168866Z"
+    },
+    {
+      "id": "dpl_EPjjV2CKzrvx5n4u4czro41u1xbG",
+      "url": "https://ju-tan-ipzvvz5jt-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:19.4458747Z"
+    },
+    {
+      "id": "dpl_AuAp72YKuQgh4w3UR9reF7EGjvXh",
+      "url": "https://ju-tan-p30k7f8o8-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:19.7281845Z"
+    },
+    {
+      "id": "dpl_63dXd5rWZ7sJMmmRD18oZj1wsYKP",
+      "url": "https://ju-tan-g88eztjs2-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:19.9752718Z"
+    },
+    {
+      "id": "dpl_BUVb1Wvp76EchDY3AXeaJAEv7bAF",
+      "url": "https://ju-tan-c1kejiau3-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:20.2222121Z"
+    },
+    {
+      "id": "dpl_5UDKSRzeogc7Q6rwrHWkpxkdhubs",
+      "url": "https://ju-tan-4qmpuede7-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:20.4579560Z"
+    },
+    {
+      "id": "dpl_2pckRbGb7deYDHQk66cPbctvcfBy",
+      "url": "https://ju-tan-nzmgd2svq-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:20.6960189Z"
+    },
+    {
+      "id": "dpl_J5XWzBjQno6sHAky4fbNWtRRQMAt",
+      "url": "https://ju-tan-jsahs5yss-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:20.9665160Z"
+    },
+    {
+      "id": "dpl_8ss1UmTRiAdVb4u55qK2gmJWaBxJ",
+      "url": "https://ju-tan-bv501udmt-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:21.2028682Z"
+    },
+    {
+      "id": "dpl_Dv3QmPcGSjjeHEVYkomxsRS4o1Ji",
+      "url": "https://ju-tan-b0o2xtbnx-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:21.4464030Z"
+    },
+    {
+      "id": "dpl_9au9mHud66hL2EVjQSwPSk77gnEq",
+      "url": "https://ju-tan-o53i552fo-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:21.6632639Z"
+    },
+    {
+      "id": "dpl_9Fsvffk5zaF5b6rDKpB8RG1pgUqj",
+      "url": "https://ju-tan-4u7tbwfwp-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:21.8791889Z"
+    },
+    {
+      "id": "dpl_EfxX8cUUL1tcXP7kVJ8U2vJtcpZf",
+      "url": "https://ju-tan-m67z386wb-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:22.2487897Z"
+    },
+    {
+      "id": "dpl_C74XVq76fwABJNvoCGeYKx2u9FNT",
+      "url": "https://ju-tan-ok995vl93-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:22.5036647Z"
+    },
+    {
+      "id": "dpl_BqEWY1BB7YrxC4hgBKbYBz9WAFCP",
+      "url": "https://ju-tan-6i4fkrgd6-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:22.7408251Z"
+    },
+    {
+      "id": "dpl_G8V5XMdjXV1LzUDFKoT1og5527CH",
+      "url": "https://ju-tan-oza31ds0o-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:23.0012495Z"
+    },
+    {
+      "id": "dpl_7vXCyzHS44cFvEkbcmcVgTHx9p6n",
+      "url": "https://ju-tan-ndrv8zx6b-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:23.2204643Z"
+    },
+    {
+      "id": "dpl_EASkWgq2m8UVUrLLgtRkJ9ALkZYZ",
+      "url": "https://ju-tan-hca5n21lj-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:23.4322596Z"
+    },
+    {
+      "id": "dpl_94jzLRjcix2ZKizxdCDpQwv4kPja",
+      "url": "https://ju-tan-8vj5ywt8l-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:23.6493511Z"
+    },
+    {
+      "id": "dpl_6NEuYquc77wN6dacHX7WbT2rxuDX",
+      "url": "https://ju-tan-5k3oxc7ze-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:23.8841154Z"
+    },
+    {
+      "id": "dpl_3qHrYbdTSwrXg6UZB6vh1c7Xuy8S",
+      "url": "https://ju-tan-gkrhoq9rh-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:24.1188073Z"
+    },
+    {
+      "id": "dpl_DDJo7uTDtn15UsmSroK8toSfHaDL",
+      "url": "https://ju-tan-3x2vlslb1-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:24.3441443Z"
+    },
+    {
+      "id": "dpl_42ou5ErBocnrLq8D94Mvcj1QRqR3",
+      "url": "https://ju-tan-6ms83ibpq-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:24.5810420Z"
+    },
+    {
+      "id": "dpl_B1iD7rjGyrkFTXxA4RyvRkusQU5e",
+      "url": "https://ju-tan-4y20zz9n2-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:24.8654665Z"
+    },
+    {
+      "id": "dpl_HPqbrRzq85sLwVrWPadSW1A5Qeao",
+      "url": "https://ju-tan-8x5lt65fc-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:25.1953384Z"
+    },
+    {
+      "id": "dpl_Morz1cRsdMRsFspys1u4rDvj2Ynv",
+      "url": "https://ju-tan-5zc2i8bqy-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:25.5032845Z"
+    },
+    {
+      "id": "dpl_GkezCB2coAD2wdQXpceV1Y3kYi7i",
+      "url": "https://ju-tan-17qnwdc2r-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:25.7481186Z"
+    },
+    {
+      "id": "dpl_Eevc2dACE75HUYtcK1GrphWoXxBY",
+      "url": "https://ju-tan-p3thh8lgt-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:25.9669793Z"
+    },
+    {
+      "id": "dpl_FommEoEYKSJibTtAbuQxvMNxXMMH",
+      "url": "https://ju-tan-4if295znl-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:26.1922723Z"
+    },
+    {
+      "id": "dpl_De9oJKTk6Rb7xDx7WyUTBwnEhkRh",
+      "url": "https://ju-tan-3jvsfas1z-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:26.4098985Z"
+    },
+    {
+      "id": "dpl_AnShFeBRwCr9jreinNoWnicC9Se8",
+      "url": "https://ju-tan-kc2e6iw1p-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:26.6438437Z"
+    },
+    {
+      "id": "dpl_Fck9NwePmSX6qSsg5B7MQNT1bV74",
+      "url": "https://ju-tan-r6kypjb0e-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:26.9178316Z"
+    },
+    {
+      "id": "dpl_4QyCqdJBvMmEYPqxSRqTbbaFLJeu",
+      "url": "https://ju-tan-rh6nfz471-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:27.2321612Z"
+    },
+    {
+      "id": "dpl_678YZjiZMn5omKg8ZzRc6c3QJAkn",
+      "url": "https://ju-tan-butkxj41j-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:27.5221027Z"
+    },
+    {
+      "id": "dpl_DGH6D5jwQkdcbYaAmMSa56paJbfb",
+      "url": "https://ju-tan-6sk8q6aya-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:27.7564688Z"
+    },
+    {
+      "id": "dpl_7avx9NcL362Psqykh5MDdJUW1VDU",
+      "url": "https://ju-tan-1409lv3l0-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:27.9789111Z"
+    },
+    {
+      "id": "dpl_aH9XmJbnNC3rHidJveLp8qcreZBj",
+      "url": "https://ju-tan-pc8tg0sgx-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:28.2190808Z"
+    },
+    {
+      "id": "dpl_CikGySuYXbEeSaJFRdkpEAeYsKuC",
+      "url": "https://ju-tan-87gcajxdk-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:28.4824010Z"
+    },
+    {
+      "id": "dpl_8sxqPpDw41jbRoHmPFs5RFDxnJZK",
+      "url": "https://ju-tan-4zcgesi6y-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:28.7478060Z"
+    },
+    {
+      "id": "dpl_BTUYqgUqW6p4cCjWFn9Ng14wTCqE",
+      "url": "https://ju-tan-ngkj28o3p-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:29.0250654Z"
+    },
+    {
+      "id": "dpl_B3pkVBoQH96GdT8wQgBgzeaseYLs",
+      "url": "https://ju-tan-a2hu1r3nr-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:29.2481249Z"
+    },
+    {
+      "id": "dpl_327bj59pdmx7ZkbUoxpwbWmYGBgb",
+      "url": "https://ju-tan-i2k9dd18i-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:29.4655786Z"
+    },
+    {
+      "id": "dpl_AfudFU5TtGchpqtPcBnesxYX735R",
+      "url": "https://ju-tan-e5uz59ozx-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:29.7109254Z"
+    },
+    {
+      "id": "dpl_GQP18R9tQSgyRuMrdRFED433NbAk",
+      "url": "https://ju-tan-74s77qmzk-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:29.9450838Z"
+    },
+    {
+      "id": "dpl_9pRS39tdziQkC4HS1vW8czJhRCLR",
+      "url": "https://ju-tan-874c4hsn0-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:30.1836692Z"
+    },
+    {
+      "id": "dpl_DgV5S951zErNwXyLNDf6u1PcbGEy",
+      "url": "https://ju-tan-g78jblgiq-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:30.4227134Z"
+    },
+    {
+      "id": "dpl_DdJDwE4gbTw83f8LLsqZ26Bv4GXk",
+      "url": "https://ju-tan-ie2dnudng-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:30.6344222Z"
+    },
+    {
+      "id": "dpl_ABuRrH4rU2W9dhTGUBCtYTEgfNYd",
+      "url": "https://ju-tan-djcveptwy-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:30.8830574Z"
+    },
+    {
+      "id": "dpl_BiJNrKX9dLsnB5QUiuNRbrqWFNfL",
+      "url": "https://ju-tan-chils9r3c-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:31.1291375Z"
+    },
+    {
+      "id": "dpl_FamkPdVLQ7BXPCzaS3RBM4kooqeP",
+      "url": "https://ju-tan-jo7exv5h4-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:31.3595566Z"
+    },
+    {
+      "id": "dpl_JBUENTk3Qc2veChbuwsNxSfKcN8v",
+      "url": "https://ju-tan-htr4mct3e-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:31.6242119Z"
+    },
+    {
+      "id": "dpl_Hai7q69F3sZ944qbyxmW5eNu3AJm",
+      "url": "https://ju-tan-nfq9zyozf-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:31.8559270Z"
+    },
+    {
+      "id": "dpl_FmV23tgmsQGGmHwpafDDDK7Mz9gp",
+      "url": "https://ju-tan-q12ricmd4-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:32.2350165Z"
+    },
+    {
+      "id": "dpl_GHn2DLzkp6mnQRfWjwn3UdKkTdSP",
+      "url": "https://ju-tan-nwqbevem4-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:32.5660988Z"
+    },
+    {
+      "id": "dpl_HHUayAyAAhi4sZyZrqhcWVCk4Lzj",
+      "url": "https://ju-tan-o1b2cvryg-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:32.8478463Z"
+    },
+    {
+      "id": "dpl_AN49QxXpJJVfr2j8Mjn4frrr66Rs",
+      "url": "https://ju-tan-eapk9pa0k-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:33.0889927Z"
+    },
+    {
+      "id": "dpl_6rdVfaJoosBBJ2hQmTfKj3659YTk",
+      "url": "https://ju-tan-poz0panbb-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:33.3218114Z"
+    },
+    {
+      "id": "dpl_E1YY3XGs1vz3sZzoss7KPfQvmiKy",
+      "url": "https://ju-tan-lzaexxczp-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:33.5464147Z"
+    },
+    {
+      "id": "dpl_7uKaTvQbp4XSzreGj6MmTMA2WS1o",
+      "url": "https://ju-tan-9kuzmfwb6-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:33.7664991Z"
+    },
+    {
+      "id": "dpl_HeMQnuLk6TuSC9uNwbgcfupc3AqY",
+      "url": "https://ju-tan-ix3ne63st-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:34.0085186Z"
+    },
+    {
+      "id": "dpl_H5pW12rzthPLkkYjwQzn8qyiaaoq",
+      "url": "https://ju-tan-ewc2ad1hb-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:34.2612391Z"
+    },
+    {
+      "id": "dpl_2Yyv52hvdfgqRj3FQgiGoDrY36iQ",
+      "url": "https://ju-tan-q3dfwre81-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:34.4751701Z"
+    },
+    {
+      "id": "dpl_NqhzRU62uV43TZw2PsHD21AGspVT",
+      "url": "https://ju-tan-rzznwgnvr-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:34.7586376Z"
+    },
+    {
+      "id": "dpl_3pEnd1X7UP3gEh2oeh94UjPpCmRJ",
+      "url": "https://ju-tan-joa2k1flv-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:34.9780644Z"
+    },
+    {
+      "id": "dpl_BsjMrEf3z1JoPirjjFMoKZWkpK23",
+      "url": "https://ju-tan-rsuarxig6-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:35.2014827Z"
+    },
+    {
+      "id": "dpl_F3AvUMXn4LozbRPEHz4gEN4NEkV6",
+      "url": "https://ju-tan-4ofuprel1-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:35.4412567Z"
+    },
+    {
+      "id": "dpl_HrqXzG9Dxdj4vhHNFvYDKri6VBK4",
+      "url": "https://ju-tan-rb8fz4s51-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:35.6588628Z"
+    },
+    {
+      "id": "dpl_AkeoS5bLnoue5yfWtdpNsCwAe9QU",
+      "url": "https://ju-tan-6e9ukxubf-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:35.9435886Z"
+    },
+    {
+      "id": "dpl_E2y7UdXZpndAjCPNQPAVku8fBKHi",
+      "url": "https://ju-tan-213hkg357-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:36.2052014Z"
+    },
+    {
+      "id": "dpl_3zQ31KLcRU3Z1NhQKBpgho4fDsEd",
+      "url": "https://ju-tan-3fk6of14d-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:36.4429358Z"
+    },
+    {
+      "id": "dpl_9krmj3gp8nCDjBDQTx4mwN9NSMij",
+      "url": "https://ju-tan-pbyiq4kff-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:36.6660533Z"
+    },
+    {
+      "id": "dpl_CWuJxSxCPmxZHnnRwx3jPbjQV5ZH",
+      "url": "https://ju-tan-hd3loegqd-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:36.8857618Z"
+    },
+    {
+      "id": "dpl_9Hu3VMGNxBNFoAiGKWAzLy2fmoLo",
+      "url": "https://ju-tan-lsr4gu0iw-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:37.1381252Z"
+    },
+    {
+      "id": "dpl_3hsKSV6GwzD6owo1HDCHBQM6om6Q",
+      "url": "https://ju-tan-5ojykoe8w-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:37.3931915Z"
+    },
+    {
+      "id": "dpl_AGF6bEtMxPfi6DaNhazei1AzhhYm",
+      "url": "https://ju-tan-20nmxdxen-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:37.6533243Z"
+    },
+    {
+      "id": "dpl_7Rr5kDA8ZxWwKgNXY2xr4rXKfBfc",
+      "url": "https://ju-tan-4ypcafy2w-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:37.8752323Z"
+    },
+    {
+      "id": "dpl_G24JE4QQ28UoRbghbDeP588gm2oZ",
+      "url": "https://ju-tan-ld49ml7pk-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:38.0992798Z"
+    },
+    {
+      "id": "dpl_CQRHGy28zjoMUXgt8VdHyc4BKNr2",
+      "url": "https://ju-tan-cagoyte9l-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:38.3419750Z"
+    },
+    {
+      "id": "dpl_7dSaPX7Z4tWqTBLFw6wXS4uTX9H1",
+      "url": "https://ju-tan-b4uy9gm6w-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:38.5620442Z"
+    },
+    {
+      "id": "dpl_E3mXNefRZEsCbQjNYxQxKsBDSuji",
+      "url": "https://ju-tan-5xn38uvpe-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:38.7868816Z"
+    },
+    {
+      "id": "dpl_DiTkDAQ5nKjqC4eTvbA8TfHTL6Lu",
+      "url": "https://ju-tan-ok2yc3nqe-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:39.0109490Z"
+    },
+    {
+      "id": "dpl_GsJbZaBuuNCrpd8DEBhvU81wrobh",
+      "url": "https://ju-tan-hpnagw3q9-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:39.2378356Z"
+    },
+    {
+      "id": "dpl_D4JLyFdjG7uCsYFNb8MGUbPuEu5d",
+      "url": "https://ju-tan-hze36ug7e-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:39.4818481Z"
+    },
+    {
+      "id": "dpl_CHqgr8tWWTKdnEwkD4cmFSVYTsfv",
+      "url": "https://ju-tan-ffvesobkm-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:39.6980095Z"
+    },
+    {
+      "id": "dpl_9tYS99BT89E2uMhRJiCaezhK9gDr",
+      "url": "https://ju-tan-nt4dr582v-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:39.9104939Z"
+    },
+    {
+      "id": "dpl_5LzTeeiZGHAfrxrZ7YFXqvxk1sNS",
+      "url": "https://ju-tan-amlvkjpyi-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:40.1476287Z"
+    },
+    {
+      "id": "dpl_AcDj5i8N3RoUQa2q8eCRmpmZwvHf",
+      "url": "https://ju-tan-mykyqn691-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:40.3898691Z"
+    },
+    {
+      "id": "dpl_CGaQyTi5t4Ucai3Mj6gHpXpxNrsJ",
+      "url": "https://ju-tan-e3ekmr64d-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:40.6371476Z"
+    },
+    {
+      "id": "dpl_BAbXjSBg8DrQhySANKiwDGitga3q",
+      "url": "https://ju-tan-9mt438kev-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:40.8653769Z"
+    },
+    {
+      "id": "dpl_7xPRt4sMuhUyx5uP8YCJuLg6MW9c",
+      "url": "https://ju-tan-jdlgi9kpu-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:41.0921544Z"
+    },
+    {
+      "id": "dpl_HdP6b8krAYqbasxi8pdWJNhduDiK",
+      "url": "https://ju-tan-gx3n1r4it-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:41.3258063Z"
+    },
+    {
+      "id": "dpl_A6eWN6zeAHgDnUuehnzWwUmNEr7r",
+      "url": "https://ju-tan-6mrx6z19k-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:41.5492444Z"
+    },
+    {
+      "id": "dpl_AbqxWugDccWnG3tMJHt96fuaLGLt",
+      "url": "https://ju-tan-kv1cm86j5-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:41.7731123Z"
+    },
+    {
+      "id": "dpl_6abxsM4rffPgAWfYBwwKjHHeBFuf",
+      "url": "https://ju-tan-b484ugk8a-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:42.0663741Z"
+    },
+    {
+      "id": "dpl_6DrW7rS2Dfj8QcZpaCDaVLf9mxLV",
+      "url": "https://ju-tan-kkfm2c3cg-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:42.4214243Z"
+    },
+    {
+      "id": "dpl_9pATu5pW8ATRixjEpTkXFzaMLvcq",
+      "url": "https://ju-tan-r55xyd9ov-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:42.6762446Z"
+    },
+    {
+      "id": "dpl_EEHtrmRRudarJoayDcBpFjd1CQTY",
+      "url": "https://ju-tan-fw3pmah29-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:42.9143815Z"
+    },
+    {
+      "id": "dpl_6wTd4cMLtCZmzdpcZMt1RUBm1Fw1",
+      "url": "https://ju-tan-mfb1dd8io-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:43.4959537Z"
+    },
+    {
+      "id": "dpl_2QjuYWss5NCmzWPftQw16RT6QaSh",
+      "url": "https://ju-tan-2iizq0yni-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:43.7766402Z"
+    },
+    {
+      "id": "dpl_7ZYpc6nmaWjFHVunPXJBKGPUqMdt",
+      "url": "https://ju-tan-ny56vt2et-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:44.0492494Z"
+    },
+    {
+      "id": "dpl_B4TK74ZyuhKEAGQHypJk2Ky431sh",
+      "url": "https://ju-tan-on7ewy599-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:44.3280312Z"
+    },
+    {
+      "id": "dpl_HuXnCdfkYdZSdzRHTzZzYdnxyQmq",
+      "url": "https://ju-tan-nlygdgkyr-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:44.6529747Z"
+    },
+    {
+      "id": "dpl_8CMs64oGwi5oEDXe1Fao9iLueyaw",
+      "url": "https://ju-tan-ptmhmsmnw-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:44.9601862Z"
+    },
+    {
+      "id": "dpl_EQK2cSqnFbcWNnJeZCQgeboP5hQ3",
+      "url": "https://ju-tan-l69cilv29-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:45.2591937Z"
+    },
+    {
+      "id": "dpl_GSM5Pj71qeSWPX7KYepZkL2YaXG2",
+      "url": "https://ju-tan-gqzns74wo-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:45.5434807Z"
+    },
+    {
+      "id": "dpl_5k7czgTQthcqjhvRE7UFXZgCkMah",
+      "url": "https://ju-tan-i2qb8gebs-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:45.8242166Z"
+    },
+    {
+      "id": "dpl_4c9ppvyxFBztQPBTUbufpFD5PmJB",
+      "url": "https://ju-tan-2rs1qdaj9-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:46.0946430Z"
+    },
+    {
+      "id": "dpl_DgrjEopabDsJ6MQWjDWxbT81y7Mu",
+      "url": "https://ju-tan-mpllgulnq-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:46.3828986Z"
+    },
+    {
+      "id": "dpl_A7DGcnoP8KZXz4L5La1vkMkYd9sf",
+      "url": "https://ju-tan-o0wd1027z-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:46.6597368Z"
+    },
+    {
+      "id": "dpl_5b7Neyn5Wxc8PXQgH2kHprHrpJ7g",
+      "url": "https://ju-tan-37qye42ix-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:46.9464384Z"
+    },
+    {
+      "id": "dpl_9qr75xurRvkdf1jMXqfa3pmWx7rS",
+      "url": "https://ju-tan-eipte6ocs-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:47.3047707Z"
+    },
+    {
+      "id": "dpl_74b1x3nReYXnRLzMYaAfK6NTZwQd",
+      "url": "https://ju-tan-5r9b487ve-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:47.6989565Z"
+    },
+    {
+      "id": "dpl_2NsYdwJRSVz4wH4ApyXmufSrhKNM",
+      "url": "https://ju-tan-gv96drrar-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:47.9802517Z"
+    },
+    {
+      "id": "dpl_D1YDDBKd1yhUN21fPNjGDViWFMbt",
+      "url": "https://ju-tan-amaql99s5-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:48.2540730Z"
+    },
+    {
+      "id": "dpl_72uX6B9sGDL9z3yjJAbnZnVxADh9",
+      "url": "https://ju-tan-abs2vw10r-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:48.5278545Z"
+    },
+    {
+      "id": "dpl_FvvW3KwCoNp74TjoY1QgEMRt7wKF",
+      "url": "https://ju-tan-mmybe703z-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:48.8190496Z"
+    },
+    {
+      "id": "dpl_F2giX6yC8TzQPC2rptQZXrNMjoJw",
+      "url": "https://ju-tan-dgah9j4u4-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:49.1089997Z"
+    },
+    {
+      "id": "dpl_9PX5cm24hoAYyaGzSVKjuD3omp9t",
+      "url": "https://ju-tan-49gk3k6jf-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:49.3855865Z"
+    },
+    {
+      "id": "dpl_5azc662o4VMKAtzNjGqCf6wmZirD",
+      "url": "https://ju-tan-1u9cexlpe-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:49.6742597Z"
+    },
+    {
+      "id": "dpl_7DLZEdxTgAEeBksfjGP1tvN364xb",
+      "url": "https://ju-tan-d0v0txdf3-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:49.9777154Z"
+    },
+    {
+      "id": "dpl_5tEGGqTCxWDFVxauSqaNGFfn3Hrb",
+      "url": "https://ju-tan-kkq3w632l-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:50.2542261Z"
+    },
+    {
+      "id": "dpl_5aYfBcrPNBPhLLQ3gdEkE3aAiY3R",
+      "url": "https://ju-tan-myhckkqhr-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:50.5532379Z"
+    },
+    {
+      "id": "dpl_GJavKjWBnUSEHhgwY3f6roxGRao5",
+      "url": "https://ju-tan-1m21cjd0q-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:50.8477002Z"
+    },
+    {
+      "id": "dpl_2rMnARd1yDnSZipY729HwzSa93PZ",
+      "url": "https://ju-tan-nkiidx4ef-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:51.1193539Z"
+    },
+    {
+      "id": "dpl_ERJQBi8dmGTJ9quVTjRrzwSFQLog",
+      "url": "https://ju-tan-1bjgaf2vn-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:51.4021074Z"
+    },
+    {
+      "id": "dpl_9j94HVhkQ5PDkvH9rTaRvzhNYHmK",
+      "url": "https://ju-tan-qio7xvd94-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:51.7214169Z"
+    },
+    {
+      "id": "dpl_3SGTwD8dgqQCgRKju5C9nRkEs54a",
+      "url": "https://ju-tan-duk860i8h-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:52.1254430Z"
+    },
+    {
+      "id": "dpl_8JsMVvCkopD8hasbXxtD5dAaNL9o",
+      "url": "https://ju-tan-lvcq7xi7f-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:52.4797494Z"
+    },
+    {
+      "id": "dpl_BW3NCM8aeSECLmGukidrqCRrZPHM",
+      "url": "https://ju-tan-25kefkexu-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:52.7910955Z"
+    },
+    {
+      "id": "dpl_3GVfjMV62jeg2sjEaWh9tSuHgLAf",
+      "url": "https://ju-tan-cklhdy21f-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:53.0652644Z"
+    },
+    {
+      "id": "dpl_8c4nXYqQSmgYb5ALGPYJqNhP7Lks",
+      "url": "https://ju-tan-bw60bdy0u-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:53.3563677Z"
+    },
+    {
+      "id": "dpl_FSZVc3BXqvweH56Q7gpycnvzzn86",
+      "url": "https://ju-tan-apsu6tb5m-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:53.6378768Z"
+    },
+    {
+      "id": "dpl_5ewsS9ZNkqLDtPWtzxGUVnPGhU6B",
+      "url": "https://ju-tan-pe2su7i6d-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:53.9112242Z"
+    },
+    {
+      "id": "dpl_6aQa7mkrhqovqRxnSMtxLkmPwPub",
+      "url": "https://ju-tan-ppbdzci1h-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:54.1817276Z"
+    },
+    {
+      "id": "dpl_EDgxH5mvK2aidmCcrtA1bJJd9A5P",
+      "url": "https://ju-tan-myy0rk89g-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:54.4665331Z"
+    },
+    {
+      "id": "dpl_9vqqk5PoRLL7teCcpMz6yGRoBYTk",
+      "url": "https://ju-tan-2ok1mqwkn-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:54.7602995Z"
+    },
+    {
+      "id": "dpl_6hRttVH2kXf15ceQQF1BW8NeyHJu",
+      "url": "https://ju-tan-56v4acw3s-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:55.0666442Z"
+    },
+    {
+      "id": "dpl_FXE1rtVsD4VHnatNJ1jyy8NauJXg",
+      "url": "https://ju-tan-jp5t5ub4w-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:55.3796290Z"
+    },
+    {
+      "id": "dpl_8Vd5HMUEgiT5RNTBgFio9cK5kSQ5",
+      "url": "https://ju-tan-emz1cdamx-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:55.6595082Z"
+    },
+    {
+      "id": "dpl_AS3zsU6ua5pXB8567ggyaVbbFRWm",
+      "url": "https://ju-tan-98pa8oobc-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:56.8895528Z"
+    },
+    {
+      "id": "dpl_BQE9iLpZUS4DpjQqgG36nCwuPSfq",
+      "url": "https://ju-tan-co182nvs1-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:57.2308666Z"
+    },
+    {
+      "id": "dpl_GRkqrvg47LWNM1FkHhQ66JgWwsJQ",
+      "url": "https://ju-tan-cu4s6145c-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:57.5568460Z"
+    },
+    {
+      "id": "dpl_EC5TeK6UAMNxxaCnFBrLTXbJbVzM",
+      "url": "https://ju-tan-l11bvjass-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:57.8800475Z"
+    },
+    {
+      "id": "dpl_CGgyPXbXqcXPLyWyr82LY44M44nW",
+      "url": "https://ju-tan-cfiyjjg25-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:58.1751358Z"
+    },
+    {
+      "id": "dpl_EkrtAqvoyMWNGivmdMJLRd483CBk",
+      "url": "https://ju-tan-6gnu27n5c-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:58.4620986Z"
+    },
+    {
+      "id": "dpl_Cj3xcPgQwCpWneedeHYpmBRPPQyt",
+      "url": "https://ju-tan-8u56gxdxo-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:58.7852835Z"
+    },
+    {
+      "id": "dpl_DhNqihengzJs4u7SKRC6dNDjKRnP",
+      "url": "https://ju-tan-e7ukur4r7-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:59.0677570Z"
+    },
+    {
+      "id": "dpl_8Bkv4upE3rtZyHD3MzapBHNtvmxT",
+      "url": "https://ju-tan-mufm3en9o-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:59.3455233Z"
+    },
+    {
+      "id": "dpl_JEENy69Kcd9Kx6gcSN6hrzGDou4b",
+      "url": "https://ju-tan-esonkgnv8-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:59.6191316Z"
+    },
+    {
+      "id": "dpl_2TF3EQT8GskrFfdRGfTUZv4rW2dS",
+      "url": "https://ju-tan-rcav2pj6h-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:26:59.9105081Z"
+    },
+    {
+      "id": "dpl_XvLv4qY3t5Ep5gHyL3icKvd8AVbN",
+      "url": "https://ju-tan-5vspwjxdo-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:00.1848771Z"
+    },
+    {
+      "id": "dpl_4nW7cioNWHZ1zaY2szbQAFy3hRbk",
+      "url": "https://ju-tan-qtbry83qy-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:00.4670636Z"
+    },
+    {
+      "id": "dpl_H4tFwxUaTunzaQvZDp8chD5hxMwC",
+      "url": "https://ju-tan-e2g3orvud-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:00.7513161Z"
+    },
+    {
+      "id": "dpl_3daxvWSw5AjWSxdaFyrGZKAPkfdB",
+      "url": "https://ju-tan-kcnru0wj6-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:01.0263829Z"
+    },
+    {
+      "id": "dpl_4h3LzrURJLNajskoLPv12krx84fu",
+      "url": "https://ju-tan-6m0q0rqvc-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:01.3111810Z"
+    },
+    {
+      "id": "dpl_Akdq4vWdk7D72S1XpTS28GhiUooV",
+      "url": "https://ju-tan-hvgl6e5pr-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:01.5843908Z"
+    },
+    {
+      "id": "dpl_Gs2G3ZrSfHSFPZnxc6Uuavw5Bbfg",
+      "url": "https://ju-tan-sq6k8y3o5-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:01.8653702Z"
+    },
+    {
+      "id": "dpl_D7bDBD7MK51DXSstr6hpS51fNnzu",
+      "url": "https://ju-tan-3urm60h5w-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:02.2282791Z"
+    },
+    {
+      "id": "dpl_F8y8Chkpmne15eAn5zmMb9iPkpNW",
+      "url": "https://ju-tan-nzm4quyns-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:02.6699275Z"
+    },
+    {
+      "id": "dpl_9mWXS7B9pr63e6KffwZCQvSkJskd",
+      "url": "https://ju-tan-5vv24iu3u-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:02.9833811Z"
+    },
+    {
+      "id": "dpl_E7CBzGkXgB9NgMfZLEYRzEbdiPr4",
+      "url": "https://ju-tan-i180p3y0n-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:03.3466114Z"
+    },
+    {
+      "id": "dpl_5abBsKjhdvpK6cQcsfMFwgenjBf3",
+      "url": "https://ju-tan-4x1283w46-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:03.6752313Z"
+    },
+    {
+      "id": "dpl_87eGwPKCK6TUnxp3eYNVpBtvtAL5",
+      "url": "https://ju-tan-f3llxbhpj-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:03.9483233Z"
+    },
+    {
+      "id": "dpl_3RwGxJX5McmcQjJN3dvqGaEtPxxY",
+      "url": "https://ju-tan-7gn5hswsq-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:04.2862371Z"
+    },
+    {
+      "id": "dpl_CyCL2VZZccFD4nZ4UMNj4GmDXKeb",
+      "url": "https://ju-tan-82kppgxnc-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:04.5765494Z"
+    },
+    {
+      "id": "dpl_AFZS2bfusxjLFjH57idMQTtHVvDX",
+      "url": "https://ju-tan-gsmf8dr3o-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:04.8770850Z"
+    },
+    {
+      "id": "dpl_Aqd4WCMD4aMbKxXJAjtvGB9zVXpu",
+      "url": "https://ju-tan-58ok0ni6n-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:05.3356057Z"
+    },
+    {
+      "id": "dpl_7qRqvSdizg3sdQVNyseWdeYzW5CQ",
+      "url": "https://ju-tan-o7m4u3cd0-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:05.6281103Z"
+    },
+    {
+      "id": "dpl_6TWgUF9RnSokM41akXqwjhwBuzzp",
+      "url": "https://ju-tan-lpf49yz1o-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:05.9550713Z"
+    },
+    {
+      "id": "dpl_Ft861DJNQDQRJWu9M36o92k3VE9x",
+      "url": "https://ju-tan-8e8pecnig-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:06.2640324Z"
+    },
+    {
+      "id": "dpl_5j6zbvnzo4q2Q8zLLrxNM85nN56B",
+      "url": "https://ju-tan-lna7e0c83-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:06.5804720Z"
+    },
+    {
+      "id": "dpl_6dGQUHrNrNuzPqL8eRX8Pg7TM8Zb",
+      "url": "https://ju-tan-39r19xqxh-ju-tan-studio.vercel.app",
+      "kind": "approved_deleted_preview",
+      "httpStatus": 404,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:06.8591792Z"
+    },
+    {
+      "id": "dpl_2c1whJhVJ9BuPHotREqTVkzFEGno",
+      "url": "https://ju-tan-web-git-audit-seo-security-20261024-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:07.4342471Z"
+    },
+    {
+      "id": "dpl_2syuk2SY3imTP1H3qMf1zm9zCuoV",
+      "url": "https://ju-tan-web-git-analytics-aggregate-confirm-2f9c0d-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:07.9789127Z"
+    },
+    {
+      "id": "dpl_J1Pv3ggCws7cmcfdLmQZZAxcZzvX",
+      "url": "https://ju-tan-web-git-fix-consent-gated-visit-tra-8b0291-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:08.4840394Z"
+    },
+    {
+      "id": "dpl_4sEVdWfijAUo9CgtUtsQUTi8ciPR",
+      "url": "https://ju-tan-web-git-analytics-privacy-safe-inqu-95b9fa-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:08.9698500Z"
+    },
+    {
+      "id": "dpl_AZYb9oqo3UQExd1iVpDGVDvZSLFu",
+      "url": "https://ju-tan-web-git-conversion-prefill-inquiry-239f1e-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:09.4439730Z"
+    },
+    {
+      "id": "dpl_CSnKf3cCnpLw933mpQYVwtcmvAvd",
+      "url": "https://ju-tan-web-git-conversion-contact-brief-gu-b485b8-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:09.9262686Z"
+    },
+    {
+      "id": "dpl_AQuvKn2x9cLZYZZxubBRbWqbhUK8",
+      "url": "https://ju-tan-web-git-feat-magic-surprise-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:10.4461990Z"
+    },
+    {
+      "id": "dpl_9UCGpr4jZFCafQFiwC51UBrZxFnE",
+      "url": "https://ju-tan-web-git-conversion-case-study-early-9ec864-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:10.9889112Z"
+    },
+    {
+      "id": "dpl_E82qBysgqKwRXGQLkAnSFKAM1CGp",
+      "url": "https://ju-tan-web-git-seo-web-service-real-case-s-87fd8e-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:11.4669204Z"
+    },
+    {
+      "id": "dpl_2L6oBMSHNh79mQxf9pj4NrBppywW",
+      "url": "https://ju-tan-web-git-seo-project-specific-social-22910c-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:12.1909488Z"
+    },
+    {
+      "id": "dpl_4mw1kRwto7iWGei3ygh81hx43Yx3",
+      "url": "https://ju-tan-web-git-perf-hero-h1-immediate-paint-2026-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:12.7152201Z"
+    },
+    {
+      "id": "dpl_2w3pNo4Z5WQseCCdbrTjkoqZdAfM",
+      "url": "https://ju-tan-web-git-perf-hero-pointer-frame-thr-801e7d-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:13.1896086Z"
+    },
+    {
+      "id": "dpl_7xmE9pkz2soHdFRpBicBTHjYP8qM",
+      "url": "https://ju-tan-web-git-seo-web-copy-polish-oct-2026-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:13.6940623Z"
+    },
+    {
+      "id": "dpl_BFATKNtA2XfuQj828qmsVjJkL2oW",
+      "url": "https://ju-tan-web-git-perf-reference-images-mobil-885eba-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:14.1533758Z"
+    },
+    {
+      "id": "dpl_94pXnnzCRAM3h43TbbBif1UkdbfE",
+      "url": "https://ju-tan-web-git-perf-mobile-navigation-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:14.6493662Z"
+    },
+    {
+      "id": "dpl_3DSFS2JnBSd4RyqELQM1scrDVMz4",
+      "url": "https://ju-tan-web-git-seo-local-services-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:15.1389545Z"
+    },
+    {
+      "id": "dpl_DuF4xY2uyqmMMhfujASv1KNoPtSF",
+      "url": "https://ju-tan-web-git-seo-references-conversion-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:15.6347025Z"
+    },
+    {
+      "id": "dpl_9v2NDGTmEJYnYpVypm4dE2oJu5AD",
+      "url": "https://ju-tan-web-git-seo-organic-visibility-oct-2026-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:16.1078179Z"
+    },
+    {
+      "id": "dpl_h5DVKfVHgj36GPQmswgs4xZGVqWP",
+      "url": "https://ju-tan-web-git-seo-office-workflow-50-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:16.5659396Z"
+    },
+    {
+      "id": "dpl_ivvUrdKQTQoqx46AWBSGtr1WRyYm",
+      "url": "https://ju-tan-web-git-seo-software-implementation-49-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:17.0543624Z"
+    },
+    {
+      "id": "dpl_9QXLHj4YG7x8tbz5MfuLeQnExH1w",
+      "url": "https://ju-tan-web-git-seo-web-project-brief-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:17.7027369Z"
+    },
+    {
+      "id": "dpl_GTtccQQYAz7cnM4WffDbtgGNk9zN",
+      "url": "https://ju-tan-web-git-seo-graphic-design-pricing-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:18.2100883Z"
+    },
+    {
+      "id": "dpl_TWnQqgLU3a4TQ6qtY5jVYZgmFcay",
+      "url": "https://ju-tan-web-git-seo-software-use-cases-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:18.7568409Z"
+    },
+    {
+      "id": "dpl_6nkHMYY1FHaKdiNpTeYhBrAy2DT9",
+      "url": "https://ju-tan-web-git-perf-hero-background-server-d31856-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:19.2300650Z"
+    },
+    {
+      "id": "dpl_G5kWXbbLXEgQybnNcybnteZsQzMN",
+      "url": "https://ju-tan-web-git-seo-references-service-navi-c754ba-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:19.7293274Z"
+    },
+    {
+      "id": "dpl_4c2sdD5Qo4oDWBa6g2fu4RBSmpP5",
+      "url": "https://ju-tan-web-git-seo-web-design-case-studies-822337-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:20.2295146Z"
+    },
+    {
+      "id": "dpl_4wXyQc1nfybNrzfFRtDB59KXykuE",
+      "url": "https://ju-tan-web-git-seo-targeted-improvements-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:20.6932956Z"
+    },
+    {
+      "id": "dpl_E9vptw9whR8DirEqPUn2Lqjk1Ay9",
+      "url": "https://ju-tan-web-git-fix-contact-review-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:21.1945338Z"
+    },
+    {
+      "id": "dpl_HCu3gVvueSsFE6vF9nuhSvqPSPkv",
+      "url": "https://ju-tan-web-git-content-reference-upgrade-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:21.7405864Z"
+    },
+    {
+      "id": "dpl_AUhpFX3AMJoPGyNbysZHazyZBYh7",
+      "url": "https://ju-tan-web-git-seo-ten-target-queries-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:22.2540528Z"
+    },
+    {
+      "id": "dpl_G3yJ2MXCBa8EshkaH7bdvQV7Gv1a",
+      "url": "https://ju-tan-web-git-content-logo-and-project-studies-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:22.7621693Z"
+    },
+    {
+      "id": "dpl_6TEcVYNWRaV9TJZFEt6rj6pvf9ZQ",
+      "url": "https://ju-tan-web-git-fix-google-seo-audit-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:23.2431459Z"
+    },
+    {
+      "id": "dpl_HTGa9D15dQnHmfFVEgVhkuGHWfjD",
+      "url": "https://ju-tan-web-git-release-office-108-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:23.7606928Z"
+    },
+    {
+      "id": "dpl_4svKko98BZj4MvhWJJuQC1KzZswc",
+      "url": "https://ju-tan-web-git-seo-google-html-verification-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:24.2434093Z"
+    },
+    {
+      "id": "dpl_8ongihinEGKQePkCTamNSFyVZW4A",
+      "url": "https://ju-tan-web-git-seo-google-url-prefix-verification-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T06:27:24.7495915Z"
+    },
+    {
+      "id": "dpl_GUwW2SPgThkFUz5eawJD3MKXtTtT",
+      "url": "https://ju-tan-web-git-seo-content-depth-faq-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:10.1769859Z"
+    },
+    {
+      "id": "dpl_9rifVBWqmDgiJTTeuWefmcyXXcoy",
+      "url": "https://ju-tan-web-git-seo-organic-visibility-2026-10-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:12.0373675Z"
+    },
+    {
+      "id": "dpl_6wSNB3UAtzdZdG47oi87VmddHhVE",
+      "url": "https://ju-tan-web-git-release-office-101-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:14.0083215Z"
+    },
+    {
+      "id": "dpl_7QHsL5wo2EKkbCCxSoLRJQDGZPKo",
+      "url": "https://ju-tan-web-git-fix-desktop-license-activat-4edb44-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:14.5351517Z"
+    },
+    {
+      "id": "dpl_7dVhzQdposE7ydVZ6ENRyo2DaBPM",
+      "url": "https://ju-tan-web-git-fix-private-office-installe-e36918-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:16.8320246Z"
+    },
+    {
+      "id": "dpl_CuNAGqXfnkkvwp4QtkpoGaSMXsNm",
+      "url": "https://ju-tan-web-git-feature-company-lookup-vies-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:17.7628618Z"
+    },
+    {
+      "id": "dpl_Ccw1JNjyJcX6Cqw7yU6XxLCPyXyZ",
+      "url": "https://ju-tan-web-git-feature-company-lookup-api-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:18.1879242Z"
+    },
+    {
+      "id": "dpl_FanAc6j5BDQSo1teRzy4zEWYAjJJ",
+      "url": "https://ju-tan-web-git-feature-admin-dashboard-status-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:18.6028508Z"
+    },
+    {
+      "id": "dpl_simAHsr28D9DK5UCA9vCTtXo3KVe",
+      "url": "https://ju-tan-web-git-feature-download-analytics-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:19.0130738Z"
+    },
+    {
+      "id": "dpl_H5FdUbyVMSNTHtF4SgFYJCyvmFmM",
+      "url": "https://ju-tan-web-git-feature-visitor-analytics-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:19.4545143Z"
+    },
+    {
+      "id": "dpl_Ds9rRvKwQHHRUaf82UycATuhVYSK",
+      "url": "https://ju-tan-web-git-feature-license-alerts-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:19.8976583Z"
+    },
+    {
+      "id": "dpl_Fo3WNSkEWPfubbKwuaXozH42ZwDz",
+      "url": "https://ju-tan-web-git-feature-license-backups-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:20.4214610Z"
+    },
+    {
+      "id": "dpl_VFL4p6Ds8S7g3xJb9UnJ1xCdDMnk",
+      "url": "https://ju-tan-web-git-feature-license-details-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:20.8529870Z"
+    },
+    {
+      "id": "dpl_H2YTm8VrvJQxAPVZWFY8TM1eLeRy",
+      "url": "https://ju-tan-web-git-feature-license-management-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:21.3306976Z"
+    },
+    {
+      "id": "dpl_to3RUPH5phTwnaydx6GJbosnzW4m",
+      "url": "https://ju-tan-web-git-feature-license-admin-dashboard-ju-tan-studio.vercel.app",
+      "kind": "preexisting_stale_alias",
+      "httpStatus": 410,
+      "deletedMarker": true,
+      "checkedUtc": "2026-11-29T08:30:21.9593907Z"
+    }
+  ],
+  "httpSummary": {
+    "approvedDeletedPreview404": 230,
+    "preexistingStaleAliases410": 50,
+    "requests": "Unauthenticated GET / only; no form, worker or email invocation"
+  },
+  "providerDelivery": {
+    "emailId": "01a224ba-ce65-71c5-8f6c-475cae3bfe7c",
+    "status": "Delivered",
+    "keyName": "ju-tan-pr96-preview-v2",
+    "keyId": "e4b5bdbc-bf37-492d-a5be-97b07445ce2a",
+    "evidence": "https://resend.com/emails/01a224ba-ce65-71c5-8f6c-475cae3bfe7c",
+    "testType": "Previously verified direct provider test, not hosted E2E; not repeated"
+  },
+  "revokedUnusedKey": {
+    "name": "ju-tan-pr96-preview",
+    "id": "0eb16228-2d9a-4ef3-bb62-b5b77b81fd27",
+    "preRevoke": "0 uses / No activity; reviewed consumers absent"
+  },
+  "decisions": {
+    "mainProjectResendScopeAndHistoricalCleanup": "PASS",
+    "allProjectsResendIsolation": "NO-GO until five test snapshots resolved",
+    "vercel": "NO-GO",
+    "globalProduction": "NO-GO"
+  }
+}
