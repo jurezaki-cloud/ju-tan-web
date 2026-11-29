@@ -1,6 +1,6 @@
-# PR96 — natančen predlog odstranitve starih Preview objav
+# PR96 — odobreni seznam 230 starih Preview objav, izvedeno
 
-Datum: 29. 11. 2026 (Europe/Ljubljana). **PREDLOG, NI IZVEDENO.**
+Datum: 29. 11. 2026 (Europe/Ljubljana). **IZVEDENO: vseh 230 objav odstranjenih in HTTP404 potrjen.** [Končni dokaz](evidence/resend-preview-cleanup-executed-2026-11-29.json). Spodnji prvotni predlog je zgodovinski zapis točnega odobrenega obsega; ne zahteva ponovne odobritve teh 230 ID-jev. Vseh 54 Production, 48 rollback kandidatov in 6 izključenih testnih objav je ohranjenih.
 
 Obseg: ekipa ju-tan-studio, projekt ju-tan-web (`prj_x1kQsWKu7jQAh3fouKiXue0hsJJN`). Celoten inventar: 284 objav v treh straneh; ločen testni projekt: 6 objav. Spodaj je vseh **230** kandidatov (213 READY, 17 ERROR), ne samo vzorec. Vseh 230 ima target=null (Preview), rollback=false in nastanek pred odstranitvijo skupnega Preview obsega produkcijskega Resenda. Pregled aliasov vseh kandidatov je uspel: skupaj 37 aliasov, samo *.vercel.app; brez lastnih domen. Noben kandidat ni z veje PR94 (`feature/seo-growth-20261128`).
 
@@ -254,3 +254,7 @@ Začasna zaščita z avtentikacijo omeji dostop, ne odstrani produkcijskega klju
 | 228 | [dpl_Ft861DJNQDQRJWu9M36o92k3VE9x](https://ju-tan-8e8pecnig-ju-tan-studio.vercel.app) | READY | seo/software-development-gsc-20261101 | f99fb125e97691843b1f2364d6156cded438da03 | ju-tan-web-git-seo-software-development-gs-ab573f-ju-tan-studio.vercel.app |
 | 229 | [dpl_5j6zbvnzo4q2Q8zLLrxNM85nN56B](https://ju-tan-lna7e0c83-ju-tan-studio.vercel.app) | READY | feature/ju-tan-premium-2-0 | 09feb30353da8861e08eae4c722a043b3f174ca5 | ju-tan-web-git-feature-ju-tan-premium-2-0-ju-tan-studio.vercel.app |
 | 230 | [dpl_6dGQUHrNrNuzPqL8eRX8Pg7TM8Zb](https://ju-tan-39r19xqxh-ju-tan-studio.vercel.app) | READY | fix/license-admin-auth-hardening | 7c12708a84013d50e11122b83cc01e1119af293c | ju-tan-web-git-fix-license-admin-auth-hardening-ju-tan-studio.vercel.app |
+
+# Izvedeno 29. 11. 2026
+
+Lastnik je po pregledu tega točnega seznama odobril izvedbo. **Vseh spodnjih 230 ID-jev je odstranjenih** z Vercel Delete Deployment in možnostjo Recently Deleted recovery, brez purge. API potrdi 0 preostalih Preview glavnega projekta in ohranitev vseh 54 Production / 48 rollback kandidatov ter vseh šestih testnih objav. Vseh 230 URL-jev vrne HTTP404. [Končni izvedbeni dokaz](evidence/resend-preview-cleanup-executed-2026-11-29.json). Spodnji predlog je ohranjen kot zgodovinski zapis odobrenega obsega; ni nova zahteva za odobritev teh istih 230 objav.

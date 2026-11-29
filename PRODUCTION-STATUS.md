@@ -1,4 +1,10 @@
-# Resend: neuporabljeni ključ preklican — 29. 11. 2026
+# Resend: odobrenih 230 Preview objav odstranjenih — 29. 11. 2026
+
+Glavni projekt: 0 preostalih Preview; vseh 54 Production in 48 rollback kandidatov ohranjenih. Vseh 230 odstranjenih URL-jev vrača HTTP404; 50 že prej zastarelih aliasov HTTP410. Namenski v2, Production-only/Preview-only obsegi in provider Delivered potrjeni; brez rotacije ali novega deploymenta. [Izvedbeni dokaz](docs/evidence/resend-preview-cleanup-executed-2026-11-29.json).
+
+**Popolna Resend izolacija še NO-GO:** pet READY objav ločenega testnega projekta je bilo izključeno iz prvotne odobritve. Njihove zgodovinske sensitive vrednosti niso dostopne; [točen dodatni seznam](docs/resend-test-preview-cleanup-approval.md) je pripravljen za odobritev. Ne označuj jih za izolirane samo po imenih ključev. **VERCEL NO-GO / GLOBAL PRODUCTION NO-GO**; podrobnosti in ostali nespremenjeni gate-i v [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Spodnje navedbe o neizvedenem čiščenju so zgodovina.
+
+# Predhodno: Resend: neuporabljeni ključ preklican — 29. 11. 2026
 
 Po izrecni odobritvi je preklican samo ju-tan-pr96-preview (prej 0 uporab/No activity); v2 in produkcijski ključi so ohranjeni. Celoten inventar 284 + 6 objav in aliasi so pregledani. [Točen seznam 230 starih Preview kandidatov](docs/resend-preview-cleanup-approval.md) čaka lastnikov pregled pred nepovratnim brisanjem; noben deployment ni izbrisan. Ohranjeno vseh 54 Production, 48 rollback kandidatov in 6 ločenih testnih objav. Provider Delivered in Preview-only config ostajata PASS; zgodovinska izolacija ter hosted E2E še nista zaključena. **VERCEL/GLOBAL PRODUCTION NO-GO.** [Aktualni dokazi](FINAL-P0-REPORT.md). Brez spremembe kode ali ponavljanja uspešnega CI.
 

@@ -1,4 +1,31 @@
-# Resend — preklic neuporabljenega ključa in celoten inventar, 29. 11. 2026
+# Resend — 230 odobrenih Preview objav odstranjenih, 29. 11. 2026
+
+**Glavni projekt: namenski ključ, ločeni obsegi, provider dostava in zgodovinsko čiščenje PASS. Popolna izolacija vseh testnih okolij še NO-GO zaradi petih ohranjenih testnih snapshotov.** Spodnji starejši zapisi so zgodovina; navedbe, da 230 objav še čaka odobritev ali da nobena ni odstranjena, ne veljajo več.
+
+- Lastnik je po točnem seznamu na commitu `9aec51504f880ace8303f383e247c21596df69ff` odobril izvedbo (GREMO, nato NADALJUJ). Prek Vercelovega **Delete Deployment z možnostjo Recently Deleted recovery** je odstranjenih natanko vseh **230** kandidatov. Ni bil izveden trajni purge. Okna obnovitve, prikazana med izvajanjem, so bila 1, 8 oziroma 9 dni; starega Preview ne obnovi brez ponovnega pregleda izolacije.
+- Neodvisni končni API inventar: `ju-tan-web` **284 → 54**, **0 Preview**, vseh **54 Production** in vseh **48 rollback kandidatov** ohranjenih. Vseh 60 prvotno izključenih ID-jev (54 + 6 testnih) je še prisotnih. `ju-tan.com` in `www.ju-tan.com` še vedno kažeta na `dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox`. Brez nove objave, promocije ali rollbacka.
+- **230/230 starih unikatnih URL-jev: HTTP 404 z oznako odstranjene/neobstoječe objave.** Vseh 50 dodatnih že prej zastarelih aliasov, katerih cilji niso v aktivnem inventarju, vrača **410** z ustrezno oznako. Noben od preostalih 56 aliasov ne kaže na odstranjenih 230 ID-jev. Preverjanja so bila samo GET /, brez kontaktnih oddaj, pošte, workerja, Ads konverzij ali posegov v podatke.
+- Svež metapodatkovni pregled potrjuje `CONTACT_PREVIEW_RESEND_API_KEY` in `CONTACT_PREVIEW_EMAIL_FROM` samo za Preview; `RESEND_API_KEY` in `EMAIL_FROM` samo za Production, isti ID-ji. Ni branch override za te zapise in ni nastavljen `CONTACT_PREVIEW_ISOLATION_CONFIRMED`. Vrednosti niso izpisane ali zamenjane.
+- Novi `ju-tan-pr96-preview-v2` ostaja ohranjen. Dokaz neposredne dostave ostaja [Delivered](https://resend.com/emails/01a224ba-ce65-71c5-8f6c-475cae3bfe7c), 29.11.2026 01:35 Europe/Ljubljana. Stari neuporabljeni `ju-tan-pr96-preview` je že preklican po preverjenem 0 uses / No activity in odsotnosti porabnikov v pregledanem obsegu. Testa pošte nismo ponavljali; to ni hosted E2E dokaz.
+- [Izvedbeni dokaz z vsemi odstranjenimi/ohranjenimi ID-ji, HTTP rezultati in metapodatki](docs/evidence/resend-preview-cleanup-executed-2026-11-29.json). [Prvotni odobreni seznam](docs/resend-preview-cleanup-approval.md) ostaja zgodovinski zapis obsega.
+
+## Konkretna preostala Resend ovira
+
+Ločeni `ju-tan-web-p0-test` še vsebuje **5 READY Preview** in **1 CANCELED Production** objavo. Vseh šest je bilo iz prvotnega brisanja izključenih in je ohranjenih. Trenutna Preview/Production zapisa `RESEND_API_KEY` sta ločena sensitive zapisa, vendar ID-ji in ime namenskega testnega ključa ne dokazujejo vrednosti v zgodovinskih snapshotih. Deployment API vrne metapodatke brez env vrednosti, sensitive vrednosti pa niso dostopne za primerjavo. Zato njihove izolacije ne označujemo PASS in ne trdimo, da dokazano vsebujejo produkcijski ključ.
+
+**Pripravljen je [točen seznam preostalih petih testnih objav za ločeno odobritev](docs/resend-test-preview-cleanup-approval.md).** Predlagano je odstraniti samo teh pet, ob ohranitvi možnosti obnovitve; brez brisanja projekta, baze/Blob, preklica testnih ali produkcijskih ključev ali novega deploymenta. S tem se razširi prej odobreni seznam 230 ID-jev, zato izvedba čaka izrecno lastnikovo odobritev novega seznama. Alternativa je zasebno preverljivo dokazilo o neprodukcijski poverilnici v vseh petih snapshotih. Ključev ne pošiljaj v klepet.
+
+Hosted E2E trenutne kode zahteva posebej odobreno prihodnjo Preview objavo in najprej izolacijo DB/Blob ter drugih runtime skrivnosti. V tej nalogi ni novega deploymenta ali opt-in; provider dostava in sintetični transportni testi sta potrjena, hosted tok pa ni.
+
+## Preverjanje kode in odločitev
+
+Aplikacijska koda ni spremenjena: ostaja veljaven [CI 46205714650](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46205714650) na `a83720b9618090178cba84a2fe5218d5113d7838`: **46 sintetičnih testov, TypeScript in lint PASS**. Uspešnih testov nespremenjene kode nismo ponavljali. Preverjena sta popolnost izvedbenega inventarja in ujemanje s prvotnim seznamom. Brskalniški zastoji so bili razrešeni s preverjanjem dejanskega API stanja pred nadaljevanjem; poskus sam ni štel za uspeh.
+
+**VERCEL NO-GO. GLOBAL PRODUCTION NO-GO.** Preostalo: pet testnih Resend snapshotov, hosted Preview E2E/popolna izolacija virov, Neon runtime pravice/projekcija, zgodovinska rollback env združljivost, operativna aktivacija retencije in Healthchecks/GA4 lastniške nastavitve iz spodnjega poročila. Druge naloge niso bile ponovno odprte. Brez mergea, deploymenta, produkcijske rotacije, novih naročnin ali sprememb Office/VPS/Ads/PR94.
+
+---
+
+# Predhodno: Resend — preklic neuporabljenega ključa in celoten inventar, 29. 11. 2026
 
 **Namenski ključ/config/provider dostava PASS; popolna zgodovinska izolacija še NO-GO.** Ta razdelek nadomešča spodnje navedbe, da prvi testni ključ še ni preklican.
 
