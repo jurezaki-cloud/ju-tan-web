@@ -1,4 +1,8 @@
-# Vercel nadaljevanje PR96 — 29. 11. 2026
+# Resend nadaljevanje PR96 — 29. 11. 2026
+
+Na lastnikovo zahtevo sta Vercel RESEND_API_KEY/EMAIL_FROM zdaj Production-only, z ohranjenima vrednostma; Office/SMTP nespremenjen. Preview koda zahteva ločeni CONTACT_PREVIEW_RESEND_API_KEY/CONTACT_PREVIEW_EMAIL_FROM brez production fallbacka. [CI46205714650](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46205714650) na `a83720b9618090178cba84a2fe5218d5113d7838`:46 testov/typecheck/lint SUCCESS. **RESEND BLOCKED za popolno operativno izolacijo**: manjka dostop do neodvisnega testnega ključa (Resend prijava) in obravnava starih Preview snapshotov. Brez novega deploymenta, rotacije ali pošte. Natančna izvedba in ovire: [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Spodnje trditve o skupnem aktualnem Resend obsegu so zgodovina.
+
+# Predhodno Vercel nadaljevanje PR96 — 29. 11. 2026
 
 **VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Najnovejši dokazi in točni lastnikovi koraki so v [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Potrjeni Pro/OWNER, produkcijski cron in READY rollback kandidat; popolna izolacija, Neon runtime audit in zgodovinska rollback env združljivost ostajajo odprti. Preview zapora in preverjanje berljivosti Neon projekcije sta pripravljena, ne deployed. [CI46203290113](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46203290113) na `3c3050843faec4a55e47779241a115693ba8ef48`:41 sintetičnih testov, typecheck in lint SUCCESS. Brez mergea, deploya, produkcijskih nastavitev ali novih naročnin. Spodnji zapisi so zgodovina.
 
