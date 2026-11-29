@@ -1,3 +1,24 @@
+# Produkcijska izdaja PR96 — 29. 11. 2026
+
+**Izdaja je LIVE; končni GLOBAL PRODUCTION LIVE – PASS še čaka prvi dejanski dnevni retencijski zagon.** Lastnik je izrecno odobril merge in produkcijski deployment HEAD `0f0753053cbfec41f1f2edb3c84ac76665f05f21`. Spodnji starejši zapisi o neodobreni izdaji so zgodovina in jih nadomešča ta razdelek.
+
+- [PR96](https://github.com/jurezaki-cloud/ju-tan-web/pull/96) je združen kot `0853431efc6f312784a068b4b87e881807fc8d7d`; drevo kode je enako odobrenemu HEAD. Main pred izdajo je bil `ea601805814587580039ebd17d33ed7a713a8dbb`.
+- [Produkcijski deployment](https://vercel.com/ju-tan-studio/ju-tan-web/YPzKKaL9uVgb1DBQeQCctWoxdh2q) `dpl_YPzKKaL9uVgb1DBQeQCctWoxdh2q` je READY od **10:12:50 UTC / 11:12:50 Ljubljana**. Gradnja je opravila 22 SEO testov in TypeScript. Prejšnji CI pregledane kode ostaja SUCCESS; nespremenjenih testov nismo ponavljali.
+- [ju-tan.com](https://ju-tan.com) HTTP200; www HTTP308 na glavno domeno. Robots/sitemap HTTP200. Šest pregledanih javnih strani: HTTP200, pravilen canonical, en H1, brez noindex. HTTPS/HSTS, nosniff in SAMEORIGIN so prisotni.
+- Mobilni kontaktni obrazec je viden in brez vodoravnega preliva pri 390px oknu. Brskalniška konzola brez napak. Pred privolitvijo ni Google skript; analitika sama naloži GA4 `G-8Y5Z1S1GMG`, ločena Ads privolitev omogoči `AW-18531808239`; po »Samo nujno« in reloadu spet nič Google skript. Ni bilo produkcijske oddaje ali lažne Ads konverzije.
+- [Lighthouse / PageSpeed](https://pagespeed.web.dev/analysis/https-ju-tan-com/7na0vl0qpbzhzjwigc8wzq?form_factor=mobile), 11:18 Ljubljana: **mobilno 98/100/100/100**, **namizno 100/100/100/100** (performance/accessibility/best practices/SEO). Mobilni LCP 2,4s, TBT 0ms, CLS 0; namizni LCP 0,5s. Gre za laboratorijsko meritev; CrUX nima dovolj podatkov.
+- Produkcijska kontaktna povezava v Neon je dejansko aktivna kot `contact_app`; aggregate po objavi ostaja 1, duplicate_intents=0 in duplicate_receipts=0. Osebnih vrstic nismo izpisovali. Uspešen worker in retencijski read-back dokazujeta uporabo produkcijskega zasebnega Bloba. Resend po objavi ni pokazal novih pošiljanj; prejšnji izolirani E2E ima status Delivered. **Nove produkcijske testne pošte nismo poslali**; dokaz sveže dostave je prejšnji zaščiteni E2E, ne nova produkcijska transakcija.
+- Brez ključev: neavtenticirani health, worker cron in retention cron vrnejo 401.
+- **Trije zaporedni scheduled workerji PASS:** 10:15:35.733, 10:20:35.42 in 10:25:35.31 UTC, vsi GET204 na novem produkcijskem deploymentu. Ta koda vrne 204 samo po healthy drain in uspešnem heartbeat POST. Healthchecks neodvisno kaže UP, zadnji ping po tretjem zagonu, period/grace 300/300s. Po tretjem zagonu je SQL aggregate še vedno 1, brez podvojenih intentov/receiptov; Resend ni pokazal nove dostave. V zadnjem petminutnem oknu ni error/fatal runtime logov.
+- Retencijski cron je Active, `30 3 * * *` UTC. Ročni nadzorovani preizkus **10:19:00 UTC** HTTP200, dryRun=true, approvalRequired=true, scanned=1, candidates=0, missingClosure=1, held=0. Potrjen je šifriran zapis poročila in dešifriran read-back z digestom. Ne spreminja kontaktnih osebnih podatkov, zaključkov, projekcije ali dostav. Nič kandidatov ne pomeni, da je obveznost retencije že izpolnjena: dejanski zaključek komunikacije je še treba evidentirati.
+- **Preostali časovni pogoj:** prvi dnevni scheduled dry-run **30. 11. 2026 ob 03:30 UTC / 04:30 Ljubljana**. Ročni preizkus ga ne nadomešča. V [Vercel Cron](https://vercel.com/ju-tan-studio/ju-tan-web/schedules/cron-jobs) odpri contact-retention → View Logs; pričakovan je scheduled GET200 in nov »Contact retention dry run« z approvalRequired=true. Preveri nov checkedAt; stara datoteka ali ročni log ne zadostuje.
+- Ohranjeni rollback `dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox` / `ea601805` je še READY. Produkcijski DB, Blob, ključi, receipts in projekcija so ohranjeni. **Rollback ni izveden**; kritične napake nismo zaznali. Pri obnovi uporabiti ta snapshot, brez DB restore ali rotacije ključev.
+- Nekritično opozorilo: analytics povezava izpiše pg opozorilo o prihodnji spremembi sslmode semantike; opozorilo izrecno navaja sedanje verify-full obnašanje. To ni napaka kontaktnega workerja. Nastavitve skupne/Office baze niso bile spreminjane.
+
+Dokazila: [sanitiziran produkcijski zapis](docs/evidence/pr96-production-release-2026-11-29.json). Dokumentacija po izdaji je shranjena na isti obstoječi veji; ni del novega deploymenta. Brez brisanja osebnih podatkov, novih naročnin, sprememb oglaševalskih kampanj ali posegov v Office/VPS.
+
+---
+
 # Končna presoja PR96 — 29. 11. 2026
 
 **VERCEL GO. GLOBAL PRODUCTION GO za predložitev kandidata v končno odobritev izdaje.** To je tehnična pripravljenost pregledanega kandidata `544a700d6795788de0f2fff0b54333f37ecc2c2a`, ne trditev, da je PR96 že v produkciji, in ne dovoljenje za merge/deploy. V tej nalogi ni bilo produkcijskega deploymenta, mergea, rollbacka ali brisanja produkcijskih podatkov. Spodnje stare NO-GO ugotovitve so zgodovina; aktualna presoja in njene omejitve so v tem razdelku.
@@ -356,6 +377,7 @@ Nove naročnine/spremembe paketov v tej nalogi: **0**. Neon integracija poroča 
 Viri: [Vercel Cron](https://vercel.com/docs/schedules/cron-jobs/usage-and-pricing), [Blob](https://vercel.com/docs/vercel-blob/usage-and-pricing), [Healthchecks](https://healthchecks.io/pricing/), [GA4 ročni pageviews](https://developers.google.com/analytics/devguides/collection/ga4/views).
 
 **NO-GO:** runtime DB/pravice in produkcijska projekcija, popolna izolacija, GA4 account nastavitev, izvršljiva retencija ter praktično potrjen rollback ostajajo odprti. Delujoč cron in alarmi tega ne nadomestijo. Brez samodejnega mergea ali objave.
+
 
 
 

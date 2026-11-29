@@ -1,0 +1,166 @@
+{
+  "checkedAt": "2026-11-29T10:26:00Z",
+  "approval": {
+    "pr": 96,
+    "head": "0f0753053cbfec41f1f2edb3c84ac76665f05f21",
+    "scope": "Owner explicitly approved merge and controlled production release; no production PII deletion."
+  },
+  "merge": "0853431efc6f312784a068b4b87e881807fc8d7d",
+  "deployment": {
+    "id": "dpl_YPzKKaL9uVgb1DBQeQCctWoxdh2q",
+    "project": "prj_x1kQsWKu7jQAh3fouKiXue0hsJJN",
+    "status": "READY",
+    "readyAt": "2026-11-29T10:12:50.649Z",
+    "url": "https://ju-tan.com",
+    "sha": "0853431efc6f312784a068b4b87e881807fc8d7d",
+    "candidateTreeIdentical": true,
+    "build": {
+      "seoTests": 22,
+      "failed": 0,
+      "typeScript": "PASS"
+    }
+  },
+  "rollback": {
+    "id": "dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox",
+    "sha": "ea601805814587580039ebd17d33ed7a713a8dbb",
+    "status": "READY preserved",
+    "performed": false,
+    "requirements": "Preserve current DB/Blob/encryption/receipts/projection; no DB restore."
+  },
+  "publicChecks": {
+    "apex": 200,
+    "www": 308,
+    "wwwLocation": "https://ju-tan.com/",
+    "robots": 200,
+    "sitemap": 200,
+    "unauthenticatedHealth": 401,
+    "unauthenticatedWorker": 401,
+    "unauthenticatedRetention": 401,
+    "https": true,
+    "hsts": true,
+    "nosniff": true,
+    "frame": "SAMEORIGIN",
+    "canonicalPages": [
+      "/",
+      "/kontakt",
+      "/spletne-strani-in-ui-ux",
+      "/graficno-oblikovanje",
+      "/razvoj-programske-opreme",
+      "/politika-zasebnosti"
+    ],
+    "pages200": true,
+    "oneH1Each": true,
+    "noindex": false
+  },
+  "browser": {
+    "mobileViewport": 390,
+    "contentViewport": 375,
+    "horizontalOverflow": false,
+    "contactFormVisible": true,
+    "errors": [],
+    "consent": {
+      "defaultGoogleScripts": 0,
+      "analyticsOnly": "G-8Y5Z1S1GMG",
+      "adsOptIn": "AW-18531808239",
+      "necessaryOnlyReloadGoogleScripts": 0
+    },
+    "productionFormSubmitted": false,
+    "adsConversionTriggered": false
+  },
+  "lighthouse": {
+    "source": "https://pagespeed.web.dev/analysis/https-ju-tan-com/7na0vl0qpbzhzjwigc8wzq",
+    "capturedAt": "2026-11-29T10:18:01Z",
+    "version": "13.6.0",
+    "mobile": {
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "lcpMs": 2414,
+      "tbtMs": 0,
+      "cls": 0
+    },
+    "desktop": {
+      "performance": 100,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100,
+      "lcpMs": 481,
+      "tbtMs": 0,
+      "cls": 0.006
+    },
+    "fieldData": "Insufficient data; these are lab measurements",
+    "fallback": "Local launcher failed; unauthenticated API quota 429; actual PSI browser measurement completed."
+  },
+  "neon": {
+    "project": "wandering-meadow-52429930",
+    "role": "contact_app",
+    "applicationName": "ju-tan-contact",
+    "lastActivity": "2026-11-29T10:15:38.622Z",
+    "confirmedTotal": 1,
+    "duplicateIntents": 0,
+    "duplicateReceipts": 0
+  },
+  "resend": {
+    "newPostReleaseMessagesObserved": 0,
+    "priorProtectedE2e": "01a226af-cd28-706a-8e66-7f719abc0b67",
+    "priorE2eStatus": "Delivered",
+    "freshProductionDeliveryTest": false,
+    "keysChanged": false
+  },
+  "workers": [
+    {
+      "time": "2026-11-29T10:15:35.733Z",
+      "status": 204,
+      "host": "ju-tan-5z2amit2d-ju-tan-studio.vercel.app",
+      "trigger": "Vercel scheduled"
+    },
+    {
+      "time": "2026-11-29T10:20:35.42Z",
+      "status": 204,
+      "host": "ju-tan-5z2amit2d-ju-tan-studio.vercel.app",
+      "trigger": "Vercel scheduled"
+    },
+    {
+      "time": "2026-11-29T10:25:35.31Z",
+      "status": 204,
+      "host": "ju-tan-5z2amit2d-ju-tan-studio.vercel.app",
+      "trigger": "Vercel scheduled"
+    }
+  ],
+  "retention": {
+    "active": true,
+    "cron": "30 3 * * *",
+    "timezone": "UTC",
+    "firstScheduled": "2026-11-30T03:30:00Z",
+    "firstScheduledVerified": false,
+    "manual": {
+      "requestId": "dhxxj-1795947540001-f20be4bb16af",
+      "time": "2026-11-29T10:19:00.112Z",
+      "dryRun": true,
+      "approvalRequired": true,
+      "candidates": 0,
+      "scanned": 1,
+      "missingClosure": 1,
+      "held": 0,
+      "trigger": "manual Vercel Run; not scheduled"
+    },
+    "productionDeletion": false
+  },
+  "followUps": [
+    "Verify first actual scheduled retention run 2026-11-30 04:30 Europe/Ljubljana; manual success is not scheduled evidence.",
+    "Analytics DB emits pg sslmode future-version deprecation warning. Current warning states verify-full semantics; no analytics/Office DB settings changed."
+  ],
+  "heartbeat": {
+    "status": "UP",
+    "periodSeconds": 300,
+    "graceSeconds": 300,
+    "lastObserved": "2026-11-29T10:25:48Z",
+    "lastPingAgeSeconds": 9
+  },
+  "finalDecision": {
+    "vercel": "LIVE PASS within reviewed release scope",
+    "globalProduction": "LIVE; final PASS pending first scheduled daily retention run"
+  }
+}
+

@@ -1,6 +1,6 @@
 # Contact retention — PR96
 
-Prepared 29 November 2026. Implementation is executable but **not activated in production**. No production deletion is authorized by this document. Owner approval of release and of the first production redaction batch is outstanding.
+Updated 29 November 2026 after the owner's explicit approval of PR96 HEAD `0f07530`. The daily dry-run is **active in production** on merge `0853431efc6f312784a068b4b87e881807fc8d7d`. A manual Vercel Run at 10:19 UTC returned 200 and verified encrypted report write/read-back: scanned=1, candidates=0, missingClosure=1. The first scheduled daily run is 30 November at 03:30 UTC and is not yet verified. No production deletion or closure mutation is authorized by this document; each concrete redaction batch still requires approval.
 
 ## Approved operating model — 29 November 2026
 
@@ -14,7 +14,7 @@ Retrieve the latest private review list with:
 
 Check `plan.createdAt` (an old report may remain after a failed run) and the cap flag. The snapshot is **not an approved batch** and is not directly accepted by `apply`. Once the owner is ready to approve a concrete batch, regenerate `plan` and use the existing ten-minute digest/target/ETag approval flow below. No automated erasure is introduced. The owner still records the actual communication-end date when closing a case, approves each production batch and accounts for associated mail/provider/backup copies. Unclosed entries require triage; do not derive closure from delivery or inactivity.
 
-This schedule is prepared on PR96 only. It becomes active only after an explicitly approved production release. No production schedule, secret, data or deployment has been changed. Expected incremental work after activation is about 30 scans and report writes per month; existing Vercel usage limits apply, with no new subscription.
+The approved production release activated this schedule. Existing secrets and inquiry data were preserved; the manual dry-run wrote only its encrypted review report. Expected incremental work is about 30 scheduled scans and report writes per month; existing Vercel usage limits apply, with no new subscription.
 
 ## Policy and responsibility
 
@@ -42,7 +42,7 @@ Use Node 24 and dependencies from the lockfile. Run from the repository root. In
 - `CONTACT_DATABASE_URL`: runtime target, independently verified as `ju-tan-contact-prod`, Neon project `wandering-meadow-52429930`.
 - `CONTACT_RETENTION_DATABASE_URL`: separate maintenance user on the **same exact host, port and database**, verified TLS (`sslmode=verify-full` or omitted). The maintenance URL is needed only by `apply`. It is never deployed to the app.
 - Maintenance user needs only CONNECT, public schema USAGE, SELECT on `(intent_id, service)` and UPDATE on `(service)` in `public.contact_inbox_confirmed`. It must not be an owner/admin, inherit an admin role or have CREATE/DELETE/TRUNCATE. Runtime SELECT/INSERT permissions remain unchanged. An authorized database administrator must provision/review this role privately; this PR does not create credentials or grant live access.
-- Stop if any target is Office/shared storage, role identity is uncertain or TLS is not verified. No production commands have been executed in this task.
+- Stop if any target is Office/shared storage, role identity is uncertain or TLS is not verified. No production closure or redaction command has been executed in this task.
 
 ## Record closure (explicit single-record mutation)
 
@@ -91,7 +91,7 @@ Use Node 24 and dependencies from the lockfile. Run from the repository root. In
 
    Count must be 1–100 and at least the candidate count. Target, digest, age, duplicate paths, receipt identity, due date, closure/hold state and ETags are checked. All candidates are revalidated before the first write, and each Blob write uses CAS. The Neon service update is bounded by exact `intent_id`, with parameterized SQL and read-back. Missing maintenance credentials fail before personal Blob removal. Unset the write target afterward.
 4. Save the plan/digest, count, timestamp, operator and success/failure outcome in the restricted operational record; no raw message or credentials. The tombstone itself stores the erasure timestamp. If a batch is interrupted, it may be partially complete: inspect and generate a fresh plan. Completed tombstones are excluded; never blindly replay or roll back the PII.
-5. After an approved future run, verify aggregate health/projection counters. Do not send a synthetic production inquiry. Use the approved daily dry-run plus owner batch approval model above. No live schedule has been activated; closure recording and handling of associated mail/provider/backup copies remain required.
+5. After an approved future redaction run, verify aggregate health/projection counters. Do not send a synthetic production inquiry. Use the active daily dry-run plus owner batch approval model above. Closure recording and handling of associated mail/provider/backup copies remain required.
 
 ## Other blocked checks, executable without mutation
 
@@ -99,4 +99,5 @@ Use Node 24 and dependencies from the lockfile. Run from the repository root. In
 - `node scripts/contact-secret-isolation.mjs PRIVATE_PRODUCTION_JSON PRIVATE_TEST_JSON`: compares flat owner-provided environment snapshots in memory, printing only booleans. Checks worker, monitor, encryption, Blob and Resend values and distinct database endpoint/database. It does not establish deployed historical values, provider key scope or different Blob store identity solely from different tokens. Verify those separately in provider metadata. Securely dispose of temporary exports through the owner's normal process; never upload them as evidence.
 
 References: [Blob conditional writes](https://vercel.com/docs/vercel-blob/using-blob-sdk), existing privacy policy in repository. No new paid service is needed.
+
 
