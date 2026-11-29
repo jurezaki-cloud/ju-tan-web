@@ -1,4 +1,8 @@
-# Resend credential in dostava PASS — 29. 11. 2026
+# Resend: neuporabljeni ključ preklican — 29. 11. 2026
+
+Po izrecni odobritvi je preklican samo ju-tan-pr96-preview (prej 0 uporab/No activity); v2 in produkcijski ključi so ohranjeni. Celoten inventar 284 + 6 objav in aliasi so pregledani. [Točen seznam 230 starih Preview kandidatov](docs/resend-preview-cleanup-approval.md) čaka lastnikov pregled pred nepovratnim brisanjem; noben deployment ni izbrisan. Ohranjeno vseh 54 Production, 48 rollback kandidatov in 6 ločenih testnih objav. Provider Delivered in Preview-only config ostajata PASS; zgodovinska izolacija ter hosted E2E še nista zaključena. **VERCEL/GLOBAL PRODUCTION NO-GO.** [Aktualni dokazi](FINAL-P0-REPORT.md). Brez spremembe kode ali ponavljanja uspešnega CI.
+
+# Predhodno: Resend credential in dostava PASS — 29. 11. 2026
 
 Namenski `ju-tan-pr96-preview-v2` (Sending access, ju-tan.com) je varno shranjen kot Preview-only Secret v ju-tan-web. Ločen Preview sender je nastavljen. En sintetični test potrjen **Delivered**, email `01a224ba-ce65-71c5-8f6c-475cae3bfe7c`. Produkcijski ključ/Office nespremenjena; brez deploya. Stari Preview snapshoti in celoten hosted obrazec še niso zaključeni; VERCEL/GLOBAL NO-GO ostajata. [Aktualni dokazi](FINAL-P0-REPORT.md). Spodnje trditve o manjkajočem novem ključu so zgodovina.
 

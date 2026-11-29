@@ -1,4 +1,19 @@
-# RESEND — namenski ključ shranjen, dejanska testna dostava PASS, 29. 11. 2026
+# Resend — preklic neuporabljenega ključa in celoten inventar, 29. 11. 2026
+
+**Namenski ključ/config/provider dostava PASS; popolna zgodovinska izolacija še NO-GO.** Ta razdelek nadomešča spodnje navedbe, da prvi testni ključ še ni preklican.
+
+- Na izrecno odobritev lastnika je preklican samo `ju-tan-pr96-preview`, ID `0eb16228-2d9a-4ef3-bb62-b5b77b81fd27`. Pred preklicem Resend: **0 uses / No activity**. V pregledanem repozitoriju/workflowih in trenutni Vercel konfiguraciji ni porabnikov tega ključa; deploymenti so starejši od ključa. To ni trditev o poljubnih neznanih zunanjih porabnikih. Po potrditvi brisanja je ključ izginil iz seznama (6 → 5); v2 in produkcijski ključi so ohranjeni.
+- Ponovni metapodatkovni pregled Vercela potrdi samo Preview za `CONTACT_PREVIEW_RESEND_API_KEY`/`CONTACT_PREVIEW_EMAIL_FROM` in samo Production za `RESEND_API_KEY`/`EMAIL_FROM`. Nobene vrednosti ni bilo treba dešifrirati. Prejšnji dokaz dejanske dostave z v2 ostaja veljaven: [Delivered email](https://resend.com/emails/01a224ba-ce65-71c5-8f6c-475cae3bfe7c), 29.11.2026 01:35 Europe/Ljubljana. To je provider dostava, ne hosted end-to-end test.
+- Paginacija vseh objav je zaključena: glavni projekt **284**, testni **6**. Glavni projekt ima **230 starih Preview (213 READY, 17 ERROR)**. Za vseh 230 so preverjeni aliasi: 37 *.vercel.app, brez lastnih domen. Noben kandidat nima rollback zastavice ali veje PR94. Pregledani so tudi aliasi vseh šestih testnih objav.
+- Pripravljen je [natančen seznam vseh 230 kandidatov in postopek](docs/resend-preview-cleanup-approval.md), s povezavami, ID-ji, SHA, vejo, stanjem in aliasi. **Noben deployment ni odstranjen ali onemogočen.** Predlagana odstranitev zahteva lastnikov pregled točnega seznama, kot je zahteval. Izključeni so vseh **54 Production** objav glavnega projekta, vključno z **48 rollback kandidati**, ter vseh šest objav ločenega testnega projekta. Celotni ID-ji in sanitizirani dokazi so v [JSON inventarju](docs/evidence/resend-preview-cleanup-2026-11-29.json).
+- Zgodovinskih skrivnosti posameznega deploymenta API ne razkrije. Vseh 230 je nastalo pred spremembo skupnih obsegov; zato so konservativni kandidati zaradi potencialne stare produkcijske konfiguracije, ne neposredno dokazani porabniki istega ključa. Ločen testni projekt ostaja ohranjen; njegova zgodovinska različnost ključev ni dokazana samo z metapodatki. Avtentikacija ali odstranitev aliasa sama ne odstranita starega ključa iz funkcij.
+- Ni spremembe aplikacijske kode; ostaja veljaven [CI46205714650](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46205714650), 46 sintetičnih testov/typecheck/lint PASS. Brez ponavljanja uspešnih testov, nove pošte, deploymenta, mergea, produkcijske rotacije, sprememb Office ali naročnin.
+
+**Naslednji potreben korak:** lastnik odobri točen seznam 230 ID-jev pred nepovratno odstranitvijo. Nato je potrebna ponovna preverba ohranjenih objav in preostalega testnega obsega. Do takrat ne trdimo, da so vsi stari Preview artefakti izolirani. **VERCEL NO-GO; GLOBAL PRODUCTION NO-GO.** Druge P0 naloge niso bile ponovno odprte.
+
+---
+
+# Predhodno: RESEND — namenski ključ shranjen, dejanska testna dostava PASS, 29. 11. 2026
 
 **Namenski Preview ključ, Vercel konfiguracija in provider dostava: PASS. Popolna izolacija starih Preview objav še ni potrjena.** Ta razdelek nadomešča spodnjo oviro glede prijave in manjkajočega novega ključa. Isti PR96; programska koda ostaja na preverjenem `a83720b9618090178cba84a2fe5218d5113d7838` (46 testov/typecheck/lint PASS), brez novega deploymenta.
 
@@ -225,4 +240,3 @@ Nove naročnine/spremembe paketov v tej nalogi: **0**. Neon integracija poroča 
 Viri: [Vercel Cron](https://vercel.com/docs/schedules/cron-jobs/usage-and-pricing), [Blob](https://vercel.com/docs/vercel-blob/usage-and-pricing), [Healthchecks](https://healthchecks.io/pricing/), [GA4 ročni pageviews](https://developers.google.com/analytics/devguides/collection/ga4/views).
 
 **NO-GO:** runtime DB/pravice in produkcijska projekcija, popolna izolacija, GA4 account nastavitev, izvršljiva retencija ter praktično potrjen rollback ostajajo odprti. Delujoč cron in alarmi tega ne nadomestijo. Brez samodejnega mergea ali objave.
-
