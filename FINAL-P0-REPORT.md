@@ -1,3 +1,16 @@
+# Resend E2E credential — izvedeno 29. 11. 2026
+
+Po izrecni odobritvi »Odobrim namenski E2E ključ« je ustvarjen `ju-tan-pr96-e2e`, ID `6bdfc142-ddd2-41f5-8147-1f59d897f0d4`, **Sending access samo za ju-tan.com**. Varno je prenesen neposredno iz Resend UI v Vercel, brez zapisovanja vrednosti v poročilo ali repozitorij.
+
+- Projekt `ju-tan-web-p0-test`: `CONTACT_PREVIEW_RESEND_API_KEY`, ID `ruJZE7Kbm8Z8fjmy`, **sensitive / Secret, target [preview]**. UI je potrdil uspešno shranitev; neodvisni API pregled metapodatkov potrjuje obseg in tip.
+- `CONTACT_PREVIEW_EMAIL_FROM`, ID `ZYXEvE0KMYAZDz9P`, je nastavljen samo za Preview na `JU-TAN Preview <preview@ju-tan.com>`.
+- Razlog za dodaten ključ: Vercel zavrne preimenovanje Sensitive Environment Variable z dejansko napako HTTP 400. Obstoječih Secret vrednosti nismo razkrivali ali znižali zaščite. V2, stari testni in produkcijski ključi so ohranjeni.
+- **Dostava novega E2E ključa še ni preverjena.** Prejšnji Delivered dokazuje V2, ne tega ključa. Nova konfiguracija zahteva novo objavo; nobena objava ni sprožena. Isolation opt-in ostaja izključen do potrditve dejanskih runtime DB/Blob ciljev. Sensitive CONTACT_* vrednosti brez povezovalnih metapodatkov ostajajo konkretna ovira varnega hosted E2E.
+
+**VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Manjkajoči namenski E2E ključ je odpravljen; celotna izolacija runtime virov in hosted dostava nista s tem dokazani. Spodnja navedba, da testnemu projektu manjkata obe CONTACT_PREVIEW mail spremenljivki, je zgodovinsko stanje pred to spremembo. Brez mergea, deploymenta, naročnin ali posega v Office/produkcijo.
+
+---
+
 # P0 nadaljevanje — preverjene nastavitve in dnevni dry-run, 29. 11. 2026
 
 **VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Dodatno sta zaprti nastavitvi v računih GA4 Enhanced measurement in Healthchecks period/grace/paket. Dnevni retencijski dry-run je implementiran po lastnikovi izbiri, ni pa aktiviran v produkciji. Resend zaključek spodaj ostaja veljaven.
@@ -316,4 +329,5 @@ Nove naročnine/spremembe paketov v tej nalogi: **0**. Neon integracija poroča 
 Viri: [Vercel Cron](https://vercel.com/docs/schedules/cron-jobs/usage-and-pricing), [Blob](https://vercel.com/docs/vercel-blob/usage-and-pricing), [Healthchecks](https://healthchecks.io/pricing/), [GA4 ročni pageviews](https://developers.google.com/analytics/devguides/collection/ga4/views).
 
 **NO-GO:** runtime DB/pravice in produkcijska projekcija, popolna izolacija, GA4 account nastavitev, izvršljiva retencija ter praktično potrjen rollback ostajajo odprti. Delujoč cron in alarmi tega ne nadomestijo. Brez samodejnega mergea ali objave.
+
 
