@@ -2,7 +2,14 @@
 import { readFile } from "node:fs/promises";
 export function compareContactSecrets(production, test) {
   const keys = ["CONTACT_WORKER_SECRET", "CONTACT_MONITOR_SECRET", "CONTACT_INBOX_ENCRYPTION_KEY", "CONTACT_INBOX_BLOB_TOKEN", "RESEND_API_KEY"];
-  const checks = Object.fromEntries(keys.map(key => [key, { presentInBoth: typeof production[key] === "string" && production[key].length > 0 && typeof test[key] === "string" && test[key].length > 0, distinct: !!production[key] && !!test[key] && production[key] !== test[key] }]));
+  const checks = Object.fromEntries(keys.map(key => {
+    // Compare the credential actually consumed by Preview, never its ignored
+    // legacy RESEND_API_KEY record. Trimming matches the runtime mail resolver.
+    const testKey = key === "RESEND_API_KEY" ? "CONTACT_PREVIEW_RESEND_API_KEY" : key;
+    const a = typeof production[key] === "string" ? production[key].trim() : "";
+    const b = typeof test[testKey] === "string" ? test[testKey].trim() : "";
+    return [key, { presentInBoth: !!a && !!b, distinct: !!a && !!b && a !== b }];
+  }));
   let distinctDatabaseTarget = false;
   try {
     const a = new URL(production.CONTACT_DATABASE_URL), b = new URL(test.CONTACT_DATABASE_URL);

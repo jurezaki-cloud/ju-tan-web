@@ -1,4 +1,26 @@
-# FINAL P0 — Vercel pregled PR96, 29. 11. 2026
+# RESEND — izvedeno ločevanje obsegov, preostala dostopna ovira, 29. 11. 2026
+
+**Izolacija Resenda še ni v celoti zaključena.** Na istem PR96 je opravljen konkreten popravek Vercel konfiguracije in kode; novo pošiljanje v Preview ter stare Preview objave ostajajo blokada. Ta razdelek nadomešča stare trditve o aktualnem skupnem Resend obsegu. Začetni HEAD `45ecb7d9075a19873ddb174f07e042e872020983`.
+
+## Izvedeno in preverjeno
+
+- Pregled celotnega Git inventarja (tudi skritih konfiguracij/workflowov), neposrednih imen, Resend SDK/HTTP uporabe in uvozov `lib/mail`: dejanska pošiljatelja sta `app/api/contact/route.ts` (legacy) in `lib/contact-inbox-delivery.ts` (durable); oba uporabljata `getMailConfig`. `instrumentation.ts` opravi samo boot preverjanje. `lib/contact-inbox-blob.ts` uporablja sender za hash. Ostale reference so guard, testi, primerjalnik skrivnosti in dokumentacija.
+- Office notification pot uporablja `SMTP_*` in `JU_TAN_EMAIL_DELIVERY` prek `src/notifications/email/EmailTransportConfig.ts`/`EmailTransportFactory.ts`/`SmtpTransport.ts`; ni porabnik Resend spremenljivk. Nobena Office datoteka, SMTP nastavitev ali drug projekt ni spremenjen.
+- **Izvedeni dve Vercel spremembi** na ju-tan-web: obstoječa zapisa `RESEND_API_KEY` in `EMAIL_FROM` imata zdaj **samo Production**. PATCH je poslal samo `target:[production]`; vrednost, tip, ime in Production obseg niso zamenjani. Nobene rotacije. Ponovni list potrdi ista ID-ja in `sensitive`; od54 zapisov sta se spremenila samo ta dva. Ni branch override zapisa za ti imeni ali `FROM_EMAIL`. [Sanitizirano dokazilo](docs/evidence/resend-isolation-2026-11-29.json).
+- Koda Preview zahteva `CONTACT_PREVIEW_RESEND_API_KEY` in `CONTACT_PREVIEW_EMAIL_FROM`; nikoli ne uporabi generic `RESEND_API_KEY`, `EMAIL_FROM` ali `FROM_EMAIL`. Če sta hkrati prisotna enaka Preview/generic ključa, zavrne konfiguracijo. Production/local obdrži obstoječi izbor in sender fallback; produkcijski inbox hash je natančno ohranjen. Preview hash uporablja samo Preview sender, zato sprememba produkcijskega senderja ne vpliva nanj. Sprememba Preview senderja pravilno zahteva uskladitev starih pending intentov, ne slepega replaya.
+- Obstoječi Preview guard zahteva nova imena in ostaja privzeto zaprt. Opt-in ni nastavljen. Primerjalnik skrivnosti primerja produkcijski ključ z dejanskim `CONTACT_PREVIEW_RESEND_API_KEY`, ne z ignorirano staro spremenljivko. `.env.example`, README in CI so posodobljeni.
+- Lokalno **11/11 ciljanih sintetičnih testov PASS**:9 mail/environment in2 primerjalnik; TypeScript in ciljani ESLint PASS. Dejanski Resend adapter je preverjen s prestreženim transportom: pravilen Preview auth header/sender/recipient/idempotency, brez prave pošte; manjkajoči Preview ključ ne sproži omrežja. To ni dokaz gostovane dostave. Končni CI dokaz sledi po zaključku teka.
+
+## Konkretni preostali oviri
+
+1. **Neodvisni testni ključ/dostop:** obstoječi Preview ključ v ju-tan-web-p0-test je `sensitive`; ciljani API read vrne `decrypted:false`, brez vrednosti. Povezovalnika Resend ni, dosegljivi brskalnik pa se iz [API Keys](https://resend.com/api-keys) preusmeri na prijavo. Zato ni mogoče varno prenesti obstoječega testnega ključa ali preveriti njegovih dovoljenj. Lastnik naj se prijavi v obstoječi račun; nato lahko pripravimo namenski ključ s **Sending access**, omejen na potrjeno testno domeno, brez rotacije produkcijskega ključa ali naročnine. Ključa ne pošiljaj v chat. Novi Vercel Preview zapisi naj bodo `CONTACT_PREVIEW_RESEND_API_KEY` (Secret) in `CONTACT_PREVIEW_EMAIL_FROM`, samo Preview, z odobrenim testnim prejemnikom. Enak sender/domain sam po sebi ni dokaz enakega ključa; potrebna je neodvisna provider identiteta/dovoljenje.
+2. **Stare objave:** list vrne stare READY Preview deploymente, npr. `dpl_4fdhdZu9zQ86iyJUZX6wkvkxgSDH` z veje fix/pr93-readiness-security-test. [Vercel env spremembe veljajo za nove deploymente](https://vercel.com/docs/environment-variables), zato ohranjenih starih skrivnosti ne odstrani današnji PATCH. Nismo jih brisali, rotirali ključa ali objavljali nove različice. Lastnik mora posebej odobriti obravnavo starih Preview objav (inventar in odstranitev izpostavljenih snapshotov/ustrezen dostopni ukrep), ob ohranitvi Office in produkcije. Nov Preview deployment sam ne izbriše starih snapshotov. Do takrat zgodovinska izolacija ostaja nepotrjena.
+
+**RESEND NO-GO za popolno operativno izolacijo:** prihodnji config obsegi in programska zaščita so popravljeni; Preview credential/provider test ter stare objave niso zaključeni. Ni bilo prave testne ali produkcijske pošte, deploya, mergea, brisanja, naročnine ali spremembe Office. Delo v tem nadaljevanju je omejeno na Resend; ostali P0 gate-i spodaj niso bili ponovno odpirani.
+
+---
+
+# Predhodno poročilo — Vercel pregled PR96, 29. 11. 2026
 
 **VERCEL NO-GO. GLOBAL PRODUCTION NO-GO.** Ta razdelek je najnovejši; spodnja poročila ostajajo zgodovinska. Ista veja in [PR96](https://github.com/jurezaki-cloud/ju-tan-web/pull/96), izhodišče `94eb839e34c50e846b3c8d7a9500078693b219f0`. Nobenega mergea, novega deploymenta, rollbacka, spreminjanja produkcijskih nastavitev ali novih naročnin. Office, VPS, Ads in PR94 niso spremenjeni.
 

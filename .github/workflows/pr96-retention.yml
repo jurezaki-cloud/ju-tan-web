@@ -4,6 +4,8 @@ on:
     branches: [fix/final-p0-production-readiness]
     paths:
       - 'lib/contact-*.ts'
+      - 'lib/mail.ts'
+      - 'tests/contact-mail-isolation.test.ts'
       - 'app/api/contact/**'
       - 'tests/contact-environment.test.ts'
       - 'scripts/contact-retention.ts'
@@ -33,6 +35,8 @@ jobs:
       - run: node --require ./tests/server-only.cjs --import tsx --test tests/contact-retention.test.ts tests/contact-retention-adapters.test.ts tests/contact-operations.test.ts tests/contact-inbox.test.ts
       - run: node --test tests/contact-secret-isolation.test.mjs
       - run: node --require ./tests/server-only.cjs --import tsx --test tests/contact-environment.test.ts scripts/contact-cron.test.ts
+      - run: node --require ./tests/server-only.cjs --import tsx --test tests/contact-mail-isolation.test.ts
       - run: npm run typecheck
       - run: npx eslint lib/contact-retention*.ts lib/contact-inbox-core.ts lib/contact-operations.ts lib/contact-projection.ts scripts/contact-retention.ts scripts/contact-runtime-readonly.ts tests/contact-retention*.test.ts tests/contact-operations.test.ts
       - run: npx eslint lib/contact-environment.ts lib/contact-projection-health.ts app/api/contact/route.ts app/api/contact/drain/route.ts app/api/contact/health/route.ts app/api/contact/status/route.ts tests/contact-environment.test.ts
+      - run: npx eslint lib/mail.ts lib/contact-inbox-blob.ts tests/contact-mail-isolation.test.ts

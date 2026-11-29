@@ -14,7 +14,7 @@ test("Preview defaults closed even when production mail credentials are present"
     VERCEL_ENV: "preview", CONTACT_PREVIEW_ISOLATION_CONFIRMED: "1", CONTACT_DURABLE_INBOX: "1",
     CONTACT_DATABASE_URL: "postgres://synthetic.invalid/test", CONTACT_INBOX_BLOB_TOKEN: "synthetic-blob",
     CONTACT_INBOX_ENCRYPTION_KEY: "synthetic-key", CONTACT_EMAIL_TO: "test@example.invalid",
-    RESEND_API_KEY: "synthetic-mail", EMAIL_FROM: "test@example.invalid",
+    CONTACT_PREVIEW_RESEND_API_KEY: "synthetic-mail", CONTACT_PREVIEW_EMAIL_FROM: "test@example.invalid",
   };
   assert.equal(contactEnvironmentAllowed(isolated), true);
   for (const key of Object.keys(isolated).filter(key => key !== "VERCEL_ENV")) {

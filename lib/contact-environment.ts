@@ -9,7 +9,7 @@ export function contactEnvironmentAllowed(env: Env = process.env): boolean {
     return env.CONTACT_PREVIEW_ISOLATION_CONFIRMED === "1" &&
       env.CONTACT_DURABLE_INBOX === "1" &&
       ["CONTACT_DATABASE_URL", "CONTACT_INBOX_BLOB_TOKEN", "CONTACT_INBOX_ENCRYPTION_KEY",
-        "CONTACT_EMAIL_TO", "RESEND_API_KEY", "EMAIL_FROM"].every(key => !!env[key]?.trim());
+        "CONTACT_EMAIL_TO", "CONTACT_PREVIEW_RESEND_API_KEY", "CONTACT_PREVIEW_EMAIL_FROM"].every(key => !!env[key]?.trim());
   }
   // Local development remains available; unknown hosted environments fail closed.
   return env.VERCEL !== "1" && (!env.VERCEL_ENV || env.VERCEL_ENV === "development");

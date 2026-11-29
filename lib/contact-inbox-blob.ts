@@ -4,7 +4,11 @@ import { get, put, list } from "@vercel/blob";
 import type { InboxStore } from "./contact-inbox-core";
 
 export function inboxConfigHash() {
-  return createHash("sha256").update(JSON.stringify(["contact-v1", process.env.EMAIL_FROM || process.env.FROM_EMAIL, process.env.CONTACT_EMAIL_TO])).digest("hex");
+  const sender = process.env.VERCEL_ENV === "preview"
+    ? process.env.CONTACT_PREVIEW_EMAIL_FROM
+    : process.env.EMAIL_FROM || process.env.FROM_EMAIL;
+  // Preserve the exact production fingerprint, including its existing whitespace.
+  return createHash("sha256").update(JSON.stringify(["contact-v1", sender, process.env.CONTACT_EMAIL_TO])).digest("hex");
 }
 export function privateInbox(): InboxStore {
   const token = process.env.CONTACT_INBOX_BLOB_TOKEN;

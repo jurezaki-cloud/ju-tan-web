@@ -1,0 +1,108 @@
+{
+  "checkedAt": "2026-11-29T00:16:50Z",
+  "startingHead": "45ecb7d9075a19873ddb174f07e042e872020983",
+  "project": "ju-tan-web",
+  "projectId": "prj_x1kQsWKu7jQAh3fouKiXue0hsJJN",
+  "operations": [
+    {
+      "variable": "RESEND_API_KEY",
+      "id": "1lEX7hunR4JmMs9J",
+      "before": [
+        "production",
+        "preview"
+      ],
+      "requestBody": {
+        "target": [
+          "production"
+        ]
+      },
+      "verifiedAfter": [
+        "production"
+      ],
+      "type": "sensitive"
+    },
+    {
+      "variable": "EMAIL_FROM",
+      "id": "oX7hQ3Y0R492a1Mg",
+      "before": [
+        "production",
+        "preview"
+      ],
+      "requestBody": {
+        "target": [
+          "production"
+        ]
+      },
+      "verifiedAfter": [
+        "production"
+      ],
+      "type": "sensitive"
+    }
+  ],
+  "metadataRecordCount": {
+    "before": 54,
+    "after": 54
+  },
+  "changedMetadataKeys": [
+    "RESEND_API_KEY",
+    "EMAIL_FROM"
+  ],
+  "secretValueReadOrWritten": false,
+  "productionKeyRotated": false,
+  "testKeyAccess": {
+    "project": "ju-tan-web-p0-test",
+    "variable": "RESEND_API_KEY",
+    "scope": "preview",
+    "type": "sensitive",
+    "decrypted": false,
+    "valueAvailable": false
+  },
+  "resendBrowser": "https://resend.com/api-keys redirected to /login; no authenticated provider session",
+  "existingPreviewSample": [
+    {
+      "id": "dpl_4fdhdZu9zQ86iyJUZX6wkvkxgSDH",
+      "state": "READY",
+      "target": null,
+      "created": 1795775516250,
+      "sha": "2e0697b79cc25982f65aa7ae85dc1c029eb74159",
+      "branch": "fix/pr93-readiness-security-test"
+    },
+    {
+      "id": "dpl_EBCGqo4ZBSi2qBxnxes43hDYPfy2",
+      "state": "READY",
+      "target": null,
+      "created": 1795774944615,
+      "sha": "318306a67f9b7a2fa3cc703990bb1f7f52e8be7b",
+      "branch": "fix/pr93-readiness-security-test"
+    },
+    {
+      "id": "dpl_GiYZ9WGqZRHDs6bXku1JJCBswWZi",
+      "state": "READY",
+      "target": null,
+      "created": 1795774577150,
+      "sha": "0c7599d4bd1440f0789b0b9290b82fd1b349f8f5",
+      "branch": "fix/pr93-readiness-security-test"
+    },
+    {
+      "id": "dpl_6L3yraET7QdG4S5tm1qVtdNxYFXX",
+      "state": "READY",
+      "target": null,
+      "created": 1795774470613,
+      "sha": "b8ac7470b1e31298755734f4dec2bf7c8f1f7cf7",
+      "branch": "fix/pr93-readiness-security-test"
+    },
+    {
+      "id": "dpl_FzjS6hGGE949chtKbh7S1PSthoms",
+      "state": "READY",
+      "target": null,
+      "created": 1795774438087,
+      "sha": "1418c12d21221427e65315c49c0a6f1e8e6ccd1b",
+      "branch": "fix/pr93-readiness-security-test"
+    }
+  ],
+  "limitations": [
+    "Changes apply to future deployments only; old Preview snapshots are not remediated.",
+    "No independent Preview key configured or live provider delivery verified.",
+    "No deployment, deletion, key rotation, Office/SMTP setting change or subscription."
+  ]
+}
