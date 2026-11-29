@@ -136,7 +136,8 @@ test("projection scrub failure and receipt changes prevent Blob redaction", asyn
 });
 
 test("actual rollback commit skips tombstones and rejects replay even without receipt", async () => {
-  const source = execFileSync("git", ["show", "4ff42b6432954624c01cb707f8c0f4eec0784fe0:lib/contact-inbox-core.ts"], { encoding: "utf8" });
+  // Current live production is the preserved rollback baseline for PR96.
+  const source = execFileSync("git", ["show", "ea601805814587580039ebd17d33ed7a713a8dbb:lib/contact-inbox-core.ts"], { encoding: "utf8" });
   const dir = await mkdtemp(join(tmpdir(), "contact-rollback-synthetic-"));
   try {
     const file = join(dir, "legacy.ts"); await writeFile(file, source);
@@ -154,3 +155,4 @@ test("actual rollback commit skips tombstones and rejects replay even without re
     await rm(dir, { recursive: true, force: true });
   }
 });
+

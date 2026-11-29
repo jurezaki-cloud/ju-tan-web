@@ -32,7 +32,7 @@ Closure state is written inside the encrypted intent with operator and update ti
 
 These retained identifiers are **pseudonymous anti-replay/aggregate records, not a claim of irreversible anonymization**. Receipts, attempts and daily membership objects remain to prevent resend and preserve counts. Access stays private. The owner must justify their residual retention and account for provider-side linkability. Do not delete tombstones or restore pre-erasure PII backups over them.
 
-New workers rebuild daily/Neon projections from the tombstone without mail delivery. The actual rollback source at `4ff42b6432954624c01cb707f8c0f4eec0784fe0` skips the cancelled entry and rejects duplicate acceptance, tested even after receipt loss. **That old worker cannot rebuild erased entries into an empty restored Neon database.** Preserve existing projections when rolling back; database recovery requires the new compatible worker/forward fix. No schema migration is required by runtime code.
+New workers rebuild daily/Neon projections from the tombstone without mail delivery. The actual rollback source at `ea601805814587580039ebd17d33ed7a713a8dbb` skips the cancelled entry and rejects duplicate acceptance, tested even after receipt loss. **That old worker cannot rebuild erased entries into an empty restored Neon database.** Preserve existing projections when rolling back; database recovery requires the new compatible worker/forward fix. No schema migration is required by runtime code.
 
 ## Operator prerequisites
 
@@ -99,3 +99,4 @@ Use Node 24 and dependencies from the lockfile. Run from the repository root. In
 - `node scripts/contact-secret-isolation.mjs PRIVATE_PRODUCTION_JSON PRIVATE_TEST_JSON`: compares flat owner-provided environment snapshots in memory, printing only booleans. Checks worker, monitor, encryption, Blob and Resend values and distinct database endpoint/database. It does not establish deployed historical values, provider key scope or different Blob store identity solely from different tokens. Verify those separately in provider metadata. Securely dispose of temporary exports through the owner's normal process; never upload them as evidence.
 
 References: [Blob conditional writes](https://vercel.com/docs/vercel-blob/using-blob-sdk), existing privacy policy in repository. No new paid service is needed.
+
