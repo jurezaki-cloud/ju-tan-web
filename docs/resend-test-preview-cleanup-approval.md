@@ -1,3 +1,11 @@
+# Izvedeno — vseh pet odobrenih testnih Preview objav odstranjenih
+
+29. 11. 2026: lastnik je ob prikazanem spodnjem seznamu naročil »ostrani ce ne rabimo«. Preverjeno: brez rollback kandidatov, lastnih domen ali CI odvisnosti; stare PR93 testne objave niso potrebne za trenutni PR96. Odstranjenih natanko pet spodnjih ID-jev, pri vsakem je Vercel prikazal 1 dan Recently Deleted recovery. Brez purge.
+
+API potrdi samo še en ohranjen CANCELED Production zapis v testnem projektu. Vseh pet URL-jev in branch alias: HTTP404. Produkcija, 48 rollback kandidatov, v2, testni ključi in shrambe ostajajo ohranjeni. [Dokaz izvedbe](evidence/resend-test-preview-cleanup-executed-2026-11-29.json). Starih Preview ne obnovi brez pregleda izolacije. Spodnji predlog je zgodovinski zapis pred odobritvijo in izvedbo.
+
+---
+
 # Preostale testne Preview objave — seznam za ločeno odobritev
 
 Datum: 2026-11-29 08:32:25 UTC. Isti PR #96; projekt `ju-tan-web-p0-test` (`prj_tcWXcm9JnJSdMuNLe14spPH9JlqA`).

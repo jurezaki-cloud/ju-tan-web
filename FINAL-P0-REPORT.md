@@ -1,4 +1,21 @@
-# Resend — 230 odobrenih Preview objav odstranjenih, 29. 11. 2026
+# Resend — izolacija ključev in zgodovinsko čiščenje zaključena, 29. 11. 2026
+
+**PASS za namenski ključ, ločene obsege, provider dostavo in odstranitev vseh starih Preview snapshotov v obeh pregledanih projektih. Hosted E2E trenutne kode ni izveden.** Ta zaključek nadomešča starejše navedbe o petih testnih objavah, ki čakajo odobritev.
+
+- Lastnik je po točnem seznamu petih objav na commitu `903dd29695cc9e18ac3ecb2378f2ce5593b9d5e0` naročil »ostrani ce ne rabimo«. Preverjeno: nobena ni rollback kandidat, nimajo lastnih domen, CI/workflows niso odvisni od teh URL-jev; gre za stare PR93 testne snapshote. Vseh pet je odstranjenih z Vercel Delete Deployment, pri vsakem je UI prikazal **1 dan Recently Deleted recovery**, brez purge.
+- Svež API inventar: `ju-tan-web-p0-test` **6 → 1**, **0 Preview**, ohranjen samo CANCELED Production `dpl_7A1EVCpxTnrmWQMeECoTNDrHvHkh`. **5/5 unikatnih URL-jev in stari branch alias vračajo HTTP 404 z oznako odstranjene/neobstoječe objave.**
+- Glavni `ju-tan-web`: še vedno **54 Production zapisov, 48 rollback kandidatov, 0 Preview**; vsi predhodno ohranjeni ID-ji so prisotni. `ju-tan.com` in `www.ju-tan.com` ostajata na `dpl_87vC3NBdYSCCYMxJJUDJUGT4zsox`. Skupaj odstranjeno **235 starih Preview objav** po dveh odobrenih seznamih.
+- Novi `ju-tan-pr96-preview-v2`, produkcijski ključi, testni projekt/ključi/shrambe in Office so ohranjeni. Predhodno potrjena [provider dostava Delivered](https://resend.com/emails/01a224ba-ce65-71c5-8f6c-475cae3bfe7c) ostaja veljavna; pošte nismo ponovno pošiljali.
+- [Dokaz izvedbe zadnjih petih objav](docs/evidence/resend-test-preview-cleanup-executed-2026-11-29.json); [prvotnih 230](docs/evidence/resend-preview-cleanup-executed-2026-11-29.json). Prvi dokaz ostaja nespremenjen kot časovni posnetek prejšnje faze; njegovih šest ohranjenih testnih objav je pozneje predmet te ločene odobritve.
+- Starih Preview ne obnovi brez ponovnega pregleda izolacije. Njihovih zgodovinskih skrivnosti nismo prebrali in ne trdimo, da so dokazano vsebovale produkcijski ključ; odstranitev zapre njihovo izvajanje.
+
+Koda ni spremenjena. Velja prejšnji uspešni [CI 46205714650](https://github.com/jurezaki-cloud/ju-tan-web/actions/runs/46205714650): 46 sintetičnih testov, TypeScript in lint. Preverjena sta točen inventar in nedostopnost odstranjenih naslovov; uspešnih testov nespremenjene kode nismo ponavljali.
+
+**VERCEL NO-GO. GLOBAL PRODUCTION NO-GO.** Preostale ovire so hosted Preview E2E/popolna izolacija DB/Blob in drugih runtime virov, Neon runtime pravice/projekcija, zgodovinska rollback env združljivost, operativna aktivacija retencije in Healthchecks/GA4 lastniške nastavitve iz spodnjega poročila. Hosted E2E potrebuje posebej odobreno novo Preview objavo po potrjeni izolaciji virov; `CONTACT_PREVIEW_ISOLATION_CONFIRMED` ni aktiviran. Brez novega deploymenta, mergea, produkcijske rotacije ali naročnin.
+
+---
+
+# Predhodna faza: Resend — 230 odobrenih Preview objav odstranjenih, 29. 11. 2026
 
 **Glavni projekt: namenski ključ, ločeni obsegi, provider dostava in zgodovinsko čiščenje PASS. Popolna izolacija vseh testnih okolij še NO-GO zaradi petih ohranjenih testnih snapshotov.** Spodnji starejši zapisi so zgodovina; navedbe, da 230 objav še čaka odobritev ali da nobena ni odstranjena, ne veljajo več.
 
@@ -267,3 +284,4 @@ Nove naročnine/spremembe paketov v tej nalogi: **0**. Neon integracija poroča 
 Viri: [Vercel Cron](https://vercel.com/docs/schedules/cron-jobs/usage-and-pricing), [Blob](https://vercel.com/docs/vercel-blob/usage-and-pricing), [Healthchecks](https://healthchecks.io/pricing/), [GA4 ročni pageviews](https://developers.google.com/analytics/devguides/collection/ga4/views).
 
 **NO-GO:** runtime DB/pravice in produkcijska projekcija, popolna izolacija, GA4 account nastavitev, izvršljiva retencija ter praktično potrjen rollback ostajajo odprti. Delujoč cron in alarmi tega ne nadomestijo. Brez samodejnega mergea ali objave.
+

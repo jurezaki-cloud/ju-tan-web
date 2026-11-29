@@ -1,4 +1,10 @@
-# Resend: odobrenih 230 Preview objav odstranjenih — 29. 11. 2026
+# Resend: ključi, obsegi, provider dostava in zgodovinsko čiščenje PASS — 29. 11. 2026
+
+Po ločeni lastnikovi odobritvi je odstranjenih še pet nepotrebnih starih testnih Preview objav. Skupaj **235 odstranjenih; 0 Preview v obeh pregledanih projektih**. Vseh pet naslovov in branch alias vrača HTTP404. Ohranjenih vseh 54 Production zapisov in 48 rollback kandidatov glavnega projekta; produkcijski domeni nespremenjeni. Testni projekt ohranja en CANCELED Production zapis, ključe in shrambe. [Izvedbeni dokaz](docs/evidence/resend-test-preview-cleanup-executed-2026-11-29.json).
+
+**Hosted E2E ni izveden; VERCEL NO-GO / GLOBAL PRODUCTION NO-GO.** Preostale ovire in pogoji za prihodnjo odobreno Preview objavo so v [FINAL-P0-REPORT.md](FINAL-P0-REPORT.md). Brez novega deploymenta ali spremembe kode. Spodnji zapisi so zgodovina; čakanje na odobritev petih testnih objav je zaključeno.
+
+# Predhodno: Resend: odobrenih 230 Preview objav odstranjenih — 29. 11. 2026
 
 Glavni projekt: 0 preostalih Preview; vseh 54 Production in 48 rollback kandidatov ohranjenih. Vseh 230 odstranjenih URL-jev vrača HTTP404; 50 že prej zastarelih aliasov HTTP410. Namenski v2, Production-only/Preview-only obsegi in provider Delivered potrjeni; brez rotacije ali novega deploymenta. [Izvedbeni dokaz](docs/evidence/resend-preview-cleanup-executed-2026-11-29.json).
 
