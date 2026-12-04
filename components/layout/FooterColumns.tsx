@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
-import { Briefcase, Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Briefcase, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import BrandLogo from "@/components/common/BrandLogo";
+import { siteConfig } from "@/lib/config";
 import { company } from "@/lib/data/company";
 import { hoverTransition } from "@/design";
 import FooterCompanyNav from "./FooterCompanyNav";
@@ -56,6 +57,13 @@ const contactRows: ContactRow[] = [
     value: company.contact.phoneSecondary,
     href: company.contact.phoneSecondaryTel,
     ariaLabel: `Pokliči ${company.contact.phoneSecondaryLabel}: ${company.contact.phoneSecondary}`,
+  },
+  {
+    icon: MessageCircle,
+    label: "Facebook",
+    value: "Ju-Tan Studio",
+    href: siteConfig.facebook,
+    ariaLabel: "Ju-Tan Studio na Facebooku",
   },
   {
     icon: Clock,

@@ -163,7 +163,7 @@ export function sitewideJsonLdGraph() {
         "@id": organizationId,
         name: company.name,
         alternateName: "JU-TAN Studio",
-        sameAs: [siteConfig.github, siteConfig.linkedin].filter(Boolean),
+        sameAs: [siteConfig.facebook, siteConfig.github, siteConfig.linkedin].filter(Boolean),
         legalName: company.legalName,
         url,
         description: defaultDescription,

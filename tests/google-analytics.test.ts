@@ -9,7 +9,7 @@ test("GA4 renewed consent, shared loader, independent Ads, routing and revocatio
   const values = new Map([["ju-tan-analytics", "accepted"]]);
   const scripts: HTMLScriptElement[] = [];
   const fake = {
-    location: { hostname: "ju-tan.com", pathname: "/kontakt", search: "?email=private@example.com", hash: "#secret" },
+    location: { hostname: "ju-tan.com", pathname: "/kontakt", search: "?utm_source=facebook&utm_medium=organic_social&utm_campaign=instalacije_the_end&utm_content=mobilna_predstavitev&email=private@example.com", hash: "#secret" },
     dataLayer: [] as unknown[],
     "ga-disable-G-8Y5Z1S1GMG": false,
     localStorage: { getItem: (key: string) => values.get(key) ?? null, setItem: (key: string, value: string) => values.set(key, value) },
@@ -78,6 +78,11 @@ test("GA4 renewed consent, shared loader, independent Ads, routing and revocatio
     const config = commands().find(value => value[0] === "config" && value[1] === GA4_ID)?.[2] as Record<string, unknown>;
     assert.equal(config.send_page_view, false);
     assert.equal(config.allow_google_signals, false);
+    assert.equal(config.campaign_source, "facebook");
+    assert.equal(config.campaign_medium, "organic_social");
+    assert.equal(config.campaign_name, "instalacije_the_end");
+    assert.equal(config.campaign_content, "mobilna_predstavitev");
+    assert.equal(config.page_location, "https://ju-tan.com/kontakt");
   } finally {
     if (originalEnv === undefined) delete process.env.NEXT_PUBLIC_VERCEL_ENV; else process.env.NEXT_PUBLIC_VERCEL_ENV = originalEnv;
     Reflect.deleteProperty(globalThis, "window"); Reflect.deleteProperty(globalThis, "document");
