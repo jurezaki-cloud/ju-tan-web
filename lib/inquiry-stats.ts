@@ -1,7 +1,6 @@
 import "server-only";
-import { websiteOfferService } from "@/lib/website-offer";
 import { licensingPool } from "@/lib/licensing/db";
-import { contactServiceOptions } from "@/lib/data/services";
+import { contactServiceCategory } from "@/lib/data/services";
 
 const shared = globalThis as typeof globalThis & {
   __juTanInquiryStatsSchema?: Promise<void>;
@@ -30,13 +29,6 @@ async function ensureInquiryStatsSchema() {
   return shared.__juTanInquiryStatsSchema;
 }
 
-function serviceCategory(input: string) {
-  if (input === websiteOfferService) return websiteOfferService;
-  return contactServiceOptions.some((label) => label === input)
-    ? input
-    : "Drugo";
-}
-
 /** Call only after the mail provider confirms that the inquiry was accepted. */
 export async function recordConfirmedInquiry(service: string) {
   await ensureInquiryStatsSchema();
@@ -45,7 +37,7 @@ export async function recordConfirmedInquiry(service: string) {
      VALUES ((NOW() AT TIME ZONE 'Europe/Ljubljana')::date, $1, 1)
      ON CONFLICT (day, service)
      DO UPDATE SET confirmed = site_inquiry_daily.confirmed + 1`,
-    [serviceCategory(service)],
+    [contactServiceCategory(service)],
   );
 }
 
