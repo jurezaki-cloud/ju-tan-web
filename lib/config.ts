@@ -26,6 +26,7 @@ export const siteConfig = {
   locale: "sl_SI",
   language: "sl",
   copyrightYear: 2026,
+  facebook: "https://www.facebook.com/1383220014882493/",
   github: optionalHttpsUrl(process.env.NEXT_PUBLIC_GITHUB_URL),
   linkedin: optionalHttpsUrl(process.env.NEXT_PUBLIC_LINKEDIN_URL),
 } as const;
