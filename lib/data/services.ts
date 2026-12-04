@@ -1,3 +1,4 @@
+import { websiteOfferService } from "../website-offer";
 import {
   Bot,
   Users,
@@ -26,6 +27,11 @@ export const contactServiceOptions = [
   "Kreativna produkcija / video",
   "Nisem prepričan / Drugo",
 ] as const;
+
+export function contactServiceCategory(value: unknown): string {
+  if (value === websiteOfferService) return websiteOfferService;
+  return contactServiceOptions.find((label) => label === value) ?? "Drugo";
+}
 
 /** Canonical public OfferCatalog L1 groups (locked homepage taxonomy). */
 export const offerCatalog = [
