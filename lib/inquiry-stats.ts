@@ -1,4 +1,5 @@
 import "server-only";
+import { websiteOfferService } from "@/lib/website-offer";
 import { licensingPool } from "@/lib/licensing/db";
 import { contactServiceOptions } from "@/lib/data/services";
 
@@ -30,6 +31,7 @@ async function ensureInquiryStatsSchema() {
 }
 
 function serviceCategory(input: string) {
+  if (input === websiteOfferService) return websiteOfferService;
   return contactServiceOptions.some((label) => label === input)
     ? input
     : "Drugo";
