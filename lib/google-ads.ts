@@ -82,9 +82,13 @@ function organicContactCampaign(path: string, search: string) {
   if (path !== "/kontakt") return {};
   const query = new URLSearchParams(search);
   const source = query.get("utm_source");
-  if ((source !== "facebook" && source !== "instagram") || query.get("utm_medium") !== "organic_social") return {};
+  const medium = query.get("utm_medium");
   const name = query.get("utm_campaign");
   const content = query.get("utm_content") ?? "";
+  if (source === "google" && medium === "organic" && name === "spletna_stran_199" && !content) {
+    return { campaign_source: source, campaign_medium: medium, campaign_name: name };
+  }
+  if ((source !== "facebook" && source !== "instagram") || medium !== "organic_social") return {};
   if (source === "instagram" && name !== "spletna_stran_199" && name !== "profil") return {};
   const match = contactCampaigns.find(link => link.name === name && link.content === content);
   if (!match) return {};

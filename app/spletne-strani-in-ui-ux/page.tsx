@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import WebsiteOfferBanner from "@/components/common/WebsiteOfferBanner";
+import { isWebsiteOfferOpen } from "@/lib/website-offer";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import WebUiPage from "@/components/web-ui-page/WebUiPage";
@@ -21,6 +23,8 @@ const baseMetadata = createPageMetadata({
   description: pageDescription,
   path,
 });
+
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   ...baseMetadata,
@@ -48,6 +52,7 @@ export default function SpletneStraniInUiUxPage() {
     <>
       <Header />
       <main id="main">
+        <WebsiteOfferBanner initialOpen={isWebsiteOfferOpen()} />
         <WebUiPage />
       </main>
       <script

@@ -17,7 +17,8 @@ import { Checkbox } from "@/components/ui/checkbox";
 import CTAButton from "@/components/navbar/CTAButton";
 import { company } from "@/lib/data/company";
 import { contactServiceOptions } from "@/lib/data/services";
-import { isWebsiteOfferOpen, websiteOfferCampaign, websiteOfferEnds, websiteOfferService } from "@/lib/website-offer";
+import { useWebsiteOfferOpen } from "@/hooks/useWebsiteOfferOpen";
+import { websiteOfferCampaign, websiteOfferService } from "@/lib/website-offer";
 import { getAnalyticsConsentSnapshot } from "@/lib/consent";
 import {
   contactSchema,
@@ -69,19 +70,8 @@ const getServerReady = () => false;
 
 type FieldErrors = Partial<Record<ContactFieldKey | "form", string>>;
 
-function subscribeToOffer(onChange: () => void) {
-  let timer: ReturnType<typeof setTimeout>;
-  const schedule = () => {
-    const remaining = websiteOfferEnds - Date.now();
-    if (remaining <= 0) return onChange();
-    timer = setTimeout(schedule, Math.min(remaining, 2_147_483_647));
-  };
-  if (isWebsiteOfferOpen()) schedule();
-  return () => clearTimeout(timer);
-}
-
 export default function ContactForm({ initialOfferOpen = false }: { initialOfferOpen?: boolean }) {
-  const offerOpen = useSyncExternalStore(subscribeToOffer, isWebsiteOfferOpen, () => initialOfferOpen);
+  const offerOpen = useWebsiteOfferOpen(initialOfferOpen);
   const hydrated = useSyncExternalStore(subscribeToHydration, getClientReady, getServerReady);
   const formId = useId();
   const submitting = useRef(false);
