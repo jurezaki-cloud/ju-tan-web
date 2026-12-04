@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
+import WebsiteOfferBanner from "@/components/common/WebsiteOfferBanner";
+import { isWebsiteOfferOpen } from "@/lib/website-offer";
 import Header from "@/components/layout/Header";
 import Hero from "@/components/hero/Hero";
 import Services from "@/components/sections/Services";
@@ -19,6 +21,8 @@ const CreativeProduction = dynamic(
 );
 const Booking = dynamic(() => import("@/components/sections/Booking"));
 
+export const revalidate = 300;
+
 export const metadata: Metadata = createPageMetadata({ path: "/" });
 
 export default function Home() {
@@ -26,6 +30,7 @@ export default function Home() {
     <>
       <Header />
       <main id="main">
+        <WebsiteOfferBanner initialOpen={isWebsiteOfferOpen()} />
         <Hero />
         <Services />
         <JuTanOffice />
