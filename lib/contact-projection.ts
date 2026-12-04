@@ -1,11 +1,9 @@
 import { contactDay } from "./contact-operations";
 import { inboxId, type ProjectionSource } from "./contact-inbox-core";
 import { contactSchema } from "./validation/contact";
-import { contactServiceOptions } from "./data/services";
+import { contactServiceCategory } from "./data/services";
 
-export function projectionService(value: unknown): string {
-  return typeof value === "string" && (contactServiceOptions as readonly string[]).includes(value) ? value : "Drugo";
-}
+export const projectionService = contactServiceCategory;
 
 export interface ProjectionDatabase {
   query(sql: string, values: unknown[]): Promise<unknown>;
