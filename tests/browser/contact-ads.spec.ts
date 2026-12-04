@@ -189,3 +189,24 @@ test("contact introduction gives a direct shortcut to the enquiry form", async (
   await expect(page.locator("#contact-form select[name=service]"))
     .toHaveValue("Spletne strani / UI-UX");
 });
+
+test("December offer describes five pages and selects the campaign inquiry", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2026-12-04T12:00:00+01:00"));
+  await page.goto("/kontakt?utm_source=facebook&utm_medium=organic_social&utm_campaign=spletna_stran_199#contact-form");
+  const form = page.locator("#contact-form");
+  const offer = form.getByRole("region", { name: /s 5 podstranmi za 199 €/ });
+  await expect(offer).toContainText("31. 12. 2026");
+  await expect(offer).toContainText("3–5 dni");
+  const select = form.locator("select");
+  await expect(select).toHaveValue("Akcija 199 € – osnovna predstavitvena spletna stran");
+  await select.selectOption({ label: "Spletne strani / UI-UX" });
+  await expect(select).toHaveValue("Spletne strani / UI-UX");
+  await offer.getByRole("button").click();
+  await expect(form.locator('[name="name"]')).toBeFocused();
+  await expect(select).toHaveValue("Akcija 199 € – osnovna predstavitvena spletna stran");
+  await page.clock.setFixedTime(new Date("2027-01-01T00:00:00+01:00"));
+  await page.reload();
+  await expect(form.locator("fieldset")).toBeEnabled();
+  await expect(offer).toHaveCount(0);
+  await expect(select).toHaveValue("");
+});
