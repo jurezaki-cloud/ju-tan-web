@@ -12,6 +12,8 @@ import {
 } from "@/lib/seo";
 import { siteConfig } from "@/lib/config";
 
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = createPageMetadata({
   title: "Kontakt – JU-TAN Studio v Cerknici",
   description:

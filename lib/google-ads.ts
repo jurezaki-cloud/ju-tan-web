@@ -70,24 +70,27 @@ function analyticsAllowed() {
     !isPrivateToolPath(window.location.pathname);
 }
 
-const facebookCampaigns = [
+const contactCampaigns = [
+  { name: "spletna_stran_199", content: "" },
   { name: "profil", content: "" },
   { name: "instalacije_the_end", content: "referenca" },
   { name: "instalacije_the_end", content: "mobilna_predstavitev" },
   { name: "videoprodukcija", content: "ne_pomezikni" },
 ];
 
-function facebookContactCampaign(path: string, search: string) {
+function organicContactCampaign(path: string, search: string) {
   if (path !== "/kontakt") return {};
   const query = new URLSearchParams(search);
-  if (query.get("utm_source") !== "facebook" || query.get("utm_medium") !== "organic_social") return {};
+  const source = query.get("utm_source");
+  if ((source !== "facebook" && source !== "instagram") || query.get("utm_medium") !== "organic_social") return {};
   const name = query.get("utm_campaign");
   const content = query.get("utm_content") ?? "";
-  const match = facebookCampaigns.find(link => link.name === name && link.content === content);
+  if (source === "instagram" && name !== "spletna_stran_199" && name !== "profil") return {};
+  const match = contactCampaigns.find(link => link.name === name && link.content === content);
   if (!match) return {};
   // Only studio-defined labels reach GA4. Keep URLs, referrers and form data out.
   return {
-    campaign_source: "facebook",
+    campaign_source: source,
     campaign_medium: "organic_social",
     campaign_name: match.name,
     ...(match.content ? { campaign_content: match.content } : {}),
@@ -150,7 +153,7 @@ export function syncGoogleAds() {
     window.gtag?.("config", GA4_ID, {
       send_page_view: false,
       allow_google_signals: false,
-      ...facebookContactCampaign(window.location.pathname, window.location.search),
+      ...organicContactCampaign(window.location.pathname, window.location.search),
       allow_ad_personalization_signals: false,
       page_location: `https://ju-tan.com${window.location.pathname}`,
       page_referrer: "",

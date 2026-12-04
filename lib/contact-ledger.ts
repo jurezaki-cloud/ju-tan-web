@@ -1,6 +1,6 @@
 import "server-only";
 import { contactPool } from "./contact-db";
-import { contactServiceOptions } from "./data/services";
+import { contactServiceCategory } from "./data/services";
 
 export async function reserveContactAttempt(key: string): Promise<{ receivedAt: string } | null> {
   const result = await contactPool().query<{ created_at: Date; valid: boolean }>(
@@ -35,7 +35,7 @@ export async function acceptContactAttempt(key: string, receipt: string): Promis
 }
 
 export async function countContactAttempt(key: string, service: string): Promise<void> {
-  const category = contactServiceOptions.some((label) => label === service) ? service : "Drugo";
+  const category = contactServiceCategory(service);
   await contactPool().query(
     `WITH first_count AS (
        UPDATE contact_delivery_attempts SET counted = true

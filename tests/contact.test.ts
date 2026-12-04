@@ -3,6 +3,7 @@ import { randomUUID } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { POST } from "../app/api/contact/route";
 import { POST as STATUS } from "../app/api/contact/status/route";
+import { websiteOfferService } from "../lib/website-offer";
 import { contactSchema } from "../lib/validation/contact";
 import { contactPool } from "../lib/contact-db";
 import { reserveContactAttempt, countContactAttempt } from "../lib/contact-ledger";
@@ -12,6 +13,9 @@ async function main() {
   const url = new URL(process.env.CONTACT_DATABASE_URL ?? "http://invalid");
   assert.equal(url.hostname, "localhost");
   assert.equal(url.pathname, "/ju_tan_contact_test");
+  // This suite exercises the local ledger with a mocked mail provider.
+  const originalEnvironment = process.env.VERCEL_ENV;
+  process.env.VERCEL_ENV = "development";
   // License configuration is deliberately unusable: contact must not read it.
   process.env.LICENSING_DATABASE_URL = "not-a-license-database";
   delete process.env.JU_TAN_LICENSE_TOKEN_SECRET;
@@ -62,14 +66,15 @@ async function main() {
   try {
     await db.query(readFileSync("scripts/sql/contact-idempotency.sql", "utf8"));
     await db.query(readFileSync("scripts/sql/contact-inbox-projection.sql", "utf8"));
-    const projectionService = `projection-${randomUUID()}`;
+    const projectionService = websiteOfferService;
     const projectionPayload = contactSchema.parse({ ...payload, service: projectionService });
     const intents = [0, 1, 2].map(() => ({ kind: "intent" as const, key: randomUUID(), body: JSON.stringify(projectionPayload), receivedAt: "2026-10-24T22:30:00Z", configHash: "fixture" }));
     const countProjection = async () => Number((await db.query("SELECT confirmed FROM contact_inbox_daily WHERE day = '2026-10-25' AND service=$1", [projectionService])).rows[0]?.confirmed || 0);
+    const initialProjectionCount = await countProjection();
     await Promise.all(Array.from({ length: 8 }, () => Promise.all(intents.slice(0, 2).map(intent => projectConfirmed(db, intent, `receipt-${intent.key}`)))));
-    assert.equal(await countProjection(), 2);
+    assert.equal(await countProjection() - initialProjectionCount, 2);
     await Promise.all(Array.from({ length: 8 }, () => projectConfirmed(db, intents[2], "receipt-third")));
-    assert.equal(await countProjection(), 3);
+    assert.equal(await countProjection() - initialProjectionCount, 3);
     assert.equal(contactSchema.parse(payload).email, "test@example.com");
     const success = await POST(request(payload));
     assert.equal(success.status, 200);
@@ -155,6 +160,8 @@ async function main() {
     console.log("PASS: independent contact pool, local PostgreSQL, concurrency, expiry, clock skew, response loss and mocked provider");
   } finally {
     globalThis.fetch = originalFetch;
+    if (originalEnvironment === undefined) delete process.env.VERCEL_ENV;
+    else process.env.VERCEL_ENV = originalEnvironment;
     for (const [key, value] of Object.entries({ RESEND_API_KEY: originalKey, EMAIL_FROM: originalFrom, FROM_EMAIL: originalFallback })) {
       if (value === undefined) delete process.env[key]; else process.env[key] = value;
     }

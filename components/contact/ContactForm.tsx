@@ -17,6 +17,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import CTAButton from "@/components/navbar/CTAButton";
 import { company } from "@/lib/data/company";
 import { contactServiceOptions } from "@/lib/data/services";
+import { isWebsiteOfferOpen, websiteOfferCampaign, websiteOfferEnds, websiteOfferService } from "@/lib/website-offer";
 import { getAnalyticsConsentSnapshot } from "@/lib/consent";
 import {
   contactSchema,
@@ -55,8 +56,10 @@ function subscribeToLocation(onChange: () => void) {
 }
 
 function getLinkedService() {
-  const key = new URLSearchParams(window.location.search).get("service");
-  return key && Object.hasOwn(serviceFromLink, key) ? serviceFromLink[key] : "";
+  const query = new URLSearchParams(window.location.search);
+  const key = query.get("service");
+  if (key && Object.hasOwn(serviceFromLink, key)) return serviceFromLink[key];
+  return query.get("utm_campaign") === websiteOfferCampaign ? websiteOfferService : "";
 }
 
 const getServerService = () => "";
@@ -66,7 +69,19 @@ const getServerReady = () => false;
 
 type FieldErrors = Partial<Record<ContactFieldKey | "form", string>>;
 
-export default function ContactForm() {
+function subscribeToOffer(onChange: () => void) {
+  let timer: ReturnType<typeof setTimeout>;
+  const schedule = () => {
+    const remaining = websiteOfferEnds - Date.now();
+    if (remaining <= 0) return onChange();
+    timer = setTimeout(schedule, Math.min(remaining, 2_147_483_647));
+  };
+  if (isWebsiteOfferOpen()) schedule();
+  return () => clearTimeout(timer);
+}
+
+export default function ContactForm({ initialOfferOpen = false }: { initialOfferOpen?: boolean }) {
+  const offerOpen = useSyncExternalStore(subscribeToOffer, isWebsiteOfferOpen, () => initialOfferOpen);
   const hydrated = useSyncExternalStore(subscribeToHydration, getClientReady, getServerReady);
   const formId = useId();
   const submitting = useRef(false);
@@ -82,7 +97,8 @@ export default function ContactForm() {
     ...emptyForm,
     service: undefined as string | undefined,
   });
-  const selectedService = form.service ?? linkedService;
+  const requestedService = form.service ?? linkedService;
+  const selectedService = requestedService === websiteOfferService && !offerOpen ? "" : requestedService;
   const [consent, setConsent] = useState(false);
   const [consentAt, setConsentAt] = useState("");
   const [honeypot, setHoneypot] = useState("");
@@ -217,6 +233,28 @@ export default function ContactForm() {
       aria-busy={!hydrated || loading}
       className="relative"
     >
+      {offerOpen && (
+        <section aria-labelledby={`${formId}-offer`} className="mb-6 rounded-xl border border-emerald-500/35 bg-emerald-500/[0.08] p-5 text-slate-200 light:text-slate-800">
+          <h2 id={`${formId}-offer`} className="font-heading text-xl font-semibold text-white light:text-slate-900">
+            Osnovna predstavitvena spletna stran s 5 podstranmi za 199 €
+          </h2>
+          <p className="mt-2 text-sm leading-6">
+            199 € je končna cena. Vključuje izdelavo in optimizacijo za iskalnike (SEO).
+            Registracija domene in gostovanje sta vključena za prvo leto.
+          </p>
+          <p className="mt-2 text-sm leading-6">
+            Akcija velja do 31. 12. 2026. Trenutni rok izdelave je 3–5 dni in se lahko zaradi
+            velikega zanimanja podaljša. Če želite stran do določenega datuma, ga navedite v sporočilu.
+          </p>
+          <button type="button" disabled={!hydrated} className="mt-3 font-semibold text-emerald-400 underline underline-offset-4 light:text-emerald-800"
+            onClick={() => {
+              setForm((current) => ({ ...current, service: websiteOfferService }));
+              document.getElementById(`${formId}-name`)?.focus();
+            }}>
+            Zanima me spletna stran za 199 €
+          </button>
+        </section>
+      )}
       <fieldset disabled={!hydrated} className="contents">
       <div
         className="pointer-events-none absolute left-[-10000px] h-px w-px overflow-hidden"
@@ -382,6 +420,7 @@ export default function ContactForm() {
             <option value="" className="bg-[#050816]">
               Izberite storitev
             </option>
+            {offerOpen && <option value={websiteOfferService} className="bg-[#050816]">{websiteOfferService}</option>}
             {contactServiceOptions.map((service) => (
               <option key={service} value={service} className="bg-[#050816]">
                 {service}

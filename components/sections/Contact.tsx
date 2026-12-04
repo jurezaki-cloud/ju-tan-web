@@ -1,5 +1,6 @@
 import Section from "@/components/common/Section";
 import SectionTitle from "@/components/common/SectionTitle";
+import { isWebsiteOfferOpen } from "@/lib/website-offer";
 import ContactForm from "@/components/contact/ContactForm";
 import CtaLink from "@/components/navbar/CtaLink";
 import { contactNextSteps } from "@/lib/data/contactNext";
@@ -76,7 +77,7 @@ export default function Contact() {
                   lahko dodate tudi povezave. Vse podrobnosti uskladimo kasneje.
                 </p>
               </div>
-              <ContactForm />
+              <ContactForm initialOfferOpen={isWebsiteOfferOpen()} />
             </div>
           </div>
         </div>

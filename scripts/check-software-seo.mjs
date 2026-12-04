@@ -195,7 +195,7 @@ test("marketing navigation avoids unintended background prefetch", () => {
 test("contact form remains visible immediately and keeps working", () => {
   const page = read("components/sections/Contact.tsx");
   assert.ok(!page.includes("FadeIn"), "Contact form must not wait for a scroll reveal animation");
-  assert.ok(page.includes("<ContactForm />"), "Contact form remains available");
+  assert.match(page, /<ContactForm\b[^>]*\/>/, "Contact form remains available");
   assert.ok(page.includes("Pošljite povpraševanje"), "Keep conversion CTA heading");
 });
 
