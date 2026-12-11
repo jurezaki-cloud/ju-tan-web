@@ -99,8 +99,14 @@ export default function RazvojProgramskeOpremePage() {
                 V primeru{" "}
                 <Link href="/reference/ju-tan-office" className="font-semibold underline underline-offset-4">lastnega razvoja JU-TAN Office</Link>{" "}
                 pokažemo, kako smo v namiznem programu povezali stranke, račune, ponudbe in zalogo.
+                Funkcije in možnosti prenosa najdete na{" "}
+                <Link href="/ju-tan-office" className="font-semibold underline underline-offset-4">strani poslovnega programa JU-TAN Office</Link>.
+              </p>
+              <p className="mt-4 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
                 Za spletne portale preverite{" "}
-                <Link href="/spletne-strani-in-ui-ux" className="font-semibold underline underline-offset-4">izdelavo spletnih strani in aplikacij</Link>.
+                <Link href="/spletne-strani-in-ui-ux" className="font-semibold underline underline-offset-4">izdelavo spletnih strani in aplikacij</Link>{" "}
+                ali si oglejte{" "}
+                <Link href="/reference" className="font-semibold underline underline-offset-4">druge reference JU-TAN Studio</Link>.
               </p>
               <p className="mt-4 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
                 <Link href="/kontakt?service=software" className="font-semibold underline underline-offset-4">Pošljite povpraševanje za razvoj ali uvedbo</Link>{" "}

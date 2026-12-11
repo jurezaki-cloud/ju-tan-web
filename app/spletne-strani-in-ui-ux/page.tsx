@@ -17,7 +17,7 @@ import { siteConfig } from "@/lib/config";
 const path = "/spletne-strani-in-ui-ux";
 const pageTitle = "Izdelava in prenova spletnih strani | JU-TAN Cerknica";
 const pageDescription =
-  "Izdelujemo in prenavljamo spletne strani za podjetja na Notranjskem in po Sloveniji. Uredimo navigacijo, predstavitev storitev in pot do povpraševanja na telefonu.";
+  "Izdelujemo in prenavljamo spletne strani za podjetja na Notranjskem in po Sloveniji. Na telefonu olajšamo pot do povpraševanja.";
 
 const baseMetadata = createPageMetadata({
   title: "Spletne strani in UI/UX",

@@ -10,8 +10,8 @@ const sitemap = read("app/sitemap.ts");
 const robots = read("app/robots.ts");
 
 test("software SEO metadata and canonical helper", () => {
-  assert.ok(page.includes('const pageTitle = "Razvoj programske opreme in implementacija | JU-TAN"'));
-  assert.ok(page.includes('"Razvoj in implementacija programske opreme za podjetja.'));
+  assert.ok(page.includes('const pageTitle = "Razvoj in uvedba programske opreme po meri | JU-TAN"'));
+  assert.ok(page.includes('"Razvijamo in uvajamo programsko opremo po meri za podjetja po Sloveniji.'));
   assert.ok(page.includes("title: { absolute: pageTitle }"));
   assert.ok(page.includes("createPageMetadata({"));
   assert.ok(seo.includes("canonical: url"));
@@ -186,6 +186,7 @@ test("paid-search service page renders content without hydration-dependent revea
   assert.ok(page.includes("prefetch={false}"), "Offscreen project links must avoid eager RSC fetch");
   assert.ok(page.includes('prefetch={link.href === "/kontakt"}'), "Retain intentional contact prefetch");
 });
+
 test("marketing navigation avoids unintended background prefetch", () => {
   assert.ok(read("components/layout/HeaderLogo.tsx").includes("prefetch={false}"), "Header logo should not prefetch home on landing pages");
   assert.ok(read("components/layout/FooterColumns.tsx").includes("prefetch={false}"), "Footer service links should not prefetch every service");
