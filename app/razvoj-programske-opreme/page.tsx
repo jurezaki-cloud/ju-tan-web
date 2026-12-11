@@ -13,9 +13,9 @@ import {
 import { siteConfig } from "@/lib/config";
 
 const path = "/razvoj-programske-opreme";
-const pageTitle = "Razvoj programske opreme in implementacija | JU-TAN";
+const pageTitle = "Razvoj in uvedba programske opreme po meri | JU-TAN";
 const pageDescription =
-  "Razvoj in implementacija programske opreme za podjetja. Povežite naročila, proizvodnjo in zalogo z obstoječimi sistemi. Opišite svoj proces.";
+  "Razvijamo in uvajamo programsko opremo po meri za podjetja po Sloveniji. Preverimo, kako povezati naročila, delovne naloge ali zalogo z obstoječimi programi.";
 
 const baseMetadata = createPageMetadata({
   title: "Razvoj programske opreme po meri",
@@ -86,27 +86,31 @@ export default function RazvojProgramskeOpremePage() {
                 Implementacija programske opreme v proizvodnji in veleprodaji
               </h3>
               <p className="mt-3 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
-                V manjšem proizvodnem podjetju lahko interna aplikacija poveže naročila
-                z delovnimi nalogi ter omogoči spremljanje njihovega napredka in porabe
-                materiala. Uvedbo začnemo z enim dogovorjenim procesom, preverimo podatke
-                in z uporabniki preizkusimo potek pred širšo uporabo.
-                V veleprodaji lahko integracija poveže naročila z zalogo in
-                računovodskim programom, da zaposleni podatke vnesejo samo enkrat.
-                Pred izvedbo preverimo obstoječe programe, kakovost podatkov in
-                razpoložljive vmesnike.
+                V proizvodnji je lahko prvi korak povezava naročila z delovnim nalogom in pregledom porabe materiala. V veleprodaji je lahko prvi korak prenos naročila iz prodajnega programa do zaloge ali računovodstva. To sta primera možne uporabe; ustrezen postopek določimo po pregledu vaših programov in podatkov.
+              </p>
+              <h3 className="mt-7 font-heading text-xl font-semibold">Ali moramo ob uvedbi zamenjati obstoječe programe?</h3>
+              <p className="mt-3 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
+                Ne nujno. Najprej ugotovimo, kje so podatki in ali jih je mogoče zanesljivo izvoziti ali izmenjati. Če je povezava izvedljiva, najprej z uporabniki preizkusimo en dogovorjen postopek. Po preizkusu določimo, kaj ohraniti in kaj razširiti.
               </p>
             </div>
             <nav aria-label="Povezane storitve, reference in kontakt" className="mt-10">
               <h3 className="font-heading text-xl font-semibold">Oglejte si ustrezno rešitev</h3>
               <p className="mt-3 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
-                Za račune, ponudbe in stranke spoznajte{" "}
-                <Link href="/ju-tan-office" className="font-semibold underline underline-offset-4">poslovni program JU-TAN Office</Link>.
+                V primeru{" "}
+                <Link href="/reference/ju-tan-office" className="font-semibold underline underline-offset-4">lastnega razvoja JU-TAN Office</Link>{" "}
+                pokažemo, kako smo v namiznem programu povezali stranke, račune, ponudbe in zalogo.
+                Funkcije in možnosti prenosa najdete na{" "}
+                <Link href="/ju-tan-office" className="font-semibold underline underline-offset-4">strani poslovnega programa JU-TAN Office</Link>.
+              </p>
+              <p className="mt-4 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
                 Za spletne portale preverite{" "}
-                <Link href="/spletne-strani-in-ui-ux" className="font-semibold underline underline-offset-4">izdelavo spletnih strani in aplikacij</Link>.
-                Preglejte{" "}
-                <Link href="/reference" className="font-semibold underline underline-offset-4">reference naših projektov</Link>{" "}
-                ali pošljite{" "}
-                <Link href="/kontakt?service=software" className="font-semibold underline underline-offset-4">povpraševanje za razvoj programske opreme po meri</Link>.
+                <Link href="/spletne-strani-in-ui-ux" className="font-semibold underline underline-offset-4">izdelavo spletnih strani in aplikacij</Link>{" "}
+                ali si oglejte{" "}
+                <Link href="/reference" className="font-semibold underline underline-offset-4">druge reference JU-TAN Studio</Link>.
+              </p>
+              <p className="mt-4 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
+                <Link href="/kontakt?service=software" className="font-semibold underline underline-offset-4">Pošljite povpraševanje za razvoj ali uvedbo</Link>{" "}
+                in navedite, kateri korak želite poenostaviti ter katere programe že uporabljate.
               </p>
             </nav>
           </div>
