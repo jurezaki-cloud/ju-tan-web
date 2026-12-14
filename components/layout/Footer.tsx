@@ -11,8 +11,8 @@ const legalLinkClass = cn(
 );
 
 const legalLinks = [
-  { href: "/politika-zasebnosti", label: "Zasebnost" },
-  { href: "/politika-piskotkov", label: "Piškotki" },
+  { href: "/politika-zasebnosti", label: "Politika zasebnosti" },
+  { href: "/politika-piskotkov", label: "Piškotki in analitika" },
 ] as const;
 
 export default function Footer() {

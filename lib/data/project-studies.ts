@@ -26,7 +26,7 @@ export type ProjectStudy = {
 export const projectStudies = [
   {
     slug: "instalacije-the-end",
-    seoTitle: "Inštalacije THE END – izdelava spletne strani",
+    seoTitle: "Spletna stran za Inštalacije THE END",
     screenshot: {
       src: "/reference/instalacije-the-end.webp",
       alt: "Posnetek začetne strani Inštalacije THE END s predstavitvijo klimatskih naprav in toplotnih črpalk",
@@ -37,7 +37,7 @@ export const projectStudies = [
     name: "Inštalacije THE END",
     title: "Inštalacije THE END – sodobna spletna predstavitev storitev",
     description:
-      "Izdelava pregledne in odzivne spletne predstavitve za Inštalacije THE END s poudarkom na jasni ponudbi, zaupanju in enostavnem povpraševanju.",
+      "Kako smo za Inštalacije THE END predstavili montažo klimatskih naprav in toplotnih črpalk ter strankam olajšali oddajo povpraševanja na telefonu.",
     kind: "Poslovna spletna stran",
     challenge:
       "Storitveno podjetje potrebuje jasno spletno predstavitev, na kateri obiskovalec hitro razume ponudbo in najde pot do povpraševanja tudi na telefonu.",

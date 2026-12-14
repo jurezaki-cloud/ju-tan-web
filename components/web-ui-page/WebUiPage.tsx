@@ -171,7 +171,7 @@ export const seoFaq = [
     question:
       "Ali JU-TAN izdeluje spletne strani za podjetja iz Cerknice in drugod po Sloveniji?",
     answer:
-      "Da. JU-TAN Studio ima sedež v Cerknici, projekte spletnih strani, UI/UX in spletnih rešitev pa izvajamo za podjetja po Sloveniji.",
+      "Da. Naš studio je v Cerknici. Spletne strani izdelujemo tudi za podjetja iz Postojne, Logatca, Ribnice, Kočevja in drugih krajev po Sloveniji. Gradiva in predogled strani si lahko izmenjamo na daljavo.",
   },
   {
     question: "Ali je spletna stran izdelana po meri?",
@@ -206,7 +206,7 @@ export const seoFaq = [
   {
     question: "Koliko stane izdelava spletne strani in koliko časa traja?",
     answer:
-      "Cena in rok sta odvisna od števila strani, vsebine, oblikovanja in integracij. Po pregledu zahtev pripravimo ponudbo z dogovorjenim obsegom in časovnico.",
+      "Za oceno nam pošljite seznam storitev, število želenih podstrani in podatek, ali že imate fotografije in besedila. Povejte tudi, ali potrebujete rezervacije ali spletno prodajo. Na tej osnovi vam lahko predlagamo obseg, ceno in rok.",
   },
 ] as const;
 
@@ -267,10 +267,9 @@ export default function WebUiPage() {
             <p
               className={`${bodyClass} mt-6 max-w-[42rem] text-slate-300 light:text-slate-600`}
             >
-              Za podjetja po Sloveniji izdelujemo in prenavljamo spletne
-              strani po meri. Jasno predstavimo vaše storitve in obiskovalcem
-              olajšamo oddajo povpraševanja tudi na telefonu. Opišite nam svoj
-              projekt in pripravili vam bomo ponudbo.
+              Izdelamo novo spletno stran ali prenovimo obstoječo. Povejte nam,
+              kaj ponujate, kje delate in kakšna povpraševanja želite prejemati.
+              Predlagali vam bomo razpored strani in pripravili ponudbo.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

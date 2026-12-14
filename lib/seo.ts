@@ -12,7 +12,7 @@ export const defaultTitle =
   "Izdelava spletnih strani in grafično oblikovanje | JU-TAN";
 
 export const defaultDescription =
-  "JU-TAN Studio, Cerknica: izdelava spletnih strani, logotipov in celostnih grafičnih podob ter razvoj programske opreme po meri. Pošljite povpraševanje.";
+  "JU-TAN Studio iz Cerknice izdeluje spletne strani, oblikuje logotipe in razvija programsko opremo po meri. Oglejte si projekte in povprašajte za ponudbo.";
 
 export const defaultKeywords = [
   "JU-TAN Studio",
@@ -130,6 +130,10 @@ function schemaIds() {
 
 export const serviceAreas = [
   { "@type": "City", name: "Cerknica" },
+  { "@type": "City", name: "Postojna" },
+  { "@type": "City", name: "Logatec" },
+  { "@type": "City", name: "Ribnica" },
+  { "@type": "City", name: "Kočevje" },
   { "@type": "Place", name: "Notranjska" },
   { "@type": "Country", name: "Slovenija" },
 ];

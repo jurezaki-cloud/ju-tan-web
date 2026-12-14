@@ -8,12 +8,12 @@ import { cn } from "@/lib/utils";
 const solutionGroups = [
   {
     index: "01",
-    title: "Splet in digitalne izkušnje",
+    title: "Izdelava spletnih strani",
     value:
-      "Spletne strani, spletne trgovine in uporabniški vmesniki, kjer sta oblikovanje in tehnologija del iste rešitve.",
+      "Predstavite svoje storitve, pokažite opravljene projekte in omogočite strankam, da vam povpraševanje pošljejo tudi s telefona.",
     labels: ["UI/UX", "Spletne strani", "E-trgovine", "Digitalne platforme"],
     href: "/spletne-strani-in-ui-ux",
-    linkLabel: "Več o spletnih straneh in UI/UX",
+    linkLabel: "Izdelava in prenova spletnih strani",
   },
   {
     index: "02",
@@ -22,7 +22,7 @@ const solutionGroups = [
       "Spletne in mobilne aplikacije ter programska oprema po meri za procese, ki jih standardna orodja ne rešijo dovolj dobro.",
     labels: ["Spletne aplikacije", "Mobilne aplikacije", "Razvoj po meri", "API"],
     href: "/razvoj-programske-opreme",
-    linkLabel: "Več o razvoju programske opreme",
+    linkLabel: "Razvoj in implementacija programske opreme",
   },
   {
     index: "03",

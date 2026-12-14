@@ -20,7 +20,7 @@ export const metadata: Metadata = createPageMetadata({
   path: "/politika-piskotkov",
 });
 
-const lastUpdated = "28. 11. 2026";
+const lastUpdated = "14. 12. 2026";
 
 type StorageRow = {
   name: string;
@@ -34,7 +34,7 @@ const storageRows: StorageRow[] = [
   {
     name: "_ga, _ga_*",
     mechanism: "piškotki Google Analytics 4",
-    purpose: "Po privolitvi v analitiko razlikujejo obiske in seje. Vsebine kontaktnih obrazcev ne pošiljamo v GA4.",
+    purpose: "Po privolitvi v analitiko razlikujejo obiske in seje. Beležimo tudi domeno prepoznanega iskalnika brez iskalnih izrazov in potrjene oddaje povpraševanj. Vsebine obrazca ne pošiljamo v GA4.",
     duration: "Privzeto do 2 leti; piškotke lahko izbrišete v brskalniku.",
     category: "Analitika (prostovoljno)",
   },

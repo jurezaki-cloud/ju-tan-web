@@ -8,6 +8,7 @@ export async function readContactSuccess(response: Response): Promise<ContactSuc
   if (!response.ok) return null;
   const result: unknown = await response.json().catch(() => null);
   if (!result || typeof result !== "object" || !("success" in result) || result.success !== true) return null;
+  if (response.status === 202 || ("queued" in result && result.queued === true)) return { success: true };
   const id = "conversionId" in result && typeof result.conversionId === "string" ? result.conversionId.trim() : undefined;
   return { success: true, ...(id ? { conversionId: id } : {}) };
 }
