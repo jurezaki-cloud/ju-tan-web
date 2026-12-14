@@ -35,7 +35,7 @@ export default function ReferencePage() {
         <section aria-labelledby="reference-services-title" className="bg-[#050816] px-6 py-12 text-white light:bg-slate-50 light:text-slate-900">
           <div className="mx-auto max-w-5xl">
             <h2 id="reference-services-title" className="font-heading text-2xl font-semibold">Katere storitve stojijo za našimi projekti?</h2>
-            <p className="mt-3 max-w-3xl text-slate-300 light:text-slate-700">Oglejte si, kako povezujemo spletni razvoj, oblikovanje in poslovno programsko opremo. Vsak projekt prilagodimo ciljem in uporabnikom.</p>
+            <p className="mt-3 max-w-3xl text-slate-300 light:text-slate-700">Pri projektu{" "}<Link href="/reference/instalacije-the-end" prefetch={false} className="font-semibold underline underline-offset-4">Inštalacije THE END</Link>{" "}smo povezali predstavitev klimatskih naprav in toplotnih črpalk z možnostjo povpraševanja na telefonu. Oglejte si tudi druge primere našega dela.</p>
             <nav aria-label="Storitve JU-TAN" className="mt-6 flex flex-wrap gap-4">
               <Link href="/spletne-strani-in-ui-ux" className="font-semibold text-emerald-400 underline underline-offset-4 light:text-emerald-700">Izdelava spletnih strani in portalov</Link>
               <Link href="/graficno-oblikovanje" className="font-semibold text-emerald-400 underline underline-offset-4 light:text-emerald-700">Grafično oblikovanje</Link>

@@ -9,9 +9,9 @@ import {
 } from "@/lib/seo";
 import styles from "./free.module.css";
 
-const title = "FREE LAB – brezplačna digitalna orodja";
+const title = "Brezplačna orodja za PDF, slike in QR kode";
 const description =
-  "Odkrij JU-TAN FREE LAB: PDF Master, QR Studio, Image Magic, kviz o Sloveniji in voščilnice Magic Surprise. Website Doctor pregleduje prilepljeni HTML.";
+  "Uredi PDF ali fotografijo v brskalniku, ustvari QR kodo in preveri HTML svoje spletne strani. Vsa orodja JU-TAN FREE LAB so brezplačna in brez prijave.";
 const baseMetadata = createPageMetadata({ title, description, path: "/free" });
 export const metadata = {
   ...baseMetadata,
@@ -68,8 +68,9 @@ export default function FreePage() {
               <strong>Velike možnosti.</strong>
             </p>
             <p className={styles.intro}>
-              Prostor za tvoje ideje in vsakodnevne digitalne izzive. Brezplačna
-              orodja, narejena z občutkom za preprosto.
+              Pripravi PDF za pošiljanje, pomanjšaj fotografijo za spletno stran
+              ali ustvari QR kodo za vizitko. Vse lahko opraviš v brskalniku
+              brez registracije.
             </p>
             <div className={styles.actions}>
               <a href="#orodja" className={styles.primary}>

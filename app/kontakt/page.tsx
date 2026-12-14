@@ -15,7 +15,7 @@ import { siteConfig } from "@/lib/config";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Kontakt – JU-TAN Studio v Cerknici",
+  title: "Kontakt in povpraševanje za storitve v Cerknici",
   description:
     "Kontaktirajte JU-TAN Studio v Cerknici za izdelavo spletnih strani, grafično oblikovanje, logotipe in razvoj programske opreme po meri.",
   path: "/kontakt",
@@ -39,10 +39,10 @@ export default function KontaktPage() {
             JU-TAN Studio v Cerknici
           </h2>
           <p className="mt-4 leading-7">
-            Spletne strani, grafično oblikovanje in programsko opremo po meri
-            pripravljamo za podjetja v Cerknici, na Notranjskem in po Sloveniji.
-            Povejte nam, kaj potrebujete, in dogovorili se bomo o obsegu ter
-            izvedbi projekta.
+            Naš sedež je v Cerknici. Sodelujemo s podjetji iz Postojne, Logatca,
+            Ribnice, Kočevja in drugih krajev po Sloveniji. Če želite spletno
+            stran za lokalno storitev, v povpraševanju navedite tudi kraje, kjer
+            delate. Tako bodo obiskovalci hitro izvedeli, ali pridete tudi v njihov kraj.
           </p>
           <address className="mt-6 space-y-2 not-italic">
             <p>{company.legalName}</p>

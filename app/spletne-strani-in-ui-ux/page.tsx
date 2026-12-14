@@ -15,9 +15,9 @@ import {
 import { siteConfig } from "@/lib/config";
 
 const path = "/spletne-strani-in-ui-ux";
-const pageTitle = "Izdelava in prenova spletnih strani | JU-TAN Cerknica";
+const pageTitle = "Izdelava spletnih strani za podjetja | JU-TAN Cerknica";
 const pageDescription =
-  "Izdelujemo in prenavljamo spletne strani za podjetja na Notranjskem in po Sloveniji. Na telefonu olajšamo pot do povpraševanja.";
+  "Potrebujete novo spletno stran ali prenovo? Oglejte si primere za podjetja in obrtnike. Pripravimo mobilno stran s kontaktnim obrazcem in osnovnim SEO.";
 
 const baseMetadata = createPageMetadata({
   title: "Spletne strani in UI/UX",
@@ -57,9 +57,15 @@ export default function SpletneStraniInUiUxPage() {
         <WebUiPage />
         <section aria-labelledby="prenova-ux" className="bg-[#050816] px-6 py-16 text-white light:bg-slate-50 light:text-slate-900">
           <div className="mx-auto max-w-[56rem]">
-            <h2 id="prenova-ux" className="font-heading text-3xl font-semibold">Kaj pri prenovi izboljšamo za obiskovalca?</h2>
+            <h2 id="prenova-ux" className="font-heading text-3xl font-semibold">Izdelava spletne strani za lokalno podjetje</h2>
             <p className="mt-5 max-w-3xl leading-8 text-slate-300 light:text-slate-700">
-              Uporabniško izkušnjo (UX) pogledamo skozi konkretno nalogo: ali obiskovalec na telefonu najde pravo storitev, razume ponudbo in lahko pošlje povpraševanje? Pri projektu{" "}
+              Če denimo montirate klimatske naprave, bo stranko najprej zanimalo,
+              ali opravite montažo v njenem kraju. Zato ob opisu storitve pokažemo
+              območje dela, fotografije izvedb in možnost klica ali povpraševanja.
+            </p>
+            <h3 className="mt-7 font-heading text-xl font-semibold">Kaj pri prenovi izboljšamo za obiskovalca?</h3>
+            <p className="mt-5 max-w-3xl leading-8 text-slate-300 light:text-slate-700">
+              Na telefonu preverimo, ali obiskovalec najde pravo storitev, razume ponudbo in lahko pošlje povpraševanje. Pri projektu{" "}
               <Link href="/reference/instalacije-the-end" className="font-semibold underline underline-offset-4">Inštalacije THE END</Link>{" "}
               smo storitve razporedili pregledno in jasno označili pot do povpraševanja.
             </p>
@@ -69,7 +75,9 @@ export default function SpletneStraniInUiUxPage() {
             </p>
             <p className="mt-5 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
               <Link href="/kontakt?service=web" className="font-semibold underline underline-offset-4">Pošljite povpraševanje za izdelavo ali prenovo</Link>{" "}
-              in dodajte povezavo do obstoječe strani, če jo imate.
+              in dodajte povezavo do obstoječe strani, če jo imate. Za prvi pregled lahko s pomočjo{" "}
+              <Link href="/free/website-doctor" prefetch={false} className="font-semibold underline underline-offset-4">brezplačnega pregleda HTML</Link>{" "}
+              preverite naslove, opise in nastavitve za mobilne naprave.
             </p>
           </div>
         </section>

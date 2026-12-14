@@ -10,8 +10,10 @@ const sitemap = read("app/sitemap.ts");
 const robots = read("app/robots.ts");
 
 test("software SEO metadata and canonical helper", () => {
-  assert.ok(page.includes('const pageTitle = "Razvoj in uvedba programske opreme po meri | JU-TAN"'));
-  assert.ok(page.includes('"Razvijamo in uvajamo programsko opremo po meri za podjetja po Sloveniji.'));
+  assert.ok(page.includes('const pageTitle = "Razvoj in implementacija programske opreme | JU-TAN"'));
+  const description = page.match(/const pageDescription =\s*"([^"]+)"/)?.[1];
+  assert.ok(description && description.length <= 160);
+  assert.match(description, /implementacija programske opreme v proizvodnji ali veleprodaji/);
   assert.ok(page.includes("title: { absolute: pageTitle }"));
   assert.ok(page.includes("createPageMetadata({"));
   assert.ok(seo.includes("canonical: url"));
@@ -207,4 +209,18 @@ test("brand SVG logos remain pixel-accurate lossless and below 25 kB", () => {
     assert.match(svg, /data:image\/webp;base64,/);
     assert.ok(Buffer.byteLength(svg, "utf8") < 25000, `${mode} header logo should be under 25 kB`);
   }
+});
+
+test("service area, regional search intent and discovery of tools", () => {
+  const home = read("app/page.tsx");
+  const web = read("app/spletne-strani-in-ui-ux/page.tsx");
+  assert.ok(web.includes('const pageTitle = "Izdelava spletnih strani za podjetja | JU-TAN Cerknica"'));
+  assert.ok(web.includes("areaServed: serviceAreas"));
+  for (const city of ["Cerknica", "Postojna", "Logatec", "Ribnica", "Kočevje"]) {
+    assert.ok(seo.includes(`"@type": "City", name: "${city}"`));
+  }
+  for (const path of ["/free", "/free/pdf-master", "/free/image-magic", "/free/website-doctor", "/free/qr-studio", "/free/kviz-slovenija", "/magic", "/free-apk-za-podjetja"]) {
+    assert.ok(home.includes(`"${path}"`) && sitemap.includes(`${path}\``));
+  }
+  assert.ok(read("app/reference/page.tsx").includes('href="/reference/instalacije-the-end"'));
 });

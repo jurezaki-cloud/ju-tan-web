@@ -13,9 +13,9 @@ import {
 import { siteConfig } from "@/lib/config";
 
 const path = "/razvoj-programske-opreme";
-const pageTitle = "Razvoj in uvedba programske opreme po meri | JU-TAN";
+const pageTitle = "Razvoj in implementacija programske opreme | JU-TAN";
 const pageDescription =
-  "Razvijamo in uvajamo programsko opremo po meri za podjetja po Sloveniji. Preverimo, kako povezati naročila, delovne naloge ali zalogo z obstoječimi programi.";
+  "Povežite naročila, delovne naloge in zalogo. Preverite, kako poteka implementacija programske opreme v proizvodnji ali veleprodaji, in opišite svoj proces.";
 
 const baseMetadata = createPageMetadata({
   title: "Razvoj programske opreme po meri",
@@ -86,7 +86,14 @@ export default function RazvojProgramskeOpremePage() {
                 Implementacija programske opreme v proizvodnji in veleprodaji
               </h3>
               <p className="mt-3 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
-                V proizvodnji je lahko prvi korak povezava naročila z delovnim nalogom in pregledom porabe materiala. V veleprodaji je lahko prvi korak prenos naročila iz prodajnega programa do zaloge ali računovodstva. To sta primera možne uporabe; ustrezen postopek določimo po pregledu vaših programov in podatkov.
+                V proizvodnji lahko iz naročila nastane delovni nalog s seznamom materiala. V veleprodaji lahko prodajnik ob potrditvi naročila preveri razpoložljivo zalogo. Pred uvedbo na vzorčnem naročilu preizkusimo tudi spremembo količine in preklic. Z ekipo primerjamo stanje zaloge pred spremembo in po njej.
+              </p>
+              <h3 className="mt-7 font-heading text-xl font-semibold">Kaj pripraviti za oceno stroška implementacije?</h3>
+              <p className="mt-3 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
+                Opišite en primer dela od naročila do računa. Navedite programe,
+                med katerimi prepisujete podatke, število uporabnikov in približno
+                število naročil na mesec. Za prvi pogovor zadošča izmišljen primer
+                brez imen strank, pogodb ali dostopnih podatkov.
               </p>
               <h3 className="mt-7 font-heading text-xl font-semibold">Ali moramo ob uvedbi zamenjati obstoječe programe?</h3>
               <p className="mt-3 max-w-3xl leading-7 text-slate-300 light:text-slate-700">

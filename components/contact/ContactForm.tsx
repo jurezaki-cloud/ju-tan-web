@@ -26,7 +26,7 @@ import {
   type ContactFieldKey,
 } from "@/lib/validation/contact";
 import ContactRecovery from "@/components/contact/ContactRecovery";
-import { trackContactConversion } from "@/lib/google-ads";
+import { trackAnalyticsLead, trackContactConversion } from "@/lib/google-ads";
 import { sendContactRequest, readContactSuccess, type ContactAttempt } from "@/lib/contact-client";
 import ContactSuccess from "./ContactSuccess";
 import { labelClass } from "@/design";
@@ -171,6 +171,7 @@ export default function ContactForm({ initialOfferOpen = false }: { initialOffer
       }
 
       trackContactConversion(result);
+      trackAnalyticsLead(result);
 
       // Separate analytics consent, never contact details.
       if (

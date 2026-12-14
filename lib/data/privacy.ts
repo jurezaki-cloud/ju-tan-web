@@ -1,6 +1,6 @@
 import { siteConfig } from "@/lib/config";
 
-export const privacyLastUpdated = "28. 11. 2026";
+export const privacyLastUpdated = "14. 12. 2026";
 
 export const privacyGdprEmail = "zasebnost-gdpr@ju-tan.com";
 
@@ -240,7 +240,7 @@ export const privacyChapters: PrivacyChapter[] = [
       },
       {
         type: "p",
-        text: "Pasica omogoča ločeno izbiro analitike (Vercel in Google Analytics 4) ter Google Ads ali izbiro »Samo nujno«. Staro soglasje samo za Vercel ne vključi GA4. Izbira se shrani v lokalni shrambi brskalnika pod ključem ju-tan-analytics-v2.",
+        text: "Pasica omogoča ločeno izbiro analitike (Vercel in Google Analytics 4) ter Google Ads ali izbiro »Samo nujno«. Po privolitvi v analitiko beležimo tudi domeno prepoznanega iskalnika brez iskalnih izrazov in število potrjenih oddaj povpraševanja. Vsebine obrazca in identifikatorja oddaje ne pošiljamo v GA4. Staro soglasje samo za Vercel ne vključi GA4. Izbira se shrani v lokalni shrambi brskalnika pod ključem ju-tan-analytics-v2.",
       },
       {
         type: "list",

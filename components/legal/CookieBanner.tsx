@@ -69,7 +69,7 @@ export default function CookieBanner({ onChoice }: CookieBannerProps) {
             Merjenje uspešnih povpraševanj iz oglasov (Google Ads)
           </label>
           <p className="mt-2 text-xs">
-            Google Analytics 4 uporablja piškotke za merjenje obiska po vaši
+            Google Analytics 4 s piškotki meri vir obiska in potrjene oddaje povpraševanj po vaši
             privolitvi v analitiko. Ta izbira ne omogoči merjenja Google Ads.{" "}
             Google Ads uporablja piškotke in podatke o obisku za pripis uspešne
             oddaje oglasu. Vsebine obrazca ne pošiljamo Googlu. Izbiro lahko

@@ -10,7 +10,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { contactSchema } from "@/lib/validation/contact";
 import { sendContactRequest, readContactSuccess, type ContactAttempt } from "@/lib/contact-client";
 import ContactRecovery from "@/components/contact/ContactRecovery";
-import { trackContactConversion } from "@/lib/google-ads";
+import { trackAnalyticsLead, trackContactConversion } from "@/lib/google-ads";
 import {
   budgetOptions,
   deadlineOptions,
@@ -130,6 +130,7 @@ export default function LeadForm({ onSubmit }: LeadFormProps) {
       }
       completed = true;
       trackContactConversion(result);
+      trackAnalyticsLead(result);
       onSubmit(payload);
     } catch {
       setError("Oddaje ni bilo mogoče potrditi. Pred ponovno oddajo nas kontaktirajte po e-pošti.");
