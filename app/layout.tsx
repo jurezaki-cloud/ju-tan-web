@@ -19,6 +19,7 @@ export default function RootLayout({
   return (
     <html
       lang="sl"
+      data-scroll-behavior="smooth"
       className="font-vars"
       // next-themes writes `class="dark|light"` on <html> before React hydrates.
       // Official requirement: https://github.com/pacocoursey/next-themes#with-app

@@ -1,5 +1,10 @@
 export async function register() {
   if (process.env.NEXT_RUNTIME === "nodejs") {
+    // Vercel can roll out different Node.js patches for builds and functions.
+    if (process.env.VERCEL === "1") {
+      console.info("JU-TAN runtime Node.js", process.version);
+    }
+
     const { assertMailConfig, shouldAssertMailOnBoot } = await import(
       "./lib/mail"
     );
