@@ -1,3 +1,4 @@
+import { logUnhealthyRun } from "../lib/contact-diagnostics";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { contactCron } from "../lib/contact-cron";
@@ -39,4 +40,23 @@ test("unreachable heartbeat cannot report cron success", async () => {
     });
     assert.equal(response.status,503);
   }
+});
+
+test("worker diagnostics only include safe stages, HTTP status and counters", async t => {
+  const events: unknown[][] = [];
+  t.mock.method(console, "error", (...args: unknown[]) => { events.push(args); });
+  const privateData = env.CONTACT_HEARTBEAT_URL + " private@example.com";
+  const run = { pending: 1, reconciliation: 0, projectionPending: 2, queueStale: true, counterLag: 0, oldestPendingMs: 700000 };
+  const summary = { ...run, body: privateData, healthy: false };
+  logUnhealthyRun(summary);
+  await contactCron(request(), async () => Response.json(summary, { status: 503 }), env,
+    async () => { throw new Error(privateData); });
+  assert.deepEqual(events, [
+    ["contact.unhealthy", run],
+    ["contact.failure", { stage: "drain_status", status: 503 }],
+    ["contact.failure", { stage: "heartbeat_request", status: undefined }],
+  ]);
+  events.length = 0;
+  await contactCron(request(), async () => Response.json({ healthy: true }), env, async () => new Response("OK"));
+  assert.deepEqual(events, []);
 });

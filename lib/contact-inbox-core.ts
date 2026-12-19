@@ -1,3 +1,4 @@
+import { contactFailure } from "./contact-diagnostics";
 import { createHash } from "node:crypto";
 import type { ContactPayload } from "./validation/contact";
 
@@ -36,12 +37,14 @@ export async function drainInbox(store: InboxStore, configHash: string, deliver:
       result.reconciliation++; continue;
     }
     processed++;
+    let stage: "delivery" | "receipt_write" = "delivery";
     try {
       const receipt = await deliver(entry);
       if (!receipt.trim()) throw new Error("missing-receipt");
+      stage = "receipt_write";
       await store.create(`receipts/${id}.json`, { receipt, confirmedAt: new Date(now).toISOString() });
       result.delivered++;
-    } catch { result.pending++; }
+    } catch { contactFailure(stage); result.pending++; }
   }
   return result;
 }
