@@ -1,3 +1,4 @@
+import { contactFailure } from "@/lib/contact-diagnostics";
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
 import { escapeHtml } from "@/lib/utils";
@@ -42,6 +43,7 @@ export async function POST(req: Request) {
         const conversionId = await deliverInboxNow(store, intent);
         return NextResponse.json({ success: true, conversionId }, { headers: { "Cache-Control": "no-store" } });
       } catch {
+        contactFailure("intake_queued");
         // Persisted intake is successful even during provider failure, but it
         // must never count as a confirmed advertising conversion.
         return NextResponse.json({ success: true, queued: true }, { status: 202, headers: { "Cache-Control": "no-store" } });
