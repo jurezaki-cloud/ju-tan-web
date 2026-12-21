@@ -71,13 +71,18 @@ export async function workerHealth(store: InboxStore, now = Date.now()) {
   const heartbeatStale = latestHealthy < 0 || now - latestHealthy >= 600000;
   return { ...queue, stalled, heartbeatStale, latestFailed, projectionPending, reconciliation, healthy: !stalled && !heartbeatStale && !latestFailed && !queue.queueStale && queue.counterLag === 0, latestHealthy: latestHealthy < 0 ? null : new Date(latestHealthy).toISOString() };
 }
-export async function runContactWorker(store: InboxStore, configHash: string, deliver: (intent: Intent) => Promise<string>, clock = Date.now, project?: (intent: ProjectionSource, receipt: string) => Promise<void>) {
+export async function runContactWorker(store: InboxStore, configHash: string, deliver: (intent: Intent) => Promise<string>, clock = Date.now, project?: (intent: ProjectionSource, receipt: string) => Promise<void>, probe?: () => Promise<void>) {
   const startedAt = clock();
   const base = `runs/${utcDay(startedAt)}/${String(startedAt).padStart(13, "0")}-${randomUUID()}`;
   await store.create<Run>(`${base}-start.json`, { startedAt });
   try {
     const delivery = await drainInbox(store, configHash, deliver, startedAt);
     let confirmed = 0, projectionPending = 0;
+    let projectionAvailable = true;
+    if (probe) {
+      try { await probe(); }
+      catch { projectionAvailable = false; }
+    }
     for (const path of await store.paths()) {
       const intent = await store.read<Entry>(path);
       if (intent?.kind === "cancelled" && intent.retention) {
@@ -86,6 +91,7 @@ export async function runContactWorker(store: InboxStore, configHash: string, de
           if (retained.version !== 1 || !retained.receipt.trim()) throw new Error("invalid-retention");
           const id = inboxId(intent.key), day = contactDay(retained.receivedAt);
           await store.create(`daily/${day}/${id}.json`, { id, day, confirmed: true });
+          if (!projectionAvailable) throw new Error("projection-unavailable");
           if (project) await project({ key: intent.key, receivedAt: retained.receivedAt, service: retained.service }, retained.receipt);
           confirmed++;
         } catch { projectionPending++; }
@@ -95,13 +101,16 @@ export async function runContactWorker(store: InboxStore, configHash: string, de
         confirmed++;
         if (project) {
           const receipt = await store.read<{ receipt: string }>(`receipts/${inboxId(intent.key)}.json`);
-          try { await project(intent, receipt!.receipt); }
+          try {
+            if (!projectionAvailable) throw new Error("projection-unavailable");
+            await project(intent, receipt!.receipt);
+          }
           catch { projectionPending++; }
         }
       }
     }
     const queue = await queueHealth(store, clock());
-    const healthy = delivery.pending === 0 && delivery.reconciliation === 0 && !queue.queueStale && queue.counterLag === 0 && projectionPending === 0;
+    const healthy = projectionAvailable && delivery.pending === 0 && delivery.reconciliation === 0 && !queue.queueStale && queue.counterLag === 0 && projectionPending === 0;
     await store.create<Run>(`${base}-finish.json`, { startedAt, finishedAt: clock(), healthy, projectionPending, reconciliation: delivery.reconciliation });
     return { ...delivery, ...queue, confirmed, projectionPending, healthy };
   } catch (error) {

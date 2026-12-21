@@ -13,15 +13,17 @@ export async function POST(req: Request) {
   if (!contactEnvironmentAllowed()) return new Response(null, { status: 503, headers: { "Cache-Control": "no-store" } });
   if (!authorizeContactWorker(req, process.env.CONTACT_WORKER_SECRET)) return new Response(null, { status: 401 });
   if (process.env.CONTACT_DURABLE_INBOX !== "1") return new Response(null, { status: 503 });
-  let stage: "database_probe" | "inbox_setup" | "worker" = "database_probe";
+  let stage: "inbox_setup" | "worker" = "inbox_setup";
   try {
-    await assertContactProjectionReadable(contactPool());
-    stage = "inbox_setup";
     const store = privateInbox();
     const config = inboxConfigHash();
     stage = "worker";
     const summary = await runContactWorker(store, config, deliverInboxIntent, Date.now,
-      (intent, receipt) => projectConfirmed(contactPool(), intent, receipt));
+      (intent, receipt) => projectConfirmed(contactPool(), intent, receipt),
+      async () => {
+        try { await assertContactProjectionReadable(contactPool()); }
+        catch (error) { contactFailure("database_probe"); throw error; }
+      });
     if (!summary.healthy) logUnhealthyRun(summary);
     return NextResponse.json(summary, { status: summary.healthy ? 200 : 503, headers: { "Cache-Control": "no-store" } });
   } catch {
