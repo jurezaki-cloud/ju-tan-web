@@ -1,6 +1,8 @@
+const legalName = "JU-TAN studio, svetovanje in druge storitve, Tanja Hrup s.p.";
+
 export const company = {
   name: "JU-TAN",
-  legalName: "JU-TAN studio, Tanja Hrup s.p.",
+  legalName,
   headline: "Programska oprema, avtomatizacija in AI agenti za podjetja",
   description:
     "JU-TAN razvija programsko opremo po meri, avtomatizacije poslovnih procesov, spletne aplikacije in AI agente za podjetja v Sloveniji.",
@@ -15,7 +17,7 @@ export const company = {
     hours: "Pon–Pet, 8.00–16.00",
     hoursLines: ["Pon–Pet", "08.00–16.00"] as const,
     address: {
-      name: "Tanja Hrup s.p.",
+      name: legalName,
       street: "Turšičeva ulica 07",
       postal: "1380 Cerknica",
       country: "Slovenija",
