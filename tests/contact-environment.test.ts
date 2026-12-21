@@ -78,7 +78,7 @@ test("projection readiness reads zero rows and rejects missing table/view/SELECT
   }
 });
 
-test("authorized health and drain fail closed before inbox activity when Neon is unavailable", async () => {
+test("health fails closed on Neon outage; drain fails closed on missing inbox without probing Neon", async () => {
   const previous = { ...process.env };
   const shared = globalThis as typeof globalThis & { __juTanContactPool?: unknown };
   const previousPool = shared.__juTanContactPool;
@@ -89,13 +89,14 @@ test("authorized health and drain fail closed before inbox activity when Neon is
     process.env.CONTACT_DURABLE_INBOX = "1";
     process.env.CONTACT_WORKER_SECRET = "w".repeat(40);
     process.env.CONTACT_MONITOR_SECRET = "m".repeat(40);
+    delete process.env.CONTACT_INBOX_BLOB_TOKEN;
     for (const [handler, method, secret] of [[drain, "POST", "w"], [health, "GET", "m"]] as const) {
       const response = await handler(new Request("https://example.invalid", { method, headers: { Authorization: `Bearer ${secret.repeat(40)}` } }));
       assert.equal(response.status, 503);
       assert.match(response.headers.get("cache-control")!, /no-store/);
       assert.doesNotMatch(await response.text(), /synthetic-private/);
     }
-    assert.equal(calls, 2);
+    assert.equal(calls, 1);
   } finally {
     for (const key of Object.keys(process.env)) if (!(key in previous)) delete process.env[key];
     Object.assign(process.env, previous);
