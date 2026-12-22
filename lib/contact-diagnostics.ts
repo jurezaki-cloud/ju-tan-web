@@ -10,9 +10,10 @@ export function contactFailure(stage: Stage, status?: number) {
 export function logUnhealthyRun(run: {
   pending: number; reconciliation: number; projectionPending: number;
   queueStale: boolean; counterLag: number; oldestPendingMs: number;
+  delivered: number; deliveryHealthy: boolean; projectionAvailable: boolean;
 }) {
-  const { pending, reconciliation, projectionPending, queueStale, counterLag, oldestPendingMs } = run;
+  const { pending, reconciliation, projectionPending, queueStale, counterLag, oldestPendingMs, delivered, deliveryHealthy, projectionAvailable } = run;
   console.error("contact.unhealthy", {
-    pending, reconciliation, projectionPending, queueStale, counterLag, oldestPendingMs,
+    pending, reconciliation, projectionPending, queueStale, counterLag, oldestPendingMs, delivered, deliveryHealthy, projectionAvailable,
   });
 }

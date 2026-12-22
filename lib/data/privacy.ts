@@ -1,6 +1,7 @@
+import { company } from "@/lib/data/company";
 import { siteConfig } from "@/lib/config";
 
-export const privacyLastUpdated = "14. 12. 2026";
+export const privacyLastUpdated = "21. 12. 2026";
 
 export const privacyGdprEmail = "zasebnost-gdpr@ju-tan.com";
 
@@ -22,7 +23,7 @@ export const controllerFields = [
   { label: "Blagovna znamka", value: "JU-TAN", pending: false },
   {
     label: "Upravljavec",
-    value: "JU-TAN studio, Tanja Hrup s.p.",
+    value: company.legalName,
     pending: false,
   },
   {
@@ -63,7 +64,7 @@ export const privacyChapters: PrivacyChapter[] = [
     blocks: [
       {
         type: "p",
-        text: "Upravljavec osebnih podatkov je oseba, ki določa namene in sredstva obdelave. Za osebne podatke, ki jih obdelamo prek spletnega mesta JU-TAN, kontaktnega obrazca in povezanih komunikacij, je upravljavec JU-TAN studio, Tanja Hrup s.p.",
+        text: `Upravljavec osebnih podatkov je oseba, ki določa namene in sredstva obdelave. Za osebne podatke, ki jih obdelamo prek spletnega mesta JU-TAN, kontaktnega obrazca in povezanih komunikacij, je upravljavec ${company.legalName}`,
       },
       {
         type: "p",

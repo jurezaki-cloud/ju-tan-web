@@ -110,9 +110,10 @@ export async function runContactWorker(store: InboxStore, configHash: string, de
       }
     }
     const queue = await queueHealth(store, clock());
-    const healthy = projectionAvailable && delivery.pending === 0 && delivery.reconciliation === 0 && !queue.queueStale && queue.counterLag === 0 && projectionPending === 0;
+    const deliveryHealthy = delivery.pending === 0 && delivery.reconciliation === 0 && queue.pending === 0 && !queue.queueStale && queue.counterLag === 0;
+    const healthy = deliveryHealthy && projectionAvailable && projectionPending === 0;
     await store.create<Run>(`${base}-finish.json`, { startedAt, finishedAt: clock(), healthy, projectionPending, reconciliation: delivery.reconciliation });
-    return { ...delivery, ...queue, confirmed, projectionPending, healthy };
+    return { ...delivery, ...queue, confirmed, projectionPending, projectionAvailable, deliveryHealthy, healthy };
   } catch (error) {
     await store.create<Run>(`${base}-finish.json`, { startedAt, finishedAt: clock(), healthy: false, failed: true });
     throw error;

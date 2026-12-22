@@ -151,14 +151,18 @@ test("failed database probe follows delivery, preserves receipts and blocks fals
   await acceptInbox(store, "probe-a", payload, "cfg", now);
   await acceptInbox(store, "probe-b", payload, "cfg", now);
   let sends = 0, probes = 0, writes = 0;
+  let receiptsAtProbe: Array<unknown> = [];
   const deliver = async () => { sends++; return "receipt-" + sends; };
   const project = async () => { writes++; };
   const failed = await runContactWorker(store, "cfg", deliver, () => now, project, async () => {
     probes++;
-    assert.equal(sends, 2);
+    receiptsAtProbe = await Promise.all(["probe-a", "probe-b"].map(key => store.read(`receipts/${inboxId(key)}.json`)));
     throw new Error("offline");
   });
   assert.equal(failed.delivered, 2);
+  assert.equal(failed.deliveryHealthy, true);
+  assert.equal(failed.projectionAvailable, false);
+  assert.deepEqual(receiptsAtProbe.map(receipt => (receipt as { receipt: string } | null)?.receipt), ["receipt-1", "receipt-2"]);
   assert.equal(failed.projectionPending, 2);
   assert.equal(failed.healthy, false);
   assert.equal(probes, 1);
@@ -166,6 +170,8 @@ test("failed database probe follows delivery, preserves receipts and blocks fals
   assert.equal(await dailyCount(store, contactDay(now)), 2);
   const recovered = await runContactWorker(store, "cfg", deliver, () => now + 300000, project, async () => {});
   assert.equal(recovered.healthy, true);
+  assert.equal(recovered.deliveryHealthy, true);
+  assert.equal(recovered.projectionAvailable, true);
   assert.equal(sends, 2);
   assert.equal(writes, 2);
 });
@@ -174,6 +180,8 @@ test("empty queue does not conceal database outage", async () => {
   const { store } = fixture();
   const result = await runContactWorker(store, "cfg", async () => { throw new Error("unexpected send"); }, () => now, async () => {}, async () => { throw new Error("offline"); });
   assert.equal(result.healthy, false);
+  assert.equal(result.deliveryHealthy, true);
+  assert.equal(result.projectionAvailable, false);
   assert.equal(result.pending, 0);
   assert.equal((await workerHealth(store, now)).healthy, false);
 });
