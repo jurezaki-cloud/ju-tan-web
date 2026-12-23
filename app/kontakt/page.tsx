@@ -45,7 +45,12 @@ export default function KontaktPage() {
             delate. Tako bodo obiskovalci hitro izvedeli, ali pridete tudi v njihov kraj.
           </p>
           <address className="mt-6 space-y-2 not-italic">
-            <p>{company.legalName}</p>
+            <p>
+              <span className="block text-sm text-slate-400 light:text-slate-600">
+                Uradno ime podjetja
+              </span>
+              <strong className="font-semibold">{company.legalName}</strong>
+            </p>
             <p>
               {company.contact.address.street}, {company.contact.address.postal}
               , {company.contact.address.country}
