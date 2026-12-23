@@ -46,7 +46,7 @@ test("worker diagnostics only include safe stages, HTTP status and counters", as
   const events: unknown[][] = [];
   t.mock.method(console, "error", (...args: unknown[]) => { events.push(args); });
   const privateData = env.CONTACT_HEARTBEAT_URL + " private@example.com";
-  const run = { pending: 1, reconciliation: 0, projectionPending: 2, queueStale: true, counterLag: 0, oldestPendingMs: 700000 };
+  const run = { pending: 1, reconciliation: 0, projectionPending: 2, queueStale: true, counterLag: 0, oldestPendingMs: 700000, delivered: 0, deliveryHealthy: false, projectionAvailable: false };
   const summary = { ...run, body: privateData, healthy: false };
   logUnhealthyRun(summary);
   await contactCron(request(), async () => Response.json(summary, { status: 503 }), env,
