@@ -75,7 +75,6 @@ const contactRows: ContactRow[] = [
     icon: MapPin,
     label: "Naslov",
     value: [
-      company.contact.address.name,
       company.contact.address.street,
       company.contact.address.postal,
       company.contact.address.country,
@@ -110,6 +109,9 @@ export default function FooterColumns() {
           </h2>
           <p className="mt-4 max-w-[40rem] text-[15px] leading-[1.65] tracking-[-0.012em] text-slate-400 light:text-slate-600">
             {brandCopy}
+          </p>
+          <p className="mt-4 max-w-[40rem] text-[14px] leading-6 text-slate-300 light:text-slate-700">
+            {company.legalName}
           </p>
         </article>
 
