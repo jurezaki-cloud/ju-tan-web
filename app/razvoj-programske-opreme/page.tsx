@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import Header from "@/components/layout/Header";
 import Link from "next/link";
@@ -109,6 +110,10 @@ export default function RazvojProgramskeOpremePage() {
                 Funkcije in možnosti prenosa najdete na{" "}
                 <Link href="/ju-tan-office" className="font-semibold underline underline-offset-4">strani poslovnega programa JU-TAN Office</Link>.
               </p>
+              <figure className="mt-6 max-w-3xl">
+                <Image src="/products/office/office-dashboard.webp" alt="Nadzorna plošča poslovnega programa JU-TAN Office" width={1896} height={1001} sizes="(max-width: 800px) 94vw, 768px" className="h-auto w-full rounded-xl border border-white/10 light:border-slate-200" />
+                <figcaption className="mt-2 text-sm text-slate-400 light:text-slate-600">Pregled poslovanja v našem namiznem programu JU-TAN Office.</figcaption>
+              </figure>
               <p className="mt-4 max-w-3xl leading-7 text-slate-300 light:text-slate-700">
                 Za spletne portale preverite{" "}
                 <Link href="/spletne-strani-in-ui-ux" className="font-semibold underline underline-offset-4">izdelavo spletnih strani in aplikacij</Link>{" "}

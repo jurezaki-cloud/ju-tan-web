@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import Section from "@/components/common/Section";
@@ -624,6 +625,14 @@ export default function WebUiPage() {
             Oglejte si, kako smo zasnovali spletne portale in predstavitveno stran
             z različnimi cilji, vsebinami in uporabniki.
           </p>
+          <Link href="/reference/voltara-atelier" className="mt-8 grid items-center overflow-hidden rounded-2xl border border-white/10 bg-white/[0.035] hover:border-emerald-500/50 sm:grid-cols-2 light:border-slate-200">
+            <Image src="/reference/voltara-atelier.png" alt="Portret avtorice nakita s črno kravato in zlatimi poudarki na strani VOLTARA Atelier" width={1600} height={1000} sizes="(max-width: 640px) 94vw, 520px" className="h-auto w-full" />
+            <div className="p-6 sm:p-8">
+              <h3 className="font-heading text-2xl font-semibold">Spletni katalog za VOLTARA Atelier</h3>
+              <p className="mt-3 leading-7 text-slate-300 light:text-slate-700">Obiskovalka lahko izbere ogrlico, si ogleda fotografijo in opis ter ateljeju pošlje povpraševanje za točno ta kos.</p>
+              <span className="mt-4 inline-block font-semibold text-emerald-500">Oglejte si katalog s 37 izdelki →</span>
+            </div>
+          </Link>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {

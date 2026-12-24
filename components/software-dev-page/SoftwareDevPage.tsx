@@ -220,12 +220,11 @@ export default function SoftwareDevPage() {
           <p
             className={`${bodyClass} mt-6 max-w-[40rem] text-slate-300 light:text-slate-600`}
           >
-            Povežite naročila, delovne naloge in zalogo v pregleden poslovni proces.
-            Iz Cerknice pomagamo proizvodnim in veleprodajnim podjetjem po Sloveniji
-            pri načrtovanju, razvoju
-            in implementaciji programske opreme po meri — od spletnih in namiznih
-            aplikacij do integracij z obstoječimi sistemi. Najprej preverimo
-            poslovni proces, podatke in tehnične možnosti povezovanja.
+            Ali naročilo iz prodaje še enkrat prepisujete v delovni nalog ali skladiščno evidenco?
+            Pri razvoju in implementaciji programske opreme po meri začnemo z enim vašim naročilom.
+            V proizvodnji preverimo pot do delovnega naloga in porabe materiala, v veleprodaji
+            pa pot od preverjanja zaloge do dobave. Na tem primeru se dogovorimo, kaj razviti
+            in kje bi s pomočjo integracij z obstoječimi sistemi odpravili dvojni vnos.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
