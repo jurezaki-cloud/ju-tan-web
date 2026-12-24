@@ -1,4 +1,5 @@
 import Image from "next/image";
+import OfferLink from "./OfferLink";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import Section from "@/components/common/Section";
@@ -274,13 +275,15 @@ export default function WebUiPage() {
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <CtaLink href="/kontakt?service=web" variant="primary">
-                Pridobite ponudbo
-              </CtaLink>
+              <OfferLink />
               <CtaLink href="#proces" variant="secondary">
                 Kako poteka izvedba
               </CtaLink>
             </div>
+            <nav aria-label="Primera izdelanih spletnih strani" className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm underline underline-offset-4">
+              <Link href="/reference/instalacije-the-end">Oglejte si spletno stran za obrtnika</Link>
+              <Link href="/reference/voltara-atelier">Oglejte si katalog s 37 izdelki</Link>
+            </nav>
           </div>
         </div>
       </Section>
@@ -347,13 +350,14 @@ export default function WebUiPage() {
               id="web-ui-ux-title"
               className="heading-display mt-3.5 max-w-[16ch] font-heading font-semibold text-white light:text-slate-900"
             >
-              Dober vmesnik uporabnika ne ustavlja.
+              Kako oblikujemo spletno stran, da stranka lažje odda povpraševanje?
             </h2>
             <p
               className={`${bodyClass} mt-5 max-w-[34rem] light:text-slate-600`}
             >
-              UI/UX ni okras. Je način, kako spletna rešitev vodi obiskovalca —
-              od prvega vtisa do jasnega naslednjega koraka.
+              V katalogu VOLTARA Atelier obiskovalka izbere ogrlico, si od blizu ogleda fotografijo in prebere opis.
+              Če jo kos zanima, lahko s strani ogrlice odpre Instagram ateljeja in vpraša, ali je še na voljo.
+              Vsak kos ima tudi svojo povezavo, ki jo lahko priloži sporočilu.
             </p>
           </StaticReveal>
 

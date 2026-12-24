@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { ANALYTICS_CONSENT_KEY, getAnalyticsConsentSnapshot, writeAnalyticsConsent } from "../lib/consent";
 import { writeAdsConsent } from "../lib/ads-consent";
-import { ADS_ID, ADS_DESTINATION, GA4_ID, searchReferrer, syncGoogleAds, trackAnalyticsLead, trackContactConversion } from "../lib/google-ads";
+import { ADS_ID, ADS_DESTINATION, GA4_ID, searchReferrer, syncGoogleAds, trackWebOfferClick, trackAnalyticsLead, trackContactConversion } from "../lib/google-ads";
 import { readContactSuccess } from "../lib/contact-client";
 
 test("GA4 renewed consent, shared loader, independent Ads, routing and revocation", () => {
@@ -104,6 +104,19 @@ test("GA4 renewed consent, shared loader, independent Ads, routing and revocatio
     assert.equal(config.campaign_name, "instalacije_the_end");
     assert.equal(config.campaign_content, "mobilna_predstavitev");
     assert.equal(config.page_location, "https://ju-tan.com/kontakt");
+    fake.location.pathname = "/spletne-strani-in-ui-ux";
+    const offers = () => commands().filter(value => value[0] === "event" && value[1] === "web_offer_click");
+    trackWebOfferClick();
+    assert.equal(offers().length, 0, "analytics opt-in is required");
+    writeAnalyticsConsent("accepted");
+    trackWebOfferClick();
+    assert.deepEqual(offers(), [["event", "web_offer_click", {
+      send_to: GA4_ID, page_location: "https://ju-tan.com/spletne-strani-in-ui-ux",
+      page_referrer: "", page_title: "/spletne-strani-in-ui-ux",
+    }]]);
+    fake.location.pathname = "/kontakt";
+    trackWebOfferClick();
+    assert.equal(offers().length, 1, "other pages do not count as this offer button");
   } finally {
     if (originalEnv === undefined) delete process.env.NEXT_PUBLIC_VERCEL_ENV; else process.env.NEXT_PUBLIC_VERCEL_ENV = originalEnv;
     Reflect.deleteProperty(globalThis, "window"); Reflect.deleteProperty(globalThis, "document");

@@ -259,6 +259,20 @@ export function trackContactConversion(result: unknown): boolean {
   }
 }
 
+export function trackWebOfferClick() {
+  const path = "/spletne-strani-in-ui-ux";
+  try {
+    if (!analyticsAllowed() || window.location.pathname !== path) return;
+    syncGoogleAds();
+    window.gtag?.("event", "web_offer_click", {
+      send_to: GA4_ID,
+      page_location: "https://ju-tan.com" + path,
+      page_referrer: "",
+      page_title: path,
+    });
+  } catch { /* Navigation must also work without analytics. */ }
+}
+
 function emitLead(id: string, path: string) {
   if (!analyticsAllowed() || seenLeads.has(id) || !window.gtag) return;
   window.gtag("event", "generate_lead", {

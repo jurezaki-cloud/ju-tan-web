@@ -6,6 +6,7 @@ import { ctaBase, ctaSizes, ctaVariants } from "@/design";
 type CtaLinkProps = {
   href: string;
   children: ReactNode;
+  onClick?: () => void;
   className?: string;
   variant?: keyof typeof ctaVariants;
   size?: keyof typeof ctaSizes;
@@ -19,6 +20,7 @@ function isExternalHref(href: string) {
 export default function CtaLink({
   href,
   children,
+  onClick,
   className,
   variant = "primary",
   size = "default",
@@ -30,6 +32,7 @@ export default function CtaLink({
     return (
       <a
         href={href}
+        onClick={onClick}
         aria-label={ariaLabel}
         className={classNames}
         rel="noopener noreferrer"
@@ -40,7 +43,7 @@ export default function CtaLink({
   }
 
   return (
-    <Link href={href} aria-label={ariaLabel} className={classNames}>
+    <Link href={href} onClick={onClick} aria-label={ariaLabel} className={classNames}>
       {children}
     </Link>
   );
