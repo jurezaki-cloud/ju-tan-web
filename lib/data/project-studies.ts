@@ -19,11 +19,39 @@ export type ProjectStudy = {
     height: number;
     caption: string;
   };
+  collection?: readonly { name: string; image: string; href: string }[];
   audience?: string;
   capabilities?: readonly { title: string; description: string }[];
 };
 
 export const projectStudies = [
+  {
+    slug: "voltara-atelier",
+    name: "VOLTARA Atelier",
+    title: "VOLTARA Atelier – od avtorskega nakita do spletnega kataloga",
+    seoTitle: "Spletni katalog nakita za VOLTARA Atelier",
+    description: "Za VOLTARA Atelier smo oblikovali dvojezičen spletni katalog. Vsak kos ima fotografijo, opis in lastno povezavo, ki jo lahko obiskovalka shrani ali deli.",
+    kind: "Oblikovanje in razvoj spletnega kataloga",
+    challenge: "Kako na zaslonu pokazati, kako se nosi kos nakita? Pri kravati s cvetovi sta pomembna tako detajl blaga kot pogled na celotno silhueto. Obiskovalka potrebuje oboje, preden se odloči za stik z ateljejem.",
+    solution: "Predstavitev odpira portret avtorice z enim od njenih kosov. Črno ozadje in zlati poudarki uokvirijo fotografijo, svetlejši katalog v nadaljevanju pa prepusti prostor oblikam, barvam in teksturam nakita.",
+    work: "Zasnovali smo slovensko in angleško predstavitev, filtre po vrstah nakita ter strani posameznih kosov. Katalog povezuje opise, fotografije in podatke o razpoložljivosti z možnostjo povpraševanja pri ateljeju.",
+    outcome: "Ob objavi je zbirka obsegala 37 kosov. Odprto biserno ogrlico lahko denimo poiščete med ogrlicami, odprete njen opis in prijateljici pošljete povezavo prav do tega kosa. Zemljevid spletnega mesta se ob spremembi javne ponudbe posodobi sam.",
+    href: "https://voltaraatelier.si/",
+    service: "/spletne-strani-in-ui-ux",
+    serviceName: "Izdelava spletnih strani in katalogov",
+    screenshot: {
+      src: "/reference/voltara-atelier.png",
+      alt: "Začetna stran VOLTARA Atelier s portretom avtorice v belem suknjiču in črni kravati z zlatimi poudarki",
+      width: 1600,
+      height: 1000,
+      caption: "Avtorica nosi svoj nakit. Portret uvaja zbirko in obiskovalko povabi v katalog.",
+    },
+    collection: [
+      { name: "Odprta biserna ogrlica", image: "/reference/voltara-ogrlica.jpg", href: "https://voltaraatelier.si/nakit/va-dec20-1/" },
+      { name: "Rdeča pentlja z verižico", image: "/reference/voltara-pentlja.jpg", href: "https://voltaraatelier.si/nakit/va-dec20-6/" },
+      { name: "Zapestnica z bisernim ovalom", image: "/reference/voltara-zapestnica.jpg", href: "https://voltaraatelier.si/nakit/va-dec20-34a/" },
+    ],
+  },
   {
     slug: "instalacije-the-end",
     seoTitle: "Spletna stran za Inštalacije THE END",

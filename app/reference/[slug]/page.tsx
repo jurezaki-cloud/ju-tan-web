@@ -126,6 +126,24 @@ export default async function ProjectPage({ params }: Props) {
                 </figcaption>
               </figure>
             ) : null}
+            {project.collection && (
+              <section className="mt-12" aria-labelledby="collection-title">
+                <h2 id="collection-title" className="font-heading text-2xl font-semibold">Iz zbirke VOLTARA</h2>
+                <p className="mt-3 text-slate-400 light:text-slate-600">Izberite kos za ogled njegove strani v katalogu ateljeja.</p>
+                <ul className="mt-6 grid gap-5 sm:grid-cols-3">
+                  {project.collection.map((piece) => (
+                    <li key={piece.href}>
+                      <a href={piece.href} className="group block rounded-xl focus-visible:outline-2 focus-visible:outline-emerald-500">
+                        <div className="relative aspect-square overflow-hidden rounded-xl bg-stone-100">
+                          <Image src={piece.image} alt={piece.name} fill sizes="(max-width: 640px) 90vw, 280px" className="object-contain" />
+                        </div>
+                        <span className="mt-3 block font-medium group-hover:underline">{piece.name} ↗</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             <div className="mt-12 grid gap-5 md:grid-cols-2">
               {[
                 ["Cilj projekta", project.challenge],

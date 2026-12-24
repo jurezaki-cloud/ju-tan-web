@@ -5,6 +5,15 @@ import Section from "@/components/common/Section";
 
 const projects = [
   {
+    title: "VOLTARA Atelier",
+    type: "Spletni katalog avtorskega nakita",
+    text: "Portret avtorice odpre vrata v zbirko, v kateri ima vsak kos svojo stran. Oglejte si, kako smo povezali modno fotografijo, dvojezični katalog in osebni stik z ateljejem.",
+    href: "/reference/voltara-atelier",
+    tags: ["Spletni katalog", "UI/UX", "Dvojezična stran"],
+    accent: "Avtorski nakit",
+    metric: "voltaraatelier.si",
+  },
+  {
     title: "Inštalacije THE END",
     type: "Poslovna spletna stran",
     text: "Sodobna in mobilnim napravam prilagojena spletna predstavitev storitvenega podjetja. Jasna struktura storitev, izrazit uvodni naslov in pregledni pozivi k povpraševanju obiskovalcu pomagajo hitro najti ključne informacije.",
